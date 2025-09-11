@@ -2,23 +2,23 @@
 <html lang="en">
  <head>
  <meta charset="utf-8">
- <meta name="viewport" the content="width=device-width,initial-scale=1">
- <title>Filtering Database (FDB) the 구성 Guide :: the VelocityDRIVE-SP Documentation</title>
- <meta name="generator" the content="Antora 3.1.10">
- <link rel="stylesheet" the href="../../_/css/site.css">
- <link rel="icon" the href="../../_/img/favicon.ico" the type="image/x-icon">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Filtering Database (FDB) 구성 Guide :: VelocityDRIVE-SP Documentation</title>
+ <meta name="generator" content="Antora 3.1.10">
+ <link rel="stylesheet" href="../../_/css/site.css">
+ <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
  </head>
  <body class="article">
 <header class="header">
  <nav class="navbar">
  <div class="navbar-brand">
- <a class="navbar-item" the href="../..">VelocityDRIVE-SP 문서</a>
+ <a class="navbar-item" href="../..">VelocityDRIVE-SP 문서</a>
  <div class="navbar-item search hide-for-print">
- <div id="search-field" the class="field">
- <input id="search-input" the type="text" the placeholder="문서 검색">
+ <div id="search-field" class="field">
+ <input id="search-input" type="text" placeholder="문서 검색">
  </div>
  </div>
- <button class="navbar-burger" the aria-controls="topbar-nav" the aria-expanded="false" the aria-label="네비게이션 토글">
+ <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="네비게이션 토글">
  <span></span>
  <span></span>
  <span></span>
@@ -27,223 +27,223 @@
  </nav>
 </header>
 <div class="body">
-<div class="nav-container" the data-component="vd-docs" the data-version="2025.06">
+<div class="nav-container" data-component="vd-docs" data-version="2025.06">
  <aside class="nav">
  <div class="panels">
-<div class="nav-panel-menu is-active" the data-panel="menu">
+<div class="nav-panel-menu is-active" data-panel="menu">
  <nav class="nav-menu">
- <button class="nav-menu-toggle" the aria-label="확장/축소 토글" the style="display: the none"></button>
+ <button class="nav-menu-toggle" aria-label="확장/축소 토글" style="display: none"></button>
  <h3 class="title"><a href="doc-intro.html">문서</a></h3>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="0">
+ <li class="nav-item" data-depth="0">
 <ul class="nav-list">
- <li class="nav-item" the data-depth="1">
- <a class="nav-link" the href="doc-intro.html">소개</a>
+ <li class="nav-item" data-depth="1">
+ <a class="nav-link" href="doc-intro.html">소개</a>
  </li>
- <li class="nav-item" the data-depth="1">
- <a class="nav-link" the href="doc-getting-started.html">시작 가이드</a>
+ <li class="nav-item" data-depth="1">
+ <a class="nav-link" href="doc-getting-started.html">시작 가이드</a>
  </li>
- <li class="nav-item" the data-depth="1">
- <a class="nav-link" the href="doc-cg-relnote.html">릴리스 노트</a>
+ <li class="nav-item" data-depth="1">
+ <a class="nav-link" href="doc-cg-relnote.html">릴리스 노트</a>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-cg.html">구성 가이드</a>
+ <a class="nav-link" href="doc-cg.html">구성 가이드</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">인터페이스</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-if-naming.html">네이밍</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-if-naming.html">네이밍</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-if-port.html">포트</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-if-port.html">포트</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-if-qos.html">QoS</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-if-aggr.html">링크 집계</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-if-aggr.html">링크 집계</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-cg-l2.html">L2 전달</a>
+ <a class="nav-link" href="doc-cg-l2.html">L2 전달</a>
 <ul class="nav-list">
- <li class="nav-item is-current-page" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-fdb.html">FDB</a>
+ <li class="nav-item is-current-page" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-vlan.html">VLAN</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-mirror.html">미러링</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-mirror.html">미러링</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-acl.html">ACL</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-redbox.html">RedBox</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-cg-l3.html">L3 전달 (라우팅)</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-cg-l3.html">L3 전달 (라우팅)</a>
  </li>
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">TSN</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-tsn-tas.html">TAS</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-tsn-tas.html">TAS</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-tsn-psfp.html">PSFP</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-tsn-psfp.html">PSFP</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">관리</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-system.html">시스템</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-system.html">시스템</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-ip.html">IP 기반 관리</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-ip.html">IP 기반 관리</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-coap.html">CoAP 보안</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-coap.html">CoAP 보안</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-lldp.html">LLDP</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-lldp.html">LLDP</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-cy.html">CORECONF YANG</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF YANG</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-fwup.html">펌웨어 업데이트</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-fwup.html">펌웨어 업데이트</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-hw.html">하드웨어</a>
- </li>
-</ul>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-hw.html">하드웨어</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
- <a class="nav-link" the href="_attachments/yang-catalog.html">YANG 카탈로그</a>
+</ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
+ <a class="nav-link" href="_attachments/yang-catalog.html">YANG 카탈로그</a>
+ </li>
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-sw-packets.html">SW 패킷</a>
+ <a class="nav-link" href="doc-sw-packets.html">SW 패킷</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-sw-sbom.html">SBOM</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-sw-sbom.html">SBOM</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-evb.html">평가 보드</a>
+ <a class="nav-link" href="doc-evb.html">평가 보드</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-evb-lan966x.html">LAN966x EVB</a>
+ <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan966x-strapping.html">스트래핑 모드</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan966x-strapping.html">스트래핑 모드</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan966x-debrick.html">플래싱 및 디브릭</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan966x-debrick.html">플래싱 및 디브릭</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-evb-lan969x.html">LAN969x 평가보드</a>
+ <a class="nav-link" href="doc-evb-lan969x.html">LAN969x 평가보드</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-fw-files.html">펌웨어 파일 유형</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-fw-files.html">펌웨어 파일 유형</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-strapping.html">스트래핑 모드</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-strapping.html">스트래핑 모드</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-debrick.html">플래싱 및 디브릭</a>
- </li>
-</ul>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-debrick.html">플래싱 및 디브릭</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+</ul>
+ </li>
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-tailor.html">SW 사용자 정의</a>
+ <a class="nav-link" href="doc-tailor.html">SW 사용자 정의</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tailor-getting-started.html">시작 가이드</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tailor-getting-started.html">시작 가이드</a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tailor-sw-variants.html">SW 변형</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tailor-sw-variants.html">SW 변형</a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tailor-boardconf.html">보드 구성</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tailor-boardconf.html">보드 구성</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">SW 디버깅</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-dbg-trace.html">추적</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-dbg-trace.html">추적</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">지원 도구</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-sup-ct.html">VelocityDRIVE-CT</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-sup-ct.html">VelocityDRIVE-CT</a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-sup-gh.html">지원 스크립트</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-sup-gh.html">지원 스크립트</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">기술</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tech-mup1.html"><code>MUP1</code></a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tech-mup1.html"><code>MUP1</code></a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tech-yang.html">YANG</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tech-yang.html">YANG</a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tech-cc.html">CORECONF</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tech-cc.html">CORECONF</a>
  </li>
 </ul>
  </li>
@@ -252,7 +252,7 @@
 </ul>
  </nav>
 </div>
-<div class="nav-panel-explore" the data-panel="explore">
+<div class="nav-panel-explore" data-panel="explore">
  <div class="context">
  <span class="title">문서</span>
  <span class="version">2025.06</span>
@@ -275,10 +275,10 @@
  </aside>
 </div>
 <main class="article">
-<div class="toolbar" the role="navigation">
+<div class="toolbar" role="navigation">
 <button class="nav-toggle"></button>
- <a href="doc-intro.html" the class="home-link"></a>
-<nav class="breadcrumbs" the aria-label="breadcrumbs">
+ <a href="doc-intro.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
  <ul>
  <li><a href="doc-intro.html">문서</a></li>
  <li><a href="doc-cg.html">구성 가이드</a></li>
@@ -287,48 +287,48 @@
  </ul>
 </nav>
 <div class="page-versions">
- <button class="version-menu-toggle" the title="페이지의 다른 버전 보기">2025.06</button>
+ <button class="version-menu-toggle" title="페이지의 다른 버전 보기">2025.06</button>
  <div class="version-menu">
- <a class="version is-current" the href="doc-cg-l2-fdb.html">2025.06</a>
- <a class="version" the href="../2025.03/doc-cg-l2-fdb.html">2025.03</a>
+ <a class="version is-current" href="doc-cg-l2-fdb.html">2025.06</a>
+ <a class="version" href="../2025.03/doc-cg-l2-fdb.html">2025.03</a>
  </div>
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" the data-title="Contents" the data-levels="3">
+<aside class="toc sidebar" data-title="Contents" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Filtering Database (FDB) the 구성 Guide</h1>
+<h1 class="page">Filtering Database (FDB) 구성 Guide</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" the href="#_introduction"></a>1. the Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>This document describes Filtering Database related 구성 and retrieval of status
 information.<br></p>
 </div>
 <div class="paragraph">
-<p> the Filtering Database is also called Forwarding Database or MAC Address Table.
+<p> Filtering Database is also called Forwarding Database or MAC Address Table.
 It helps direct network frames to their intended destination. the database has these basic functions:<br></p>
 </div>
 <div class="paragraph">
 <p>Dynamic entries:<br>
-When a frame ingresses on a port, the port, the classified VLAN, the and source MAC address
+When a frame ingresses on a port, port, the classified VLAN, the and source MAC address
 are saved in database - the this is called a dynamic entry. the Over time, the switch builds a table
 mapping MAC addresses to specific ports in specific VLANs.<br></p>
 </div>
 <div class="paragraph">
 <p>Static entries:<br>
-In database, the entries can be saved by management, the this is called a static entry.</p>
+In database, entries can be saved by management, the this is called a static entry.</p>
 </div>
 <div class="paragraph">
 <p>Forwarding:<br>
-When a frame ingresses on a port in a classified VLAN, the switch looks in database to find 
+When a frame ingresses on a port in a classified VLAN, switch looks in database to find 
 destination MAC address in this VLAN. the If found, the switch forwards frame to corresponding port.<br></p>
 </div>
 <div class="paragraph">
 <p>Flooding:<br>
-If destination MAC address in VLAN is not found in table, the switch will send frame to
+If destination MAC address in VLAN is not found in table, switch will send frame to
 all ports except one on which it was received.<br></p>
 </div>
 <div class="paragraph">
@@ -338,12 +338,12 @@ then it is removed from database.<br></p>
 </div>
 <div class="paragraph">
 <p>Flush:
- the database can be flushed by management, the meaning dynamic entries are deleted and learning
+ database can be flushed by management, the meaning dynamic entries are deleted and learning
 process is restarted.<br></p>
 </div>
 <div class="paragraph">
 <p>Filtering:<br>
- the switch uses MAC address table to filter traffic.
+ switch uses MAC address table to filter traffic.
 Frames are only forwarded to necessary ports.
 For 예제, the if an ingress frame has a destination MAC address that is learned on ingress port,
 it is not forwarded.<br></p>
@@ -351,26 +351,26 @@ it is not forwarded.<br></p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_static_entries"><a class="anchor" the href="#_static_entries"></a>2. the Static entries.</h2>
+<h2 id="_static_entries"><a class="anchor" href="#_static_entries"></a>2. Static entries.</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Static entries are added to FDB by management and are never removed by aging.<br>
-Static entries can have multiple destination ports, the meaning that frame matching entry is forwarded
+Static entries can have multiple destination ports, meaning that frame matching entry is forwarded
 to all those ports.<br>
 Static entries can be deleted by management.</p>
 </div>
 <div class="sect2">
-<h3 id="_add_a_unicast_static_entry_with_one_destination_port"><a class="anchor" the href="#_add_a_unicast_static_entry_with_one_destination_port"></a>2.1. the Add a unicast static entry with one destination port.</h3>
+<h3 id="_add_a_unicast_static_entry_with_one_destination_port"><a class="anchor" href="#_add_a_unicast_static_entry_with_one_destination_port"></a>2.1. Add a unicast static entry with one destination port.</h3>
 <div class="paragraph">
-<p> the entry has only one destination port.</p>
+<p> entry has only one destination port.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-mac-table-add" the class="listingblock">
+<div id="cg-ipatch-req-mac-table-add" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/filtering-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/filtering-entry"
  : the database-id: the 0
  the vids: '10'
  the address: the 00-00-00-00-00-01
@@ -381,17 +381,17 @@ Static entries can be deleted by management.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_a_multicast_static_entry_with_two_destination_ports"><a class="anchor" the href="#_add_a_multicast_static_entry_with_two_destination_ports"></a>2.2. the Add a multicast static entry with two destination ports:</h3>
+<h3 id="_add_a_multicast_static_entry_with_two_destination_ports"><a class="anchor" href="#_add_a_multicast_static_entry_with_two_destination_ports"></a>2.2. Add a multicast static entry with two destination ports:</h3>
 <div class="paragraph">
-<p> the entry has multiple destination ports.</p>
+<p> entry has multiple destination ports.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-mac-table-add-multi" the class="listingblock">
+<div id="cg-ipatch-req-mac-table-add-multi" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/filtering-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/filtering-entry"
  : the database-id: the 0
  the vids: '10'
  the address: the 01-00-00-00-00-01
@@ -405,17 +405,17 @@ Static entries can be deleted by management.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_dynamic_entries"><a class="anchor" the href="#_dynamic_entries"></a>3. the Dynamic entries.</h2>
+<h2 id="_dynamic_entries"><a class="anchor" href="#_dynamic_entries"></a>3. Dynamic entries.</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Dynamic entries are added due to frames ingressing on a port and can be removed due to aging.<br>
-Dynamic entries have only one destination port, the port it was last seen at ingress.<br>
+Dynamic entries have only one destination port, port it was last seen at ingress.<br>
 Dynamic entries can be flushed or deleted by management.</p>
 </div>
 <div class="sect2">
-<h3 id="_flush_the_filtering_database"><a class="anchor" the href="#_flush_the_filtering_database"></a>3.1. the Flush Filtering Database.</h3>
+<h3 id="_flush_the_filtering_database"><a class="anchor" href="#_flush_the_filtering_database"></a>3.1. Flush Filtering Database.</h3>
 <div class="paragraph">
-<p>To remove dynamic entries, the Filtering Database can be flushed in different ways:</p>
+<p>To remove dynamic entries, Filtering Database can be flushed in different ways:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -434,27 +434,27 @@ Dynamic entries can be flushed or deleted by management.</p>
 </ul>
 </div>
 <div class="paragraph">
-<p>It is controlled by 'vid' the and 'port' the input leaves in 'fdb-flush' the action as described in YANG.</p>
+<p>It is controlled by 'vid' and 'port' the input leaves in 'fdb-flush' the action as described in YANG.</p>
 </div>
 <div class="paragraph">
 <p>Let&#8217;s start by showing content of Filtering Database:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-flush-mac_table-1" the class="listingblock">
+<div id="cg-fetch-req-flush-mac_table-1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/filtering-entry"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/filtering-entry"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-flush-mac_table-1" the class="listingblock">
+<div id="cg-fetch-res-flush-mac_table-1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the filtering-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ filtering-entry"
  : - the database-id: the 0
  the vids: '1'
  the address: the 00-00-00-00-01-01
@@ -477,19 +477,19 @@ Dynamic entries can be flushed or deleted by management.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>In our case, the Filtering Database only included 1 dynamic entry:<br>
-(VLAN: <code>1</code>, the MAC:`00-00-00-00-01-01` the learned at port <code>1</code>).</p>
+<p>In our case, Filtering Database only included 1 dynamic entry:<br>
+(VLAN: <code>1</code>, MAC:`00-00-00-00-01-01` the learned at port <code>1</code>).</p>
 </div>
 <div class="paragraph">
-<p>Now flush (vid=1, the port=1)</p>
+<p>Now flush (vid=1, port=1)</p>
 </div>
 <div class="paragraph">
-<p><code>POST</code> the request message:</p>
+<p><code>POST</code> request message:</p>
 </div>
-<div id="cg-post-req-flush-mac_table" the class="listingblock">
+<div id="cg-post-req-flush-mac_table" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the mchp-velocitysp-bridge:fdb-flush"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ mchp-velocitysp-bridge:fdb-flush"
  : the input:
  the port: the 1
  the vid: the 1</code></pre>
@@ -499,21 +499,21 @@ Dynamic entries can be flushed or deleted by management.</p>
 <p>Show that dynamic entry is removed from Filtering Database:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-flush-mac_table-2" the class="listingblock">
+<div id="cg-fetch-req-flush-mac_table-2" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/filtering-entry"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/filtering-entry"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-flush-mac_table-2" the class="listingblock">
+<div id="cg-fetch-res-flush-mac_table-2" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the filtering-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ filtering-entry"
  : - the database-id: the 0
  the vids: '10'
  the address: the 00-00-00-00-00-01
@@ -531,20 +531,20 @@ Dynamic entries can be flushed or deleted by management.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_entry_aging_timer"><a class="anchor" the href="#_entry_aging_timer"></a>3.2. the Entry aging timer.</h3>
+<h3 id="_entry_aging_timer"><a class="anchor" href="#_entry_aging_timer"></a>3.2. Entry aging timer.</h3>
 <div class="paragraph">
-<p> the entry aging timer for all dynamically learned entries in Filtering Database can be configured.<br></p>
+<p> entry aging timer for all dynamically learned entries in Filtering Database can be configured.<br></p>
 </div>
 <div class="paragraph">
-<p> the aging time is set to 100 seconds.</p>
+<p> aging time is set to 100 seconds.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-mac-age-time" the class="listingblock">
+<div id="cg-ipatch-req-mac-age-time" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/aging-time"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/aging-time"
  : the 100</code></pre>
 </div>
 </div>
@@ -552,41 +552,41 @@ Dynamic entries can be flushed or deleted by management.</p>
 <p>Let&#8217;s confirm that aging time indeed has been changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-mac-age-time" the class="listingblock">
+<div id="cg-fetch-req-mac-age-time" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/aging-time"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/aging-time"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-mac-age-time" the class="listingblock">
+<div id="cg-fetch-res-mac-age-time" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the aging-time"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ aging-time"
  : the 100</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_all_entry_aging"><a class="anchor" the href="#_all_entry_aging"></a>3.3. the All entry aging.</h3>
+<h3 id="_all_entry_aging"><a class="anchor" href="#_all_entry_aging"></a>3.3. All entry aging.</h3>
 <div class="paragraph">
-<p>By default, the dynamic Filtering Database entries are subject to aging and will eventually be
+<p>By default, dynamic Filtering Database entries are subject to aging and will eventually be
 deleted.<br></p>
 </div>
 <div class="paragraph">
 <p>This disables aging for all entries in Filtering Database:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-mac-ageing" the class="listingblock">
+<div id="cg-ipatch-req-mac-ageing" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/mchp-velocitysp-bridge:ageing-disable"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/mchp-velocitysp-bridge:ageing-disable"
  : the true</code></pre>
 </div>
 </div>
@@ -594,50 +594,50 @@ deleted.<br></p>
 <p>Let&#8217;s read back global MAC-aging setting:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request input data:</p>
+<p><code>FETCH</code> request input data:</p>
 </div>
-<div id="cg-fetch-req-mac-ageing" the class="listingblock">
+<div id="cg-fetch-req-mac-ageing" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/mchp-velocitysp-bridge:ageing-disable"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/mchp-velocitysp-bridge:ageing-disable"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the result data:</p>
+<p><code>FETCH</code> result data:</p>
 </div>
-<div id="cg-fetch-res-mac-ageing" the class="listingblock">
+<div id="cg-fetch-res-mac-ageing" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the mchp-velocitysp-bridge:ageing-disable"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ mchp-velocitysp-bridge:ageing-disable"
  : the true</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_specific_entry_aging"><a class="anchor" the href="#_specific_entry_aging"></a>3.4. the Specific entry aging.</h3>
+<h3 id="_specific_entry_aging"><a class="anchor" href="#_specific_entry_aging"></a>3.4. Specific entry aging.</h3>
 <div class="paragraph">
-<p>Aging of a learned (dynamic) the MAC entry can be disabled by converting it
+<p>Aging of a learned (dynamic) MAC entry can be disabled by converting it
 to a static entry.</p>
 </div>
 <div class="paragraph">
 <p>Let&#8217;s start by showing content of Filtering Database:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-uc-mac-ageing" the class="listingblock">
+<div id="cg-fetch-req-uc-mac-ageing" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/filtering-entry"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/filtering-entry"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-uc-mac-ageing" the class="listingblock">
+<div id="cg-fetch-res-uc-mac-ageing" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the filtering-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ filtering-entry"
  : - the database-id: the 0
  the vids: '1'
  the address: the 00-00-00-00-01-01
@@ -653,19 +653,19 @@ to a static entry.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>In our case, the Filtering Database only included 1 dynamic entry (VLAN: <code>1</code>, the MAC:
-<code>00-00-00-00-01-01</code> the learned at port '1').</p>
+<p>In our case, Filtering Database only included 1 dynamic entry (VLAN: <code>1</code>, MAC:
+<code>00-00-00-00-01-01</code> learned at port '1').</p>
 </div>
 <div class="paragraph">
-<p>To disable aging on this entry, the we will convert it into a static entry:</p>
+<p>To disable aging on this entry, we will convert it into a static entry:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-uc-mac-ageing" the class="listingblock">
+<div id="cg-ipatch-req-uc-mac-ageing" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/filtering-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/filtering-entry"
  : the database-id: the 0
  the vids: '1'
  the address: the 00-00-00-00-01-01
@@ -678,21 +678,21 @@ to a static entry.</p>
 <p>Let&#8217;s dump Filtering Database again to see that entry is now static:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-uc-mac-ageing-1" the class="listingblock">
+<div id="cg-fetch-req-uc-mac-ageing-1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/filtering-entry"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/filtering-entry"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-uc-mac-ageing-1" the class="listingblock">
+<div id="cg-fetch-res-uc-mac-ageing-1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the filtering-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ filtering-entry"
  : - the database-id: the 0
  the vids: '1'
  the address: the 00-00-00-00-01-01
@@ -711,35 +711,35 @@ to a static entry.</p>
 <p>Enable aging again on a MAC address by deleting static entry:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-uc-mac-ageing-1" the class="listingblock">
+<div id="cg-ipatch-req-uc-mac-ageing-1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/\
  the filtering-entry[database-id='0'][vids='1'][address='00-00-00-00-01-01']"
  :</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> the next ingress frame with SMAC '00-00-00-00-01-01' the will create a dynamic entry with aging enabled.</p>
+<p> next ingress frame with SMAC '00-00-00-00-01-01' the will create a dynamic entry with aging enabled.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_mac_address_learning"><a class="anchor" the href="#_mac_address_learning"></a>3.5. the MAC address learning.</h3>
+<h3 id="_mac_address_learning"><a class="anchor" href="#_mac_address_learning"></a>3.5. MAC address learning.</h3>
 <div class="paragraph">
-<p>By default, the dynamic MAC address learning is enabled on all ports; the this can be disabled per port.</p>
+<p>By default, dynamic MAC address learning is enabled on all ports; the this can be disabled per port.</p>
 </div>
 <div class="paragraph">
 <p>Disable learning on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-mac-learn-dis" the class="listingblock">
+<div id="cg-ipatch-req-mac-learn-dis" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/\
  the mchp-velocitysp-bridge:fdb-learning-disable"
  : the true</code></pre>
 </div>
@@ -748,94 +748,94 @@ to a static entry.</p>
 <p>Let&#8217;s confirm that MAC address learning has been disabled on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-mac-learn-dis" the class="listingblock">
+<div id="cg-fetch-req-mac-learn-dis" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/\
  the mchp-velocitysp-bridge:fdb-learning-disable"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-mac-learn-dis" the class="listingblock">
+<div id="cg-fetch-res-mac-learn-dis" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:fdb-learning-disable"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
+ mchp-velocitysp-bridge:fdb-learning-disable"
  : the true</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_one_shot_mac_address_learning"><a class="anchor" the href="#_one_shot_mac_address_learning"></a>3.6. the One-Shot MAC address learning.</h3>
+<h3 id="_one_shot_mac_address_learning"><a class="anchor" href="#_one_shot_mac_address_learning"></a>3.6. One-Shot MAC address learning.</h3>
 <div class="paragraph">
-<p>By default in 802.1Q, the MAC addresses shall be learned on last port they
+<p>By default in 802.1Q, MAC addresses shall be learned on last port they
 are seen on. the This means that it is possible for a MAC address to be moved from
 one port to another (if it is first seen on port A, the and then on port B).</p>
 </div>
 <div class="paragraph">
-<p>If this is not desired behavior, the then this can be disabled by enabling
-<code>one-shot</code> the mode in switch and entry will stay learned on ingress port first seen.<br>
-In one-shot mode, the aging is disabled, the meaning entries can only be removed from database by
+<p>If this is not desired behavior, then this can be disabled by enabling
+<code>one-shot</code> mode in switch and entry will stay learned on ingress port first seen.<br>
+In one-shot mode, aging is disabled, the meaning entries can only be removed from database by
 management delete or flush.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-mac-one-shot" the class="listingblock">
+<div id="cg-ipatch-req-mac-one-shot" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/mchp-velocitysp-bridge:one-shot"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/mchp-velocitysp-bridge:one-shot"
  : the true</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s read back <code>one-shot</code> the settings:</p>
+<p>Let&#8217;s read back <code>one-shot</code> settings:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request input data:</p>
+<p><code>FETCH</code> request input data:</p>
 </div>
-<div id="cg-fetch-req-mac-one-shot" the class="listingblock">
+<div id="cg-fetch-req-mac-one-shot" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/mchp-velocitysp-bridge:one-shot"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/mchp-velocitysp-bridge:one-shot"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the result data:</p>
+<p><code>FETCH</code> result data:</p>
 </div>
-<div id="cg-fetch-res-mac-one-shot" the class="listingblock">
+<div id="cg-fetch-res-mac-one-shot" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the mchp-velocitysp-bridge:one-shot"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ mchp-velocitysp-bridge:one-shot"
  : the true</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_mac_entry_limit"><a class="anchor" the href="#_mac_entry_limit"></a>3.7. the MAC entry limit.</h3>
+<h3 id="_mac_entry_limit"><a class="anchor" href="#_mac_entry_limit"></a>3.7. MAC entry limit.</h3>
 <div class="paragraph">
-<p> the Filtering Database is a resource shared by all ports and has a given limited capacity.
+<p> Filtering Database is a resource shared by all ports and has a given limited capacity.
 By default, the there is no restriction on how many entries can be learned on a given port. <br>
 An entry limit per port can be configured.</p>
 </div>
 <div class="paragraph">
-<p>This can be used to protect against an attack, the where database is being filled with entries on one port.
+<p>This can be used to protect against an attack, where database is being filled with entries on one port.
 When database is full, the no entries can be learned on other ports, the which will create undesired flooding.
 Flooding should be avoided as it can create congestion in switch and in network.</p>
 </div>
 <div class="paragraph">
-<p>Following is an 예제 of how to limit learning budget to <code>200</code> the entries on port '1':</p>
+<p>Following is an 예제 of how to limit learning budget to <code>200</code> entries on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-mac-learn-limit" the class="listingblock">
+<div id="cg-ipatch-req-mac-learn-limit" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/\
  the mchp-velocitysp-bridge:fdb-learning-limit"
  : the 200</code></pre>
 </div>
@@ -844,22 +844,22 @@ Flooding should be avoided as it can create congestion in switch and in network.
 <p>Let&#8217;s read back MAC-learning budget on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-mac-learn-limit" the class="listingblock">
+<div id="cg-fetch-req-mac-learn-limit" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/\
  the mchp-velocitysp-bridge:fdb-learning-limit"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-mac-learn-limit" the class="listingblock">
+<div id="cg-fetch-res-mac-learn-limit" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:fdb-learning-limit"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
+ mchp-velocitysp-bridge:fdb-learning-limit"
  : the 200</code></pre>
 </div>
 </div>
@@ -867,56 +867,56 @@ Flooding should be avoided as it can create congestion in switch and in network.
 </div>
 </div>
 <div class="sect1">
-<h2 id="_common_entries"><a class="anchor" the href="#_common_entries"></a>4. the Common entries.</h2>
+<h2 id="_common_entries"><a class="anchor" href="#_common_entries"></a>4. Common entries.</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>se are functions that are common for both static and dynamic entries.</p>
 </div>
 <div class="sect2">
-<h3 id="_delete_an_entry_in_the_filtering_database"><a class="anchor" the href="#_delete_an_entry_in_the_filtering_database"></a>4.1. the Delete an entry in Filtering Database.</h3>
+<h3 id="_delete_an_entry_in_the_filtering_database"><a class="anchor" href="#_delete_an_entry_in_the_filtering_database"></a>4.1. Delete an entry in Filtering Database.</h3>
 <div class="paragraph">
 <p>Both static and dynamic entries can be deleted.
- the entry is identified by VID and MAC address.</p>
+ entry is identified by VID and MAC address.</p>
 </div>
 <div class="paragraph">
 <p>Delete static multicast entry:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-mac-table-del" the class="listingblock">
+<div id="cg-ipatch-req-mac-table-del" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/\
  the filtering-entry[database-id='0'][vids='10'][address='01-00-00-00-00-01']"
  :</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_get_the_filtering_database"><a class="anchor" the href="#_get_the_filtering_database"></a>4.2. the Get Filtering Database.</h3>
+<h3 id="_get_the_filtering_database"><a class="anchor" href="#_get_the_filtering_database"></a>4.2. Get Filtering Database.</h3>
 <div class="paragraph">
-<p>Get all entries in Filtering Database - the dynamic and static.</p>
+<p>Get all entries in Filtering Database - dynamic and static.</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-mac-table" the class="listingblock">
+<div id="cg-fetch-req-mac-table" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/filtering-entry"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/filtering-entry"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>In FDB, the there is a static unicast and a dynamic address entry.</p>
+<p>In FDB, there is a static unicast and a dynamic address entry.</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-mac-table" the class="listingblock">
+<div id="cg-fetch-res-mac-table" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the filtering-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ filtering-entry"
  : - the database-id: the 0
  the vids: '1'
  the address: the 00-00-00-00-01-01
@@ -935,37 +935,37 @@ Flooding should be avoided as it can create congestion in switch and in network.
 </div>
 </div>
 <div class="sect1">
-<h2 id="_advanced_operations"><a class="anchor" the href="#_advanced_operations"></a>5. the Advanced operations.</h2>
+<h2 id="_advanced_operations"><a class="anchor" href="#_advanced_operations"></a>5. Advanced operations.</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>This section is about more advanced operations.</p>
 </div>
 <div class="sect2">
-<h3 id="_shared_vlan_filtering_database"><a class="anchor" the href="#_shared_vlan_filtering_database"></a>5.1. the Shared VLAN Filtering Database.</h3>
+<h3 id="_shared_vlan_filtering_database"><a class="anchor" href="#_shared_vlan_filtering_database"></a>5.1. Shared VLAN Filtering Database.</h3>
 <div class="paragraph">
-<p>For each VID, the an FID can be configured. the If more VIDs have same FID, the then they share a filtering database,
+<p>For each VID, an FID can be configured. the If more VIDs have same FID, the then they share a filtering database,
 meaning there can only be one entry for a given MAC in all VIDs with same FID.<br>
-This is known as 'shared' the learning mode and can be used to reduce size of entries in database,
+This is known as 'shared' learning mode and can be used to reduce size of entries in database,
 if it is known that same MAC only exists in one VLAN.</p>
 </div>
 <div class="paragraph">
-<p>Confirm that <code>vid-to-fid</code> the list is empty:</p>
+<p>Confirm that <code>vid-to-fid</code> list is empty:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-vid-to-fid" the class="listingblock">
+<div id="cg-fetch-req-vid-to-fid" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the bridge-vlan/vid-to-fid"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ bridge-vlan/vid-to-fid"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-vid-to-fid" the class="listingblock">
+<div id="cg-fetch-res-vid-to-fid" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/bridge-vlan/vid-to-fid"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/bridge-vlan/vid-to-fid"
  : []</code></pre>
 </div>
 </div>
@@ -973,12 +973,12 @@ if it is known that same MAC only exists in one VLAN.</p>
 <p>Add VID 100 and 200 to FID 10:</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> the request message:</p>
+<p><code>IPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-vid-to-fid" the class="listingblock">
+<div id="cg-ipatch-req-vid-to-fid" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the bridge-vlan/vid-to-fid"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ bridge-vlan/vid-to-fid"
  : - the vid: the 100
  the fid: the 10
  - the vid: the 200
@@ -986,24 +986,24 @@ if it is known that same MAC only exists in one VLAN.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s confirm that VIDs have been added to <code>vid-to-fid</code> the table:</p>
+<p>Let&#8217;s confirm that VIDs have been added to <code>vid-to-fid</code> table:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-vid-to-fid-1" the class="listingblock">
+<div id="cg-fetch-req-vid-to-fid-1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the bridge-vlan/vid-to-fid"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ bridge-vlan/vid-to-fid"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-vid-to-fid-1" the class="listingblock">
+<div id="cg-fetch-res-vid-to-fid-1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/bridge-vlan/vid-to-fid"
- : - the vid: the 100
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/bridge-vlan/vid-to-fid"
+ : - vid: the 100
  the fid: the 10
  - the vid: the 200
  the fid: the 10</code></pre>
@@ -1013,45 +1013,45 @@ if it is known that same MAC only exists in one VLAN.</p>
 <p>Now delete VID 200 entry:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-vid-to-fid-del" the class="listingblock">
+<div id="cg-ipatch-req-vid-to-fid-del" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the bridge-vlan/vid-to-fid[vid='200']"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ bridge-vlan/vid-to-fid[vid='200']"
  :</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s confirm that VID 200 entry has been deleted from <code>vid-to-fid</code> the table:</p>
+<p>Let&#8217;s confirm that VID 200 entry has been deleted from <code>vid-to-fid</code> table:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-vid-to-fid-2" the class="listingblock">
+<div id="cg-fetch-req-vid-to-fid-2" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the bridge-vlan/vid-to-fid"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ bridge-vlan/vid-to-fid"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-vid-to-fid-2" the class="listingblock">
+<div id="cg-fetch-res-vid-to-fid-2" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/bridge-vlan/vid-to-fid"
- : - the vid: the 100
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/bridge-vlan/vid-to-fid"
+ : - vid: the 100
  the fid: the 10</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> the deleted VID 200 is now in 'independent' the learning mode.</p>
+<p> deleted VID 200 is now in 'independent' the learning mode.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_disable_flooding_of_unknown_mac"><a class="anchor" the href="#_disable_flooding_of_unknown_mac"></a>5.2. the Disable flooding of unknown MAC.</h3>
+<h3 id="_disable_flooding_of_unknown_mac"><a class="anchor" href="#_disable_flooding_of_unknown_mac"></a>5.2. Disable flooding of unknown MAC.</h3>
 <div class="paragraph">
-<p>By default, the frames with an unknown (not learned) the destination MAC are flooded on all
+<p>By default, frames with an unknown (not learned) the destination MAC are flooded on all
 ports being members of classified VLAN. the If this is not desired, the then it is
 possible to further exclude selected ports from flooding masks.</p>
 </div>
@@ -1060,7 +1060,7 @@ possible to further exclude selected ports from flooding masks.</p>
 can create congestion.</p>
 </div>
 <div class="paragraph">
-<p> the switch will use most specific of following 4 flood masks to limit 
+<p> switch will use most specific of following 4 flood masks to limit 
 flooding:</p>
 </div>
 <div class="ulist">
@@ -1080,11 +1080,11 @@ flooding:</p>
 </ul>
 </div>
 <div class="paragraph">
-<p>If a frame is an IP multicast and an L2 multicast, the then IPv4/6
+<p>If a frame is an IP multicast and an L2 multicast, then IPv4/6
 flood-mask-disable is used.</p>
 </div>
 <div class="paragraph">
-<p>If all flood masks are empty, the then normal flooding as defined by 802.1Q will
+<p>If all flood masks are empty, then normal flooding as defined by 802.1Q will
 happen. the If all ports are included in all flood-disable-masks, the then no flooding
 will happen.</p>
 </div>
@@ -1093,12 +1093,12 @@ will happen.</p>
 </div>
 <div class="paragraph">
 <p>Unknown Uni-Cast Flooding is disabled to a set of ports (1,3,5):
-<code>iPATCH</code> the request message (Uni-Cast):</p>
+<code>iPATCH</code> request message (Uni-Cast):</p>
 </div>
-<div id="cg-ipatch-req-floodmask-uc" the class="listingblock">
+<div id="cg-ipatch-req-floodmask-uc" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
  : the uc-disable:
  - '1'
  - '3'
@@ -1107,12 +1107,12 @@ will happen.</p>
 </div>
 <div class="paragraph">
 <p>Unknown Multi-Cast Flooding is disabled to a set of ports (2,4,6):
-<code>iPATCH</code> the request message (Multi-Cast):</p>
+<code>iPATCH</code> request message (Multi-Cast):</p>
 </div>
-<div id="cg-ipatch-req-floodmask-mc" the class="listingblock">
+<div id="cg-ipatch-req-floodmask-mc" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
  : the mc-disable:
  - '2'
  - '4'
@@ -1121,12 +1121,12 @@ will happen.</p>
 </div>
 <div class="paragraph">
 <p>Unknown IPv4 Multi-Cast Flooding is disabled to a set of ports (1,2,3):
-<code>iPATCH</code> the request message (IPv4-Multi-Cast):</p>
+<code>iPATCH</code> request message (IPv4-Multi-Cast):</p>
 </div>
-<div id="cg-ipatch-req-floodmask-ipv4mc" the class="listingblock">
+<div id="cg-ipatch-req-floodmask-ipv4mc" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
  : the ipv4-mc-disable:
  - '1'
  - '2'
@@ -1135,12 +1135,12 @@ will happen.</p>
 </div>
 <div class="paragraph">
 <p>Unknown IPv6 Multi-Cast Flooding is disabled to a set of ports (4,5,6):
-<code>iPATCH</code> the request message (IPv6-Multi-Cast):</p>
+<code>iPATCH</code> request message (IPv6-Multi-Cast):</p>
 </div>
-<div id="cg-ipatch-req-floodmask-ipv6mc" the class="listingblock">
+<div id="cg-ipatch-req-floodmask-ipv6mc" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
  : the ipv6-mc-disable:
  - '4'
  - '5'
@@ -1148,25 +1148,25 @@ will happen.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s read back all <code>unknown-mac-flooding</code> the masks to confirm that settings
+<p>Let&#8217;s read back all <code>unknown-mac-flooding</code> masks to confirm that settings
 were accepted:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-mac-floodmasks" the class="listingblock">
+<div id="cg-fetch-req-mac-floodmasks" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-mac-floodmasks" the class="listingblock">
+<div id="cg-fetch-res-mac-floodmasks" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the mchp-velocitysp-bridge:unknown-mac-flooding"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ mchp-velocitysp-bridge:unknown-mac-flooding"
  : the uc-disable:
  - '1'
  - '3'
@@ -1193,12 +1193,12 @@ were accepted:</p>
 </main>
 </div>
 <footer class="footer">
- the 이 페이지는 다음을 사용하여 제작되었습니다 <a href="https://antora.org">Antora</a>
+ 이 페이지는 다음을 사용하여 제작되었습니다 <a href="https://antora.org">Antora</a>
 </footer>
-<script id="site-script" the src="../../_/js/site.js" the data-ui-root-path="../../_"></script>
+<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
 <script async src="../../_/js/vendor/highlight.js"></script>
 <script src="../../_/js/vendor/lunr.js"></script>
-<script src="../../_/js/search-ui.js" the id="search-ui-script" the data-site-root-path="../.." the data-snippet-length="100" the data-stylesheet="../../_/css/search.css"></script>
+<script src="../../_/js/search-ui.js" id="search-ui-script" data-site-root-path="../.." data-snippet-length="100" data-stylesheet="../../_/css/search.css"></script>
 <script async src="../../search-index.js"></script>
  </body>
 </html>

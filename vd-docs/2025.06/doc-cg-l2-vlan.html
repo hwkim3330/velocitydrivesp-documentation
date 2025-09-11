@@ -2,23 +2,23 @@
 <html lang="en">
  <head>
  <meta charset="utf-8">
- <meta name="viewport" the content="width=device-width,initial-scale=1">
- <title>Virtual LAN 구성 Guide (VLAN) :: the VelocityDRIVE-SP Documentation</title>
- <meta name="generator" the content="Antora 3.1.10">
- <link rel="stylesheet" the href="../../_/css/site.css">
- <link rel="icon" the href="../../_/img/favicon.ico" the type="image/x-icon">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Virtual LAN 구성 Guide (VLAN) :: VelocityDRIVE-SP Documentation</title>
+ <meta name="generator" content="Antora 3.1.10">
+ <link rel="stylesheet" href="../../_/css/site.css">
+ <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
  </head>
  <body class="article">
 <header class="header">
  <nav class="navbar">
  <div class="navbar-brand">
- <a class="navbar-item" the href="../..">VelocityDRIVE-SP 문서</a>
+ <a class="navbar-item" href="../..">VelocityDRIVE-SP 문서</a>
  <div class="navbar-item search hide-for-print">
- <div id="search-field" the class="field">
- <input id="search-input" the type="text" the placeholder="문서 검색">
+ <div id="search-field" class="field">
+ <input id="search-input" type="text" placeholder="문서 검색">
  </div>
  </div>
- <button class="navbar-burger" the aria-controls="topbar-nav" the aria-expanded="false" the aria-label="네비게이션 토글">
+ <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="네비게이션 토글">
  <span></span>
  <span></span>
  <span></span>
@@ -27,223 +27,223 @@
  </nav>
 </header>
 <div class="body">
-<div class="nav-container" the data-component="vd-docs" the data-version="2025.06">
+<div class="nav-container" data-component="vd-docs" data-version="2025.06">
  <aside class="nav">
  <div class="panels">
-<div class="nav-panel-menu is-active" the data-panel="menu">
+<div class="nav-panel-menu is-active" data-panel="menu">
  <nav class="nav-menu">
- <button class="nav-menu-toggle" the aria-label="확장/축소 토글" the style="display: the none"></button>
+ <button class="nav-menu-toggle" aria-label="확장/축소 토글" style="display: none"></button>
  <h3 class="title"><a href="doc-intro.html">문서</a></h3>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="0">
+ <li class="nav-item" data-depth="0">
 <ul class="nav-list">
- <li class="nav-item" the data-depth="1">
- <a class="nav-link" the href="doc-intro.html">소개</a>
+ <li class="nav-item" data-depth="1">
+ <a class="nav-link" href="doc-intro.html">소개</a>
  </li>
- <li class="nav-item" the data-depth="1">
- <a class="nav-link" the href="doc-getting-started.html">시작 가이드</a>
+ <li class="nav-item" data-depth="1">
+ <a class="nav-link" href="doc-getting-started.html">시작 가이드</a>
  </li>
- <li class="nav-item" the data-depth="1">
- <a class="nav-link" the href="doc-cg-relnote.html">릴리스 노트</a>
+ <li class="nav-item" data-depth="1">
+ <a class="nav-link" href="doc-cg-relnote.html">릴리스 노트</a>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-cg.html">구성 가이드</a>
+ <a class="nav-link" href="doc-cg.html">구성 가이드</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">인터페이스</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-if-naming.html">네이밍</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-if-naming.html">네이밍</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-if-port.html">포트</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-if-port.html">포트</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-if-qos.html">QoS</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-if-aggr.html">링크 집계</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-if-aggr.html">링크 집계</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-cg-l2.html">L2 전달</a>
+ <a class="nav-link" href="doc-cg-l2.html">L2 전달</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-fdb.html">FDB</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
  </li>
- <li class="nav-item is-current-page" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-vlan.html">VLAN</a>
+ <li class="nav-item is-current-page" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-mirror.html">미러링</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-mirror.html">미러링</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-acl.html">ACL</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-l2-redbox.html">RedBox</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-cg-l3.html">L3 전달 (라우팅)</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-cg-l3.html">L3 전달 (라우팅)</a>
  </li>
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">TSN</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-tsn-tas.html">TAS</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-tsn-tas.html">TAS</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-tsn-psfp.html">PSFP</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-tsn-psfp.html">PSFP</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">관리</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-system.html">시스템</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-system.html">시스템</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-ip.html">IP 기반 관리</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-ip.html">IP 기반 관리</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-coap.html">CoAP 보안</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-coap.html">CoAP 보안</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-lldp.html">LLDP</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-lldp.html">LLDP</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-cy.html">CORECONF YANG</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF YANG</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-fwup.html">펌웨어 업데이트</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-fwup.html">펌웨어 업데이트</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-cg-mgmt-hw.html">하드웨어</a>
- </li>
-</ul>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-cg-mgmt-hw.html">하드웨어</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
- <a class="nav-link" the href="_attachments/yang-catalog.html">YANG 카탈로그</a>
+</ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
+ <a class="nav-link" href="_attachments/yang-catalog.html">YANG 카탈로그</a>
+ </li>
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-sw-packets.html">SW 패킷</a>
+ <a class="nav-link" href="doc-sw-packets.html">SW 패킷</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-sw-sbom.html">SBOM</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-sw-sbom.html">SBOM</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-evb.html">평가 보드</a>
+ <a class="nav-link" href="doc-evb.html">평가 보드</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-evb-lan966x.html">LAN966x EVB</a>
+ <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan966x-strapping.html">스트래핑 모드</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan966x-strapping.html">스트래핑 모드</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan966x-debrick.html">플래싱 및 디브릭</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan966x-debrick.html">플래싱 및 디브릭</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="2">
+ <li class="nav-item" data-depth="2">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-evb-lan969x.html">LAN969x 평가보드</a>
+ <a class="nav-link" href="doc-evb-lan969x.html">LAN969x 평가보드</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-fw-files.html">펌웨어 파일 유형</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-fw-files.html">펌웨어 파일 유형</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-strapping.html">스트래핑 모드</a>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-strapping.html">스트래핑 모드</a>
  </li>
- <li class="nav-item" the data-depth="3">
- <a class="nav-link" the href="doc-evb-lan969x-debrick.html">플래싱 및 디브릭</a>
- </li>
-</ul>
+ <li class="nav-item" data-depth="3">
+ <a class="nav-link" href="doc-evb-lan969x-debrick.html">플래싱 및 디브릭</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+</ul>
+ </li>
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
- <a class="nav-link" the href="doc-tailor.html">SW 사용자 정의</a>
+ <a class="nav-link" href="doc-tailor.html">SW 사용자 정의</a>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tailor-getting-started.html">시작 가이드</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tailor-getting-started.html">시작 가이드</a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tailor-sw-variants.html">SW 변형</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tailor-sw-variants.html">SW 변형</a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tailor-boardconf.html">보드 구성</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tailor-boardconf.html">보드 구성</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">SW 디버깅</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-dbg-trace.html">추적</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-dbg-trace.html">추적</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">지원 도구</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-sup-ct.html">VelocityDRIVE-CT</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-sup-ct.html">VelocityDRIVE-CT</a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-sup-gh.html">지원 스크립트</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-sup-gh.html">지원 스크립트</a>
  </li>
 </ul>
  </li>
- <li class="nav-item" the data-depth="1">
+ <li class="nav-item" data-depth="1">
  <button class="nav-item-toggle"></button>
  <span class="nav-text">기술</span>
 <ul class="nav-list">
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tech-mup1.html"><code>MUP1</code></a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tech-mup1.html"><code>MUP1</code></a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tech-yang.html">YANG</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tech-yang.html">YANG</a>
  </li>
- <li class="nav-item" the data-depth="2">
- <a class="nav-link" the href="doc-tech-cc.html">CORECONF</a>
+ <li class="nav-item" data-depth="2">
+ <a class="nav-link" href="doc-tech-cc.html">CORECONF</a>
  </li>
 </ul>
  </li>
@@ -252,7 +252,7 @@
 </ul>
  </nav>
 </div>
-<div class="nav-panel-explore" the data-panel="explore">
+<div class="nav-panel-explore" data-panel="explore">
  <div class="context">
  <span class="title">문서</span>
  <span class="version">2025.06</span>
@@ -275,10 +275,10 @@
  </aside>
 </div>
 <main class="article">
-<div class="toolbar" the role="navigation">
+<div class="toolbar" role="navigation">
 <button class="nav-toggle"></button>
- <a href="doc-intro.html" the class="home-link"></a>
-<nav class="breadcrumbs" the aria-label="breadcrumbs">
+ <a href="doc-intro.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
  <ul>
  <li><a href="doc-intro.html">문서</a></li>
  <li><a href="doc-cg.html">구성 가이드</a></li>
@@ -287,49 +287,49 @@
  </ul>
 </nav>
 <div class="page-versions">
- <button class="version-menu-toggle" the title="페이지의 다른 버전 보기">2025.06</button>
+ <button class="version-menu-toggle" title="페이지의 다른 버전 보기">2025.06</button>
  <div class="version-menu">
- <a class="version is-current" the href="doc-cg-l2-vlan.html">2025.06</a>
- <a class="version" the href="../2025.03/doc-cg-l2-vlan.html">2025.03</a>
+ <a class="version is-current" href="doc-cg-l2-vlan.html">2025.06</a>
+ <a class="version" href="../2025.03/doc-cg-l2-vlan.html">2025.03</a>
  </div>
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" the data-title="Contents" the data-levels="3">
+<aside class="toc sidebar" data-title="Contents" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
 <h1 class="page">Virtual LAN 구성 Guide (VLAN)</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" the href="#_introduction"></a>1. the Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>This document describes VLAN-related 구성 and retrieval of status information.</p>
 </div>
 <div class="paragraph">
-<p>An Ethernet VLAN (Virtual Local Area Network) the is a technology that allows segmentation of a physical network into
+<p>An Ethernet VLAN (Virtual Local Area Network) is a technology that allows segmentation of a physical network into
 multiple logical networks, the improving network performance, the enhancing security, the and simplifying management.</p>
 </div>
 <div class="sect2">
-<h3 id="_basic_concepts"><a class="anchor" the href="#_basic_concepts"></a>1.1. the Basic Concepts</h3>
+<h3 id="_basic_concepts"><a class="anchor" href="#_basic_concepts"></a>1.1. Basic Concepts</h3>
 <div class="ulist">
 <ul>
 <li>
-<p>Segmentation: the VLANs divide a single physical network into multiple logical networks.
+<p>Segmentation: VLANs divide a single physical network into multiple logical networks.
 Each VLAN acts as a separate forwarding and learning domain, the separating frames from devices in 
 different VLANs.</p>
 </li>
 <li>
-<p>Tagging: the VLANs use frame tagging (IEEE 802.1Q) the to identify which VLAN a particular Ethernet frame belongs to.</p>
+<p>Tagging: VLANs use frame tagging (IEEE 802.1Q) the to identify which VLAN a particular Ethernet frame belongs to.</p>
 </li>
 <li>
-<p>VLAN ID: the Each VLAN is assigned a unique identifier called a VLAN ID, the which ranges from 1 to 4094.</p>
+<p>VLAN ID: Each VLAN is assigned a unique identifier called a VLAN ID, the which ranges from 1 to 4094.</p>
 </li>
 </ul>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_how_vlans_work"><a class="anchor" the href="#_how_vlans_work"></a>1.2. the How VLANs Work</h3>
+<h3 id="_how_vlans_work"><a class="anchor" href="#_how_vlans_work"></a>1.2. How VLANs Work</h3>
 <div class="paragraph">
 <p>VLANs are configured on network switches with a number of member ports.
 Frames in a VLAN can only be forwarded between member ports.</p>
@@ -337,11 +337,11 @@ Frames in a VLAN can only be forwarded between member ports.</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Access Ports: the se ports are assigned to a single VLAN and are typically used to connect end devices
+<p>Access Ports: se ports are assigned to a single VLAN and are typically used to connect end devices
 like computers and printers.<br></p>
 </li>
 <li>
-<p>Trunk Ports: the se ports can carry traffic from multiple VLANs and are used to connect switches to each
+<p>Trunk Ports: se ports can carry traffic from multiple VLANs and are used to connect switches to each
 other. the Frame tagging is used to identify which VLAN traffic belongs to.</p>
 </li>
 </ul>
@@ -352,114 +352,114 @@ other. the Frame tagging is used to identify which VLAN traffic belongs to.</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Access Ports: the When a frame ingresses port, the it is classified to VLAN ID associated with that port.
+<p>Access Ports: When a frame ingresses port, the it is classified to VLAN ID associated with that port.
 Any tag in frame is preserved.
 When a frame egresses port, the a tag is NOT pushed with classified VLAN ID.</p>
 </li>
 <li>
-<p>Trunk Ports: the When a frame ingresses port, the it is classified to VLAN ID based on VID in tag.
+<p>Trunk Ports: When a frame ingresses port, the it is classified to VLAN ID based on VID in tag.
  the tag in frame is NOT preserved (popped).
 When a frame egresses port, the a tag is pushed with classified VLAN ID.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>When a switch receives a frame, the it uses classified VLAN ID and forwards frame only
+<p>When a switch receives a frame, it uses classified VLAN ID and forwards frame only
 to ports that are part of that VLAN.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="vlan-custom-et"><a class="anchor" the href="#vlan-custom-et"></a>2. the Custom EtherType</h2>
+<h2 id="vlan-custom-et"><a class="anchor" href="#vlan-custom-et"></a>2. Custom EtherType</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p> the switch can be configured with a Custom EtherType that can be recognized Tag EtherType on a Custom-Tag aware port.<br>
- the port type has to be configured as <code>provider-custom-network-port</code> the to be Custom-Tag aware.</p>
+<p> switch can be configured with a Custom EtherType that can be recognized Tag EtherType on a Custom-Tag aware port.<br>
+ port type has to be configured as <code>provider-custom-network-port</code> to be Custom-Tag aware.</p>
 </div>
 <div class="paragraph">
-<p>In following, the interface (port) the name '1' the is used.</p>
+<p>In following, interface (port) the name '1' the is used.</p>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s see that port type is <code>d-bridge-port</code> (TAG un-aware) the by default:</p>
+<p>Let&#8217;s see that port type is <code>d-bridge-port</code> (TAG un-aware) by default:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-custom-port-type" the class="listingblock">
+<div id="cg-fetch-req-custom-port-type" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/port-type"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/port-type"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-custom-port-type" the class="listingblock">
+<div id="cg-fetch-res-custom-port-type" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
- the port-type"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
+ port-type"
  : the ieee802-dot1q-bridge:d-bridge-port</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s see that switch Custom EtherType is 0x88A8 (S-TAG) the by default:</p>
+<p>Let&#8217;s see that switch Custom EtherType is 0x88A8 (S-TAG) by default:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-custom-etype" the class="listingblock">
+<div id="cg-fetch-req-custom-etype" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the mchp-velocitysp-bridge:custom-ethertype"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ mchp-velocitysp-bridge:custom-ethertype"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-custom-etype" the class="listingblock">
+<div id="cg-fetch-res-custom-etype" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/\
- the mchp-velocitysp-bridge:custom-ethertype"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/\
+ mchp-velocitysp-bridge:custom-ethertype"
  : the 88-A8</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> the following two requests will configure switch Custom EtherType to be 0x5555 and 
+<p> following two requests will configure switch Custom EtherType to be 0x5555 and 
 port type as Custom-Tag aware on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-custom-etype" the class="listingblock">
+<div id="cg-ipatch-req-custom-etype" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the mchp-velocitysp-bridge:custom-ethertype"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ mchp-velocitysp-bridge:custom-ethertype"
  : the 55-AA</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-custom-port-type" the class="listingblock">
+<div id="cg-ipatch-req-custom-port-type" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/port-type"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/port-type"
  : the mchp-velocitysp-bridge:provider-custom-network-port</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Now an ingress frame on port '1' the with an outer Tag containing EtherType 0x5555 is considered a
+<p>Now an ingress frame on port '1' with an outer Tag containing EtherType 0x5555 is considered a
 tagged frame and is classified to VLAN according to VID in Tag.
 On port '1' the egress, the a pushed Tag will contain EtherType 0x5555.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="vlan-dis-inner"><a class="anchor" the href="#vlan-dis-inner"></a>3. the Discard frames - the inner tag</h2>
+<h2 id="vlan-dis-inner"><a class="anchor" href="#vlan-dis-inner"></a>3. Discard frames - the inner tag</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Ingress frames can be discarded based on inner (second) the tag.
+<p>Ingress frames can be discarded based on inner (second) tag.
 By default, the there is no discard on inner tag enabled - the inner tag is considered as data.</p>
 </div>
 <div class="paragraph">
@@ -468,19 +468,19 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <div class="ulist">
 <ul>
 <li>
-<p>No Tag: the Discard if there is no inner tag - the tag is required.</p>
+<p>No Tag: Discard if there is no inner tag - the tag is required.</p>
 </li>
 <li>
-<p>Any Tag: the Discard if there is any tag - the tag is not accepted.</p>
+<p>Any Tag: Discard if there is any tag - the tag is not accepted.</p>
 </li>
 <li>
-<p>C-Tag: the Discard if there is a C-Tag (EtherType 0x8100).</p>
+<p>C-Tag: Discard if there is a C-Tag (EtherType 0x8100).</p>
 </li>
 <li>
-<p>S-Tag: the Discard if there is an S-Tag (EtherType 0x88A0).</p>
+<p>S-Tag: Discard if there is an S-Tag (EtherType 0x88A0).</p>
 </li>
 <li>
-<p>Custom Tag: the Discard if there is a Custom-Tag (EtherType XXXX).</p>
+<p>Custom Tag: Discard if there is a Custom-Tag (EtherType XXXX).</p>
 </li>
 </ul>
 </div>
@@ -488,35 +488,35 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <p>Let&#8217;s see that inner tag discard is not enabled by default:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-inner-tag" the class="listingblock">
+<div id="cg-fetch-req-inner-tag" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/\
  the mchp-velocitysp-bridge:inner-tag-discard"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-inner-tag" the class="listingblock">
+<div id="cg-fetch-res-inner-tag" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:inner-tag-discard"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
+ mchp-velocitysp-bridge:inner-tag-discard"
  : ''</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Discard any inner tag - the only allow single tagged frames:</p>
+<p>Discard any inner tag - only allow single tagged frames:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-inner-tag-any" the class="listingblock">
+<div id="cg-ipatch-req-inner-tag-any" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/\
  the mchp-velocitysp-bridge:inner-tag-discard"
  : the any-tag</code></pre>
 </div>
@@ -525,12 +525,12 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <p>Discard inner C-Tag:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-inner-tag-c" the class="listingblock">
+<div id="cg-ipatch-req-inner-tag-c" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/\
  the mchp-velocitysp-bridge:inner-tag-discard"
  : the c-tag</code></pre>
 </div>
@@ -539,43 +539,43 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <p>Let&#8217;s see that inner C-Tag discard is enabled:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-inner-tag-1" the class="listingblock">
+<div id="cg-fetch-req-inner-tag-1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/\
  the mchp-velocitysp-bridge:inner-tag-discard"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-inner-tag-1" the class="listingblock">
+<div id="cg-fetch-res-inner-tag-1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:inner-tag-discard"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
+ mchp-velocitysp-bridge:inner-tag-discard"
  : the c-tag</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_use_case_how_to_set_up_a_vlan"><a class="anchor" the href="#_use_case_how_to_set_up_a_vlan"></a>4. the Use case - the how to set up a VLAN</h2>
+<h2 id="_use_case_how_to_set_up_a_vlan"><a class="anchor" href="#_use_case_how_to_set_up_a_vlan"></a>4. Use case - the how to set up a VLAN</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>This use case will show an 예제 of how to set up VLANs in a network.<br></p>
 </div>
 <div class="paragraph">
 <p>Network view:<br>
-There are two switches (S1 and S2) the each with two Access ports and a Trunk port
+There are two switches (S1 and S2) each with two Access ports and a Trunk port
 connecting switch into a VLAN switched Network.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-ascii hljs" the data-lang="ascii"> +--+ +--+
+<pre class="highlightjs highlight"><code class="language-ascii hljs" data-lang="ascii"> +--+ +--+
 +---+--+---------+--+---+
-| the Port1 Port2 |
+| Port1 Port2 |
 | (S1) |
 | the Port3 |
 +----------+--+---------+
@@ -598,28 +598,28 @@ connecting switch into a VLAN switched Network.</p>
 <table>
 <tr>
 <td class="icon">
-<i class="fa icon-note" the title="참고"></i>
+<i class="fa icon-note" title="참고"></i>
 </td>
 <td class="content">
-In following, the we only show 구성 of one switch (S1).
+In following, we only show 구성 of one switch (S1).
 </td>
 </tr>
 </table>
 </div>
 <div class="paragraph">
 <p>Two 중요 concepts:<br>
-On a TAG un-aware port, the ingress frame (tagged or un-tagged) the is classified
+On a TAG un-aware port, ingress frame (tagged or un-tagged) the is classified
 to VLAN based on port default VID.<br>
-On a TAG aware port, the ingress frame is classified to VLAN based on TAG VID.</p>
+On a TAG aware port, ingress frame is classified to VLAN based on TAG VID.</p>
 </div>
 <div class="paragraph">
-<p> the ports involved:<br>
-Access Port1: the TAG un-aware, the any frames accepted. the Classified to VLAN10.<br>
-Access Port2: the TAG un-aware, the any frames accepted. the Classified to VLAN20.<br>
-Trunk Port3: the TAG aware and only C-Tagged frames accepted. the Classified to outer TAG VID.</p>
+<p> ports involved:<br>
+Access Port1: TAG un-aware, the any frames accepted. the Classified to VLAN10.<br>
+Access Port2: TAG un-aware, the any frames accepted. the Classified to VLAN20.<br>
+Trunk Port3: TAG aware and only C-Tagged frames accepted. the Classified to outer TAG VID.</p>
 </div>
 <div class="paragraph">
-<p> the VLANs:<br>
+<p> VLANs:<br>
 A VLAN10 is created with Port1 and Port3 as members.<br>
 A VLAN20 is created with Port2 and Port3 as members.</p>
 </div>
@@ -639,7 +639,7 @@ Frames are forwarded between Port2 and Port3 on VLAN20.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-ascii hljs" the data-lang="ascii"> the Access Ports:
+<pre class="highlightjs highlight"><code class="language-ascii hljs" data-lang="ascii"> Access Ports:
  the Un-Tagged Tagged VID30
  | |
  the v v
@@ -661,7 +661,7 @@ Tagged VID10 | | the Double-Tagged VID20 + the VID30
 </div>
 <div class="listingblock">
 <div class="content">
-<pre> the Access Ports:
+<pre> Access Ports:
  the Un-Tagged Tagged VID30
  ^ ^
  | |
@@ -679,42 +679,42 @@ Tagged VID10 | | the Double-Tagged VID20 + the VID30
 </div>
 </div>
 <div class="sect2">
-<h3 id="_delete_vlan_1"><a class="anchor" the href="#_delete_vlan_1"></a>4.1. the Delete VLAN 1</h3>
+<h3 id="_delete_vlan_1"><a class="anchor" href="#_delete_vlan_1"></a>4.1. Delete VLAN 1</h3>
 <div class="paragraph">
 <p>Delete default VLAN 1 to avoid any conflicts.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-uc-vlan-delete" the class="listingblock">
+<div id="cg-ipatch-req-uc-vlan-delete" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/\
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/\
  the vlan-registration-entry[database-id='0'][vids='1']"
  :</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_set_the_vlan_tag_port_type_of_the_ports"><a class="anchor" the href="#_set_the_vlan_tag_port_type_of_the_ports"></a>4.2. the Set VLAN TAG port type of ports.</h3>
+<h3 id="_set_the_vlan_tag_port_type_of_the_ports"><a class="anchor" href="#_set_the_vlan_tag_port_type_of_the_ports"></a>4.2. Set VLAN TAG port type of ports.</h3>
 <div class="paragraph">
-<p>By default, <code>port-type</code> the is <code>d-bridge-port</code> (TAG un-aware) the meaning that frames are not
+<p>By default, <code>port-type</code> is <code>d-bridge-port</code> (TAG un-aware) meaning that frames are not
 classified based on TAG content but based on PVID.<br>
-If <code>port-type</code> the is <code>c-vlan-bridge-port</code>, the port is C-TAG aware.<br>
-If <code>port-type</code> the is <code>provider-network-port</code>, the port is S-TAG aware.
-If <code>port-type</code> the is <code>provider-custom-network-port</code>, the port is Custom-TAG aware.</p>
+If <code>port-type</code> is <code>c-vlan-bridge-port</code>, port is C-TAG aware.<br>
+If <code>port-type</code> is <code>provider-network-port</code>, port is S-TAG aware.
+If <code>port-type</code> is <code>provider-custom-network-port</code>, port is Custom-TAG aware.</p>
 </div>
 <div class="paragraph">
-<p> the interface (port) the name '1' the and '2' the by default have correct <code>port-type</code> the meaning TAG un-aware.<br>
- the interface (port) the name '3' the must have <code>port-type</code> the as <code>c-vlan-bridge-port</code> the meaning C-TAG aware.</p>
+<p> interface (port) the name '1' the and '2' the by default have correct <code>port-type</code> meaning TAG un-aware.<br>
+ interface (port) the name '3' the must have <code>port-type</code> as <code>c-vlan-bridge-port</code> meaning C-TAG aware.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-uc-vlan-port-type" the class="listingblock">
+<div id="cg-ipatch-req-uc-vlan-port-type" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='3']/\
- the ieee802-dot1q-bridge:bridge-port/port-type"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='3']/\
+ ieee802-dot1q-bridge:bridge-port/port-type"
  : the ieee802-dot1q-bridge:c-vlan-bridge-port</code></pre>
 </div>
 </div>
@@ -722,85 +722,85 @@ If <code>port-type</code> the is <code>provider-custom-network-port</code>, the 
 <p>Let&#8217;s confirm that port type indeed has been changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-uc-vlan-port-type" the class="listingblock">
+<div id="cg-fetch-req-uc-vlan-port-type" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='3']/\
- the ieee802-dot1q-bridge:bridge-port/port-type"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='3']/\
+ ieee802-dot1q-bridge:bridge-port/port-type"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-uc-vlan-port-type" the class="listingblock">
+<div id="cg-fetch-res-uc-vlan-port-type" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
- the port-type"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
+ port-type"
  : the ieee802-dot1q-bridge:c-vlan-bridge-port</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_set_the_acceptable_frame_type_on_the_ports"><a class="anchor" the href="#_set_the_acceptable_frame_type_on_the_ports"></a>4.3. the Set acceptable frame type on ports.</h3>
+<h3 id="_set_the_acceptable_frame_type_on_the_ports"><a class="anchor" href="#_set_the_acceptable_frame_type_on_the_ports"></a>4.3. Set acceptable frame type on ports.</h3>
 <div class="paragraph">
-<p>By default, the acceptable <code>acceptable-frame</code> the type is set to <code>admit-all-frames</code> the meaning un-tagged and tagged frames are admitted.<br>
-If <code>acceptable-frame</code> the type is set to <code>admit-only-VLAN-tagged-frames</code>, the only tagged frames are admitted.<br>
-If <code>acceptable-frame</code> the type is set to <code>admit-only-untagged-and-priority-tagged</code>, the only un-tagged and priority-tagged frames are admitted.</p>
+<p>By default, acceptable <code>acceptable-frame</code> type is set to <code>admit-all-frames</code> meaning un-tagged and tagged frames are admitted.<br>
+If <code>acceptable-frame</code> type is set to <code>admit-only-VLAN-tagged-frames</code>, only tagged frames are admitted.<br>
+If <code>acceptable-frame</code> type is set to <code>admit-only-untagged-and-priority-tagged</code>, only un-tagged and priority-tagged frames are admitted.</p>
 </div>
 <div class="paragraph">
-<p> the interface (port) the name '1' the and '2' the is TAG un-aware so this has no relevance.<br>
- the interface (port) the name '3' the must have <code>acceptable-frame</code> the as <code>admit-only-VLAN-tagged-frames</code>.</p>
+<p> interface (port) the name '1' the and '2' the is TAG un-aware so this has no relevance.<br>
+ interface (port) the name '3' the must have <code>acceptable-frame</code> as <code>admit-only-VLAN-tagged-frames</code>.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-uc-vlan-accept-frame" the class="listingblock">
+<div id="cg-ipatch-req-uc-vlan-accept-frame" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='3']/\
- the ieee802-dot1q-bridge:bridge-port/acceptable-frame"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='3']/\
+ ieee802-dot1q-bridge:bridge-port/acceptable-frame"
  : the admit-only-VLAN-tagged-frames</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s confirm that port <code>acceptable-frame</code> the indeed has been changed:</p>
+<p>Let&#8217;s confirm that port <code>acceptable-frame</code> indeed has been changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-uc-vlan-accept-frame" the class="listingblock">
+<div id="cg-fetch-req-uc-vlan-accept-frame" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='3']/\
- the ieee802-dot1q-bridge:bridge-port/acceptable-frame"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='3']/\
+ ieee802-dot1q-bridge:bridge-port/acceptable-frame"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-uc-vlan-accept-frame" the class="listingblock">
+<div id="cg-fetch-res-uc-vlan-accept-frame" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
- the acceptable-frame"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
+ acceptable-frame"
  : the admit-only-VLAN-tagged-frames</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_enable_ingress_filtering"><a class="anchor" the href="#_enable_ingress_filtering"></a>4.4. the Enable Ingress filtering.</h3>
+<h3 id="_enable_ingress_filtering"><a class="anchor" href="#_enable_ingress_filtering"></a>4.4. Enable Ingress filtering.</h3>
 <div class="paragraph">
 <p>Ingress filtering means that an ingress frame classified to a VID is only forwarded if port is a member of that VID.<br>
-By default, the Ingress Filtering is disabled.</p>
+By default, Ingress Filtering is disabled.</p>
 </div>
 <div class="paragraph">
-<p> the interface (port) the name '3' the must have Ingress Filtering enabled.</p>
+<p> interface (port) the name '3' the must have Ingress Filtering enabled.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-ingr-filt" the class="listingblock">
+<div id="cg-ipatch-req-ingr-filt" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='3']/\
- the ieee802-dot1q-bridge:bridge-port/enable-ingress-filtering"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='3']/\
+ ieee802-dot1q-bridge:bridge-port/enable-ingress-filtering"
  : the true</code></pre>
 </div>
 </div>
@@ -808,53 +808,53 @@ By default, the Ingress Filtering is disabled.</p>
 <p>Let&#8217;s confirm that Ingress Filtering is indeed enabled:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-ingr-filt" the class="listingblock">
+<div id="cg-fetch-req-ingr-filt" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='3']/\
- the ieee802-dot1q-bridge:bridge-port/enable-ingress-filtering"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='3']/\
+ ieee802-dot1q-bridge:bridge-port/enable-ingress-filtering"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-ingr-filt" the class="listingblock">
+<div id="cg-fetch-res-ingr-filt" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
- the enable-ingress-filtering"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
+ enable-ingress-filtering"
  : the true</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_set_the_default_vid_on_the_ports"><a class="anchor" the href="#_set_the_default_vid_on_the_ports"></a>4.5. the Set default VID on ports.</h3>
+<h3 id="_set_the_default_vid_on_the_ports"><a class="anchor" href="#_set_the_default_vid_on_the_ports"></a>4.5. Set default VID on ports.</h3>
 <div class="paragraph">
-<p>By default, the pvid is 1.</p>
+<p>By default, pvid is 1.</p>
 </div>
 <div class="paragraph">
-<p> the interface (port) the name '1' the must have PVID 10 in order to classify untagged frames to VLAN10.</p>
+<p> interface (port) the name '1' the must have PVID 10 in order to classify untagged frames to VLAN10.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-uc-vlan-pvid1" the class="listingblock">
+<div id="cg-ipatch-req-uc-vlan-pvid1" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/pvid"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/pvid"
  : the 10</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> the interface (port) the name '2' the must have PVID 20 in order to classify untagged frames to VLAN20.</p>
+<p> interface (port) the name '2' the must have PVID 20 in order to classify untagged frames to VLAN20.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-uc-vlan-pvid2" the class="listingblock">
+<div id="cg-ipatch-req-uc-vlan-pvid2" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='2']/\
- the ieee802-dot1q-bridge:bridge-port/pvid"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='2']/\
+ ieee802-dot1q-bridge:bridge-port/pvid"
  : the 20</code></pre>
 </div>
 </div>
@@ -862,38 +862,38 @@ By default, the Ingress Filtering is disabled.</p>
 <p>Let&#8217;s confirm that PVID has indeed been changed on port 1:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-uc-vlan-pvid" the class="listingblock">
+<div id="cg-fetch-req-uc-vlan-pvid" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-dot1q-bridge:bridge-port/pvid"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
+ ieee802-dot1q-bridge:bridge-port/pvid"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-uc-vlan-pvid" the class="listingblock">
+<div id="cg-fetch-res-uc-vlan-pvid" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
- the pvid"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
+ pvid"
  : the 10</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_the_vlans"><a class="anchor" the href="#_add_the_vlans"></a>4.6. the Add VLANs.</h3>
+<h3 id="_add_the_vlans"><a class="anchor" href="#_add_the_vlans"></a>4.6. Add VLANs.</h3>
 <div class="paragraph">
-<p>VLAN10 must have interface (port) the name '1' the and name '3' the as members.<br>
-Port1 must be an <code>untagged</code> the port and Port3 must be a <code>tagged</code> the port.</p>
+<p>VLAN10 must have interface (port) name '1' the and name '3' the as members.<br>
+Port1 must be an <code>untagged</code> port and Port3 must be a <code>tagged</code> port.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-uc-vlan10" the class="listingblock">
+<div id="cg-ipatch-req-uc-vlan10" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/vlan-registration-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/vlan-registration-entry"
  : the database-id: the 0
  the vids: '10'
  the entry-type: the static
@@ -907,16 +907,16 @@ Port1 must be an <code>untagged</code> the port and Port3 must be a <code>tagged
 </div>
 </div>
 <div class="paragraph">
-<p>VLAN20 must have interface (port) the name '2' the and name '3' the as members.<br>
-Port2 must be an <code>untagged</code> the port and Port3 must be a <code>tagged</code> the port.</p>
+<p>VLAN20 must have interface (port) name '2' the and name '3' the as members.<br>
+Port2 must be an <code>untagged</code> port and Port3 must be a <code>tagged</code> port.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> the request message:</p>
+<p><code>iPATCH</code> request message:</p>
 </div>
-<div id="cg-ipatch-req-uc-vlan20" the class="listingblock">
+<div id="cg-ipatch-req-uc-vlan20" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/vlan-registration-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/vlan-registration-entry"
  : the database-id: the 0
  the vids: '20'
  the entry-type: the static
@@ -933,21 +933,21 @@ Port2 must be an <code>untagged</code> the port and Port3 must be a <code>tagged
 <p>Let&#8217;s confirm that VLAN10 and VLAN20 have indeed been added:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the request message:</p>
+<p><code>FETCH</code> request message:</p>
 </div>
-<div id="cg-fetch-req-uc-vlan" the class="listingblock">
+<div id="cg-fetch-req-uc-vlan" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
- the filtering-database/vlan-registration-entry"</code></pre>
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
+ filtering-database/vlan-registration-entry"</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> the response message:</p>
+<p><code>FETCH</code> response message:</p>
 </div>
-<div id="cg-fetch-res-uc-vlan" the class="listingblock">
+<div id="cg-fetch-res-uc-vlan" class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-yaml hljs" the data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
- the vlan-registration-entry"
+<pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
+ vlan-registration-entry"
  : - the database-id: the 0
  the vids: '10'
  the entry-type: the static
@@ -972,16 +972,16 @@ Port2 must be an <code>untagged</code> the port and Port3 must be a <code>tagged
 </div>
 </div>
 <div class="sect2">
-<h3 id="_verify_the_vlan_구성"><a class="anchor" the href="#_verify_the_vlan_구성"></a>4.7. the Verify VLAN 구성.</h3>
+<h3 id="_verify_the_vlan_구성"><a class="anchor" href="#_verify_the_vlan_구성"></a>4.7. Verify VLAN 구성.</h3>
 <div class="paragraph">
 <p>Verify 구성 by injecting frames into DUT:<br>
-UN-TAGGED frame into port1 observing frame egressing port3 (only!) the C-TAGGED with VID 10.<br>
-UN-TAGGED frame into port2 observing frame egressing port3 (only!) the C-TAGGED with VID 20.<br>
-C-TAGGED with VID 10 frame into port3 observing frame egressing port1 (only!) the UN-TAGGED.<br>
-C-TAGGED with VID 20 frame into port3 observing frame egressing port2 (only!) the UN-TAGGED.<br>
+UN-TAGGED frame into port1 observing frame egressing port3 (only!) C-TAGGED with VID 10.<br>
+UN-TAGGED frame into port2 observing frame egressing port3 (only!) C-TAGGED with VID 20.<br>
+C-TAGGED with VID 10 frame into port3 observing frame egressing port1 (only!) UN-TAGGED.<br>
+C-TAGGED with VID 20 frame into port3 observing frame egressing port2 (only!) UN-TAGGED.<br>
 UN-TAGGED frame into port3 observing frame is not forwarded.<br>
-C-TAGGED with VID 100 frame into port1 observing frame egressing port3 (only!). the Outer C-TAG with VID 10 and Inner C-TAG with VID 100.<br>
-C-TAGGED with VID 100 frame into port2 observing frame egressing port3 (only!). the Outer C-TAG with VID 20 and Inner C-TAG with VID 100.</p>
+C-TAGGED with VID 100 frame into port1 observing frame egressing port3 (only!). Outer C-TAG with VID 10 and Inner C-TAG with VID 100.<br>
+C-TAGGED with VID 100 frame into port2 observing frame egressing port3 (only!). Outer C-TAG with VID 20 and Inner C-TAG with VID 100.</p>
 </div>
 </div>
 </div>
@@ -991,12 +991,12 @@ C-TAGGED with VID 100 frame into port2 observing frame egressing port3 (only!). 
 </main>
 </div>
 <footer class="footer">
- the 이 페이지는 다음을 사용하여 제작되었습니다 <a href="https://antora.org">Antora</a>
+ 이 페이지는 다음을 사용하여 제작되었습니다 <a href="https://antora.org">Antora</a>
 </footer>
-<script id="site-script" the src="../../_/js/site.js" the data-ui-root-path="../../_"></script>
+<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
 <script async src="../../_/js/vendor/highlight.js"></script>
 <script src="../../_/js/vendor/lunr.js"></script>
-<script src="../../_/js/search-ui.js" the id="search-ui-script" the data-site-root-path="../.." the data-snippet-length="100" the data-stylesheet="../../_/css/search.css"></script>
+<script src="../../_/js/search-ui.js" id="search-ui-script" data-site-root-path="../.." data-snippet-length="100" data-stylesheet="../../_/css/search.css"></script>
 <script async src="../../search-index.js"></script>
  </body>
 </html>
