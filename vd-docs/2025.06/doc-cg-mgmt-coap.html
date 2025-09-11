@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Securing CoAP :: VelocityDRIVE-SP Documentation</title>
+ <title>확보 중 CoAP :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,7 +295,7 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
@@ -307,8 +307,8 @@
 <p>This section gives examples of how to get and set various security options that are available to CoAP servers.</p>
 </div>
 <div class="paragraph">
-<p>Section 9 of RFC7252 explains various methods of securing or not securing CoAP.
-VelocitySP supports modes "NoSec" and "RawPublicKey" the with "RawPublicKey" the being set by default.</p>
+<p>섹션 9 of RFC7252 explains various methods of securing or not securing CoAP.
+VelocitySP supports modes "아니오Sec" and "RawPublic키" with "RawPublic키" being set by default.</p>
 </div>
 <div class="paragraph">
 <p>There are three security options and default values are set as follows.</p>
@@ -316,13 +316,13 @@ VelocitySP supports modes "NoSec" and "RawPublicKey" the with "RawPublicKey" the
 <div class="listingblock">
 <div class="content">
 <pre>- "/mchp-velocitysp-system:coap-server/config":
- security-mode: the raw-public-key
- the mup1-dtls-enable: the true
- the ip-dtls-enable: the true</pre>
+ security-mode: raw-public-key
+ mup1-dtls-enable: true
+ ip-dtls-enable: true</pre>
 </div>
 </div>
 <div class="paragraph">
-<p> following table shows how "security-mode" the and "mup1-dtls-enable" the control
+<p> following table shows how "security-mode" and "mup1-dtls-enable" control
 access to CoAP over MUP1.</p>
 </div>
 <table class="tableblock frame-all grid-all stretch">
@@ -360,7 +360,7 @@ access to CoAP over MUP1.</p>
 </tbody>
 </table>
 <div class="paragraph">
-<p> following table shows how "security-mode" the and "ip-dtls-enable" the control
+<p> following table shows how "security-mode" and "ip-dtls-enable" control
 access to CoAP over UDP/IP.</p>
 </div>
 <table class="tableblock frame-all grid-all stretch">
@@ -399,16 +399,16 @@ access to CoAP over UDP/IP.</p>
 </table>
 <div class="paragraph">
 <p>Anytime you change any of these security modes, before they take effect you must save your
-runtime config, the and reboot device.</p>
+runtime config, and reboot device.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_authentication"><a class="anchor" href="#_authentication"></a>2. Authentication</h2>
+<h2 id="_authentication"><a class="anchor" href="#_authentication"></a>2. 인증</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>By default DTLS is enabled on both MUP1 and UDP/IP, and device is in non-provisioned state.
-This applies to newly manufactured devices, the devices which have been reset to factory defaults,
+This applies to newly manufactured devices, devices which have been reset to factory defaults,
 or devices where entire NOR flash has been re-programmed.</p>
 </div>
 <div class="admonitionblock important">
@@ -419,27 +419,27 @@ or devices where entire NOR flash has been re-programmed.</p>
 </td>
 <td class="content">
 It is possible to change this behavioral by providing other settings in 
-<a href="doc-tailor-boardconf.html#_factory_defaults" class="xref page">Factory Defaults</a>.
+<a href="doc-tailor-boardconf.html#_factory_defaults" class="xref page">Factory 기본값s</a>.
 </td>
 </tr>
 </table>
 </div>
 <div class="paragraph">
-<p>When device is in non-provisioned state, no authentication is performed, the but also access to
-all secured CoAP servers are blocked. the only URI path that is available for a GET operation is "/p".
-This path is used with GET method to provision device. the first client to provision 
-device will be considered administrator and given full access to all CoAP servers. the After 
-device is provisioned "/p" the path will be blocked, the and only administrator can grant access
+<p>When device is in non-provisioned state, no authentication is performed, but also access to
+all secured CoAP servers are blocked. only URI path that is available for a GET operation is "/p".
+This path is used with GET method to provision device. first client to provision 
+device will be considered administrator and given full access to all CoAP servers. 이후 
+device is provisioned "/p" path will be blocked, and only administrator can grant access
 to other clients.</p>
 </div>
 <div class="sect2">
 <h3 id="_provisioning"><a class="anchor" href="#_provisioning"></a>2.1. Provisioning</h3>
 <div class="paragraph">
-<p>Before any authentication is performed device must be provisioned. Provisioning tells 
-device who administrator is, the and then future connections will authenticate all clients.</p>
+<p>이전 any authentication is performed device must be provisioned. Provisioning tells 
+device who administrator is, and then future connections will authenticate all clients.</p>
 </div>
 <div class="paragraph">
-<p>To provision device, first generate your admin client key 사용하여 openssl.</p>
+<p>까지 provision device, first generate your admin client key 사용하여 openssl.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -450,7 +450,7 @@ device who administrator is, the and then future connections will authenticate a
 <p>n 사용하여 your new admin key, initiate provisioning with one of following steps.</p>
 </div>
 <div class="paragraph">
-<p>Provision Over UDP/IP 사용하여 libcoap&#8217;s coap-client tool.</p>
+<p>Provision 위에 UDP/IP 사용하여 libcoap&#8217;s coap-client tool.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -476,35 +476,35 @@ device who administrator is, the and then future connections will authenticate a
 </td>
 <td class="content">
 If something goes wrong, then it is always possible to press-and-hold
- the reset bottom on EVB to reset board to
-<a href="doc-tailor-boardconf.html#_factory_defaults" class="xref page">Factory Defaults</a>.
+ reset bottom on EVB to reset board to
+<a href="doc-tailor-boardconf.html#_factory_defaults" class="xref page">Factory 기본값s</a>.
 </td>
 </tr>
 </table>
 </div>
 <div class="paragraph">
-<p>Provisioning 사용하여 URI_PATH "/p" causes client public key, the as well as server public and private keys to
-be saved to flash. the This way, the when device is rebooted, the it will remain provisioned.</p>
+<p>Provisioning 사용하여 URI_PATH "/p" causes client public key, as well as server public and private keys to
+be saved to flash. This way, when device is rebooted, it will remain provisioned.</p>
 </div>
 <div class="paragraph">
 <p>If you would like to provision with out saving to flash replace URI_PATH "/p" with "/pdry".
-Using "/pdry" the will allow you to see effects of provisioning with out saving to flash.
-This way, the when device is rebooted, the it will revert back to unprovisioned state.</p>
+Using "/pdry" will allow you to see effects of provisioning with out saving to flash.
+This way, when device is rebooted, it will revert back to unprovisioned state.</p>
 </div>
 <div class="paragraph">
-<p>At this point client, 사용하여 admin_keys.pem, the will have access to all CoAP servers
-사용하여 DTLS to CoAP over UDP/IP port 5684, the or MUP1 type 'd'.</p>
+<p>At this point client, 사용하여 admin_keys.pem, will have access to all CoAP servers
+사용하여 DTLS to CoAP over UDP/IP port 5684, or MUP1 type 'd'.</p>
 </div>
 <div class="paragraph">
-<p>If you access over UDP/IP 사용하여 libcoap&#8217;s coap-client tool, make sure to use "-M" the option
-to specify your admin_keys.pem 파일, the and also use "coaps" the as URL scheme</p>
+<p>If you access over UDP/IP 사용하여 libcoap&#8217;s coap-client tool, make sure to use "-M" option
+to specify your admin_keys.pem 파일, and also use "coaps" as URL scheme</p>
 </div>
 <div class="paragraph">
-<p>If you access over MUP1 사용하여 mup1ct or mup1cc, make sure to use "-k" the option to
+<p>If you access over MUP1 사용하여 mup1ct or mup1cc, make sure to use "-k" option to
 specify your admin_keys.pem 파일.</p>
 </div>
 <div class="paragraph">
-<p>To verify new admin key is saved issue following request 사용하여 one of DTLS to CoAP pathways.</p>
+<p>까지 verify new admin key is saved issue following request 사용하여 one of DTLS to CoAP pathways.</p>
 </div>
 <div class="paragraph">
 <p>'FETCH' request message</p>
@@ -521,26 +521,26 @@ specify your admin_keys.pem 파일.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-system:system/authentication"
  : 사용자:
- - the name: the admin
- the mchp-velocitysp-system:coap-authorized-key:
- - the name: the admin
- the key-data: "/iR5KXnZESIONhXpRaUhaK2dC5+f3XAlwYpGymd+ySsFd4yncth6mGAhQ7UlZg1jgaG0VaNHVC5Ctgw0rhzwCA=="
- the access-control:
- the cc-rights: the read-write
- the startup-config-rights: the read-write
- the fw-rights: the read-write
- the dbg-rights: the read-write
- the well-known-rights: the read-write</code></pre>
+ - name: admin
+ mchp-velocitysp-system:coap-authorized-key:
+ - name: admin
+ key-data: "/iR5KXnZESIONhXpRaUhaK2dC5+f3XAlwYpGymd+ySsFd4yncth6mGAhQ7UlZg1jgaG0VaNHVC5Ctgw0rhzwCA=="
+ access-control:
+ cc-rights: read-write
+ startup-config-rights: read-write
+ fw-rights: read-write
+ dbg-rights: read-write
+ well-known-rights: read-write</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_a_new_authorized_사용자_key"><a class="anchor" href="#_add_a_new_authorized_사용자_key"></a>2.2. Add a New Authorized User Key</h3>
+<h3 id="_add_a_new_authorized_사용자_key"><a class="anchor" href="#_add_a_new_authorized_사용자_key"></a>2.2. 추가 a 새로 만들기 Authorized 사용자 키</h3>
 <div class="paragraph">
-<p>VelocitySP maintains a short list of authorized 사용자s and keys. Currently it is limited to 2 사용자s, the with 2 keys per 사용자.</p>
+<p>VelocitySP maintains a short list of authorized 사용자s and keys. 현재ly it is limited to 2 사용자s, with 2 keys per 사용자.</p>
 </div>
 <div class="paragraph">
-<p>If you would like to add a new 사용자 and key that has limited access rights you can issue following iPatch request.</p>
+<p>If you would like to add a new 사용자 and key that has limited access rights you can issue following i패치 request.</p>
 </div>
 <div class="paragraph">
 <p><code>IPATCH</code> request message</p>
@@ -548,17 +548,17 @@ specify your admin_keys.pem 파일.</p>
 <div id="cg-ipatch-req-add-new-사용자" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-system:system/authentication/사용자"
- : name: the ccreader
- the mchp-velocitysp-system:coap-authorized-key:
- - the name: the ccreader
- the key-data: the XYa1F+fUzIM1xVfqHzeWFxE/NVYiTAFA1GdZ4LYfgzo6mzedPGaRsFADNs7cvdRp7EsxBZxlHS1LkAK8k22TTA==
- the access-control:
- the cc-rights: the read-only</code></pre>
+ : name: ccreader
+ mchp-velocitysp-system:coap-authorized-key:
+ - name: ccreader
+ key-data: XYa1F+fUzIM1xVfqHzeWFxE/NVYiTAFA1GdZ4LYfgzo6mzedPGaRsFADNs7cvdRp7EsxBZxlHS1LkAK8k22TTA==
+ access-control:
+ cc-rights: read-only</code></pre>
 </div>
 </div>
 <div class="paragraph">
 <p>참고 that key-data is base64 encoding of public x key concatinated with public y key.
-and make sure this base64 encoded data does not include any new line "\n" characters, the as some
+and make sure this base64 encoded data does not include any new line "\n" characters, as some
 base64 encoders will add new lines to long strings.</p>
 </div>
 <div class="paragraph">
@@ -579,48 +579,48 @@ base64 encoders will add new lines to long strings.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-system:system/authentication"
  : 사용자:
- - the name: the admin
- the mchp-velocitysp-system:coap-authorized-key:
- - the name: the admin
- the key-data: "/iR5KXnZESIONhXpRaUhaK2dC5+f3XAlwYpGymd+ySsFd4yncth6mGAhQ7UlZg1jgaG0VaNHVC5Ctgw0rhzwCA=="
- the access-control:
- the cc-rights: the read-write
- the startup-config-rights: the read-write
- the fw-rights: the read-write
- the dbg-rights: the read-write
- the well-known-rights: the read-write
- - the name: the ccreader
- the mchp-velocitysp-system:coap-authorized-key:
- - the name: the ccreader
- the key-data: the XYa1F+fUzIM1xVfqHzeWFxE/NVYiTAFA1GdZ4LYfgzo6mzedPGaRsFADNs7cvdRp7EsxBZxlHS1LkAK8k22TTA==
- the access-control:
- the cc-rights: the read-only
- the startup-config-rights: the no-access
- the fw-rights: the no-access
- the dbg-rights: the no-access
- the well-known-rights: the no-access</code></pre>
+ - name: admin
+ mchp-velocitysp-system:coap-authorized-key:
+ - name: admin
+ key-data: "/iR5KXnZESIONhXpRaUhaK2dC5+f3XAlwYpGymd+ySsFd4yncth6mGAhQ7UlZg1jgaG0VaNHVC5Ctgw0rhzwCA=="
+ access-control:
+ cc-rights: read-write
+ startup-config-rights: read-write
+ fw-rights: read-write
+ dbg-rights: read-write
+ well-known-rights: read-write
+ - name: ccreader
+ mchp-velocitysp-system:coap-authorized-key:
+ - name: ccreader
+ key-data: XYa1F+fUzIM1xVfqHzeWFxE/NVYiTAFA1GdZ4LYfgzo6mzedPGaRsFADNs7cvdRp7EsxBZxlHS1LkAK8k22TTA==
+ access-control:
+ cc-rights: read-only
+ startup-config-rights: no-access
+ fw-rights: no-access
+ dbg-rights: no-access
+ well-known-rights: no-access</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>As you can see there are now two 사용자s, each with one key. the admin 사용자 was created by provisioning,
-and has read-write access to all servers. the ccreader was created with read-only access to cc (CORECONF) the server.
-Notice in IPATCH request above, the we did not specify access rights of other servers, the and therefor they have defaulted
+<p>As you can see there are now two 사용자s, each with one key. admin 사용자 was created by provisioning,
+and has read-write access to all servers. ccreader was created with read-only access to cc (CORECONF) server.
+아니오tice in IPATCH request above, we did not specify access rights of other servers, and therefor they have defaulted
 to no-access.</p>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_security_modes"><a class="anchor" href="#_security_modes"></a>3. Security Modes</h2>
+<h2 id="_security_modes"><a class="anchor" href="#_security_modes"></a>3. 보안 모드s</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>By default VelocitySP is configured for "raw-public-key" mode, the and both MUP1 and UDP/IP pathways are enabled for DTLS.</p>
+<p>By default VelocitySP is configured for "raw-public-key" mode, and both MUP1 and UDP/IP pathways are enabled for DTLS.</p>
 </div>
 <div class="paragraph">
-<p>To verify this perform following request.</p>
+<p>까지 verify this perform following request.</p>
 </div>
 <div class="sect2">
-<h3 id="_get_security_mode"><a class="anchor" href="#_get_security_mode"></a>3.1. Get Security Mode</h3>
+<h3 id="_get_security_mode"><a class="anchor" href="#_get_security_mode"></a>3.1. Get 보안 모드</h3>
 <div class="paragraph">
 <p><code>FETCH</code> request message</p>
 </div>
@@ -635,14 +635,14 @@ to no-access.</p>
 <div id="cg-fetch-res-get-security-mode-1" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-system:coap-server/config"
- : security-mode: the raw-public-key
- the mup1-dtls-enable: the true
- the ip-dtls-enable: the true</code></pre>
+ : security-mode: raw-public-key
+ mup1-dtls-enable: true
+ ip-dtls-enable: true</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_set_security_mode_to_no_sec_no_security"><a class="anchor" href="#_set_security_mode_to_no_sec_no_security"></a>3.2. Set Security Mode to 'no-sec' (no security)</h3>
+<h3 id="_set_security_mode_to_no_sec_no_security"><a class="anchor" href="#_set_security_mode_to_no_sec_no_security"></a>3.2. Set 보안 모드 to 'no-sec' (no security)</h3>
 <div class="paragraph">
 <p>You can disable security layer by following these steps.</p>
 </div>
@@ -652,9 +652,9 @@ to no-access.</p>
 <div id="cg-ipatch-req-set-security-mode-nosec" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-system:coap-server/config"
- : security-mode: the no-sec
- the mup1-dtls-enable: the false
- the ip-dtls-enable: the false</code></pre>
+ : security-mode: no-sec
+ mup1-dtls-enable: false
+ ip-dtls-enable: false</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -674,17 +674,17 @@ to no-access.</p>
 <div id="cg-fetch-res-get-security-mode-2" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-system:coap-server/config"
- : security-mode: the no-sec
- the mup1-dtls-enable: the false
- the ip-dtls-enable: the false</code></pre>
+ : security-mode: no-sec
+ mup1-dtls-enable: false
+ ip-dtls-enable: false</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Before this mode takes effect you need to save runtime config
+<p>이전 this mode takes effect you need to save runtime config
 to startup config, and reboot device.</p>
 </div>
 <div class="paragraph">
-<p>Save to startup config with</p>
+<p>저장 to startup config with</p>
 </div>
 <div class="paragraph">
 <p><code>POST</code> request message</p>
@@ -696,10 +696,10 @@ to startup config, and reboot device.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Now reboot device and it will start in "no-sec" mode.</p>
+<p>아니오w reboot device and it will start in "no-sec" mode.</p>
 </div>
 <div class="paragraph">
-<p>After restarting device verify "no-sec" mode by getting security mode again.</p>
+<p>이후 restarting device verify "no-sec" mode by getting security mode again.</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message</p>
@@ -715,20 +715,20 @@ to startup config, and reboot device.</p>
 <div id="cg-fetch-res-get-security-mode-3" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-system:coap-server/config"
- : security-mode: the no-sec
- the mup1-dtls-enable: the false
- the ip-dtls-enable: the false</code></pre>
+ : security-mode: no-sec
+ mup1-dtls-enable: false
+ ip-dtls-enable: false</code></pre>
 </div>
 </div>
 <div class="paragraph">
 <p>At this point security layer (DTLS) has been disabled,
-and all coap servers are accessible on UDP port 5683, the or MUP1 type 'c'.
+and all coap servers are accessible on UDP port 5683, or MUP1 type 'c'.
 Any attempt to access server through DTLS on UDP port 5684 or MUP1 type 'd'
 is now blocked.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_set_security_mode_to_raw_public_key"><a class="anchor" href="#_set_security_mode_to_raw_public_key"></a>3.3. Set Security Mode to 'raw-public-key'</h3>
+<h3 id="_set_security_mode_to_raw_public_key"><a class="anchor" href="#_set_security_mode_to_raw_public_key"></a>3.3. Set 보안 모드 to 'raw-public-key'</h3>
 <div class="paragraph">
 <p>If security layer is disabled, you can re-enable it by following these steps</p>
 </div>
@@ -738,9 +738,9 @@ is now blocked.</p>
 <div id="cg-ipatch-req-set-security-mode-raw-public-key" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-system:coap-server/config"
- : security-mode: the raw-public-key
- the mup1-dtls-enable: the true
- the ip-dtls-enable: the true</code></pre>
+ : security-mode: raw-public-key
+ mup1-dtls-enable: true
+ ip-dtls-enable: true</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -760,17 +760,17 @@ is now blocked.</p>
 <div id="cg-fetch-res-get-security-mode-4" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-system:coap-server/config"
- : security-mode: the raw-public-key
- the mup1-dtls-enable: the true
- the ip-dtls-enable: the true</code></pre>
+ : security-mode: raw-public-key
+ mup1-dtls-enable: true
+ ip-dtls-enable: true</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Before this mode takes effect you need to save runtime config
+<p>이전 this mode takes effect you need to save runtime config
 to startup config, and reboot device.</p>
 </div>
 <div class="paragraph">
-<p>Save to startup config with</p>
+<p>저장 to startup config with</p>
 </div>
 <div class="paragraph">
 <p><code>POST</code> request message</p>
@@ -782,10 +782,10 @@ to startup config, and reboot device.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Now reboot device and it will start in "raw-public-key" mode.</p>
+<p>아니오w reboot device and it will start in "raw-public-key" mode.</p>
 </div>
 <div class="paragraph">
-<p>After restarting device verify "raw-public-key" mode by getting security mode again.</p>
+<p>이후 restarting device verify "raw-public-key" mode by getting security mode again.</p>
 </div>
 <div class="admonitionblock note">
 <table>
@@ -814,16 +814,16 @@ access 사용하여 appropriate key over one of DTLS pathways.
 <div id="cg-fetch-res-get-security-mode-5" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-system:coap-server/config"
- : security-mode: the raw-public-key
- the mup1-dtls-enable: the true
- the ip-dtls-enable: the true</code></pre>
+ : security-mode: raw-public-key
+ mup1-dtls-enable: true
+ ip-dtls-enable: true</code></pre>
 </div>
 </div>
 <div class="paragraph">
 <p>At this point security layer (DTLS) has been enabled,
 and all coap servers are accessible after authorization through DTLS
-on UDP port 5684, the or MUP1 type 'd'.
-Direct to CoAP access on UDP port 5683 of MUP1 type 'c' the is now blocked.</p>
+on UDP port 5684, or MUP1 type 'd'.
+Direct to CoAP access on UDP port 5683 of MUP1 type 'c' is now blocked.</p>
 </div>
 </div>
 </div>

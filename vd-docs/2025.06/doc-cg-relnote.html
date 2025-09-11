@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>VelocityDRIVE-SP-2025.06 Release 참고s :: VelocityDRIVE-SP Documentation</title>
+ <title>VelocityDRIVE-SP-2025.06 해제 참고s :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -281,7 +281,7 @@
 <nav class="breadcrumbs" aria-label="breadcrumbs">
  <ul>
  <li><a href="doc-intro.html">문서</a></li>
- <li><a href="doc-cg-relnote.html">Release 참고</a></li>
+ <li><a href="doc-cg-relnote.html">해제 참고</a></li>
  </ul>
 </nav>
 <div class="page-versions">
@@ -293,25 +293,25 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">VelocityDRIVE-SP-2025.06 Release 참고s</h1>
+<h1 class="page">VelocityDRIVE-SP-2025.06 해제 참고s</h1>
 <div class="sect1">
 <h2 id="_2025_06"><a class="anchor" href="#_2025_06"></a>1. 2025.06</h2>
 <div class="sectionbody">
 <div class="listingblock">
 <div class="content">
-<pre>Version: 2025.06
-Previous Version: the 2025.03-1 (yyyy.mm-cnt)
-Release date: the 2025-07-08 (yyyy-mm-dd)
-Type: the Roadmap release
-YANG Catalog SHA: the 5151bae07677b1501f9cf52637f2a38f</pre>
+<pre>버전: 2025.06
+이전 버전: 2025.03-1 (yyyy.mm-cnt)
+해제 date: 2025-07-08 (yyyy-mm-dd)
+타입: Roadmap release
+YANG Catalog SHA: 5151bae07677b1501f9cf52637f2a38f</pre>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_new_management_features"><a class="anchor" href="#_new_management_features"></a>1.1. New Management Features</h3>
+<h3 id="_new_management_features"><a class="anchor" href="#_new_management_features"></a>1.1. 새로 만들기 관리 기능</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
@@ -324,7 +324,7 @@ suites.</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
-<p>From <code>ieee802-dot1as-ptp</code> YANG, 
+<p>부터 <code>ieee802-dot1as-ptp</code> YANG, 
 <a href="_attachments/yang-catalog.html#/ptp/instances/instance/ports/port/port-ds/use-mgt-log-gptp-cap-interval" class="xref attachment">use-mgt-log-gptp-cap-interval</a> /
 <a href="_attachments/yang-catalog.html#/ptp/instances/instance/ports/port/port-ds/mgt-log-gptp-cap-interval" class="xref attachment">mgt-log-gptp-cap-interval</a>
 leaves are implemented.</p>
@@ -348,24 +348,24 @@ individually (<a href="doc-cg-mgmt-coap.html" class="xref page">details here</a>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_board_구성_features"><a class="anchor" href="#_board_구성_features"></a>1.2. Board 구성 Features</h3>
+<h3 id="_board_구성_features"><a class="anchor" href="#_board_구성_features"></a>1.2. Board 구성 기능</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
 <p> EXTMOD sub-system has been extended to allow implementation of an external PHY
-driver. the basic driver model is described in
-<a href="doc-tailor.html#extmod-phy" class="xref page">this section</a>. To activate EXTMOD driver
-for a given port, the use <code>extmod</code> bool in <code>bridge</code> section as described
+driver. basic driver model is described in
+<a href="doc-tailor.html#extmod-phy" class="xref page">this section</a>. 까지 activate EXTMOD driver
+for a given port, use <code>extmod</code> bool in <code>bridge</code> section as described
 in <a href="doc-tailor-boardconf.html#bridge" class="xref page">bridge</a> section.</p>
 </li>
 <li>
 <p> board-config YANG has been extended with an <code>extmod</code> driver which can be
-used to assign GPIOs to be controlled by EXTMOD code. the See this
-<a href="doc-tailor-boardconf.html#extmod-drv" class="xref page">section</a> for more details.</p>
+used to assign GPIOs to be controlled by EXTMOD code. See this
+<a href="doc-tailor-boardconf.html#extmod-drv" class="xref page">section</a> more details.</p>
 </li>
 <li>
 <p> board-config YANG can be used to configure per-interface 1588/PTP
-time-stamping calibration profiles. the This allows board vendor to provide base
+time-stamping calibration profiles. This allows board vendor to provide base
 calibration numbers to get better 1588/PTP results without requiring 사용자s
 to set 
 <a href="_attachments/yang-catalog.html#/ptp/instances/instance/ports/port/timestamp-correction-port-ds/egress-latency" class="xref attachment">egress-latency</a>
@@ -376,8 +376,8 @@ leaves from <code>ieee1588-ptp</code> YANG.</p>
 <ol class="loweralpha" type="a">
 <li>
 <p>Be aware that Microchip EVBs are now pre-calibrated 사용하여 this facility. 
-calibration process is still not 100% complete, the and further tuning may occur
-in future releases. the This also means that 사용자s who have been setting
+calibration process is still not 100% complete, and further tuning may occur
+in future releases. This also means that 사용자s who have been setting
 <a href="_attachments/yang-catalog.html#/ptp/instances/instance/ports/port/timestamp-correction-port-ds/egress-latency" class="xref attachment">egress-latency</a>
 /
 <a href="_attachments/yang-catalog.html#/ptp/instances/instance/ports/port/timestamp-correction-port-ds/ingress-latency" class="xref attachment">ingress-latency</a>
@@ -392,20 +392,20 @@ instructions on how to do this calibration.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_new_images"><a class="anchor" href="#_new_images"></a>1.3. New images</h3>
+<h3 id="_new_images"><a class="anchor" href="#_new_images"></a>1.3. 새로 만들기 images</h3>
 <div class="paragraph">
 <p>This release introduces a new image variant where DTLS is enabled by default
-(also on MUP1). All images are offered in a variant with and without DTLS
-enabled by default. the See <a href="doc-evb-lan969x-fw-files.html" class="xref page">LAN969x Firmware 파일 Types</a> and
-<a href="doc-evb-lan966x-fw-files.html" class="xref page">LAN966x Firmware 파일 Types</a> for more details.</p>
+(also on MUP1). 모두 images are offered in a variant with and without DTLS
+enabled by default. See <a href="doc-evb-lan969x-fw-files.html" class="xref page">LAN969x Firmware 파일 타입s</a> and
+<a href="doc-evb-lan966x-fw-files.html" class="xref page">LAN966x Firmware 파일 타입s</a> more details.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_non_backwards_compatible_change"><a class="anchor" href="#_non_backwards_compatible_change"></a>1.4. Non-backwards compatible change</h3>
+<h3 id="_non_backwards_compatible_change"><a class="anchor" href="#_non_backwards_compatible_change"></a>1.4. 아니오n-backwards compatible change</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>All releases until (including 2025.03-1) have been 사용하여 LittleFS internally to
+<p>모두 releases until (including 2025.03-1) have been 사용하여 LittleFS internally to
 store start-up config and data related to provisioning.</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
@@ -416,7 +416,7 @@ MISRA compliance issues with LittleFS.</p>
 </li>
 <li>
 <p>Due to this, all saved 구성 will be lost when updating from
-2025.03(-1) the to 2025.06.</p>
+2025.03(-1) to 2025.06.</p>
 </li>
 </ol>
 </div>

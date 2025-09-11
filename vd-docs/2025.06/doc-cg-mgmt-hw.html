@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Hardware :: VelocityDRIVE-SP Documentation</title>
+ <title>어려운ware :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,7 +295,7 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
@@ -304,7 +304,7 @@
 <div class="sectionbody">
 <div class="paragraph">
 <p>VelocityDRIVE-SP supports ietf-hardware.yang module, which is a standardized
-data model developed by Internet Engineering Task Force (IETF) the for managing
+data model developed by Internet 엔지니어링 중 작업 강제 (IETF) for managing
 and representing hardware components in network devices.</p>
 </div>
 <div class="paragraph">
@@ -321,21 +321,21 @@ capabilities, and status.</p>
  +--ro component* [name]
  +--ro name string
  +--ro class identityref
- +--ro description? the string
+ +--ro description? string
  +--ro parent? -&gt; ../../component/name
- +--ro hardware-rev? the string
- +--ro firmware-rev? the string
- +--ro serial-num? the string
- +--ro mfg-name? the string
- +--ro model-name? the string
+ +--ro hardware-rev? string
+ +--ro firmware-rev? string
+ +--ro serial-num? string
+ +--ro mfg-name? string
+ +--ro model-name? string
  +--ro sensor-data {hardware-sensor}?
- +--ro value? the sensor-value
- +--ro value-type? the sensor-value-type
- +--ro value-scale? the sensor-value-scale
- +--ro value-precision? the sensor-value-precision
- +--ro oper-status? the sensor-status
- +--ro units-display? the string
- +--ro value-update-rate? the uint32</pre>
+ +--ro value? sensor-value
+ +--ro value-type? sensor-value-type
+ +--ro value-scale? sensor-value-scale
+ +--ro value-precision? sensor-value-precision
+ +--ro oper-status? sensor-status
+ +--ro units-display? string
+ +--ro value-update-rate? uint32</pre>
 </div>
 </div>
 <div class="paragraph">
@@ -343,36 +343,36 @@ capabilities, and status.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre>class: chassis, the name: the Board
- +--class: the module, the name: the Switch
- +--class: the sensor, the name: the SwTmp
- +--class: the module, the name: the Phy1
- +--class: the sensor, the name: the PhyTmp1
- +--class: the port, the name: the Port1
- +--class: the port, the name: the Port2
- +--class: the port, the name: the Port3
- +--class: the port, the name: the Port4
- +--class: the module, the name: the Phy2
- +--class: the sensor, the name: the PhyTmp2
- +--class: the port, the name: the Port5
- +--class: the port, the name: the Port6
- +--class: the port, the name: the Port7
- +--class: the port, the name: the Port8
+<pre>class: chassis, name: Board
+ +--class: module, name: Switch
+ +--class: sensor, name: SwTmp
+ +--class: module, name: Phy1
+ +--class: sensor, name: PhyTmp1
+ +--class: port, name: 포트1
+ +--class: port, name: 포트2
+ +--class: port, name: 포트3
+ +--class: port, name: 포트4
+ +--class: module, name: Phy2
+ +--class: sensor, name: PhyTmp2
+ +--class: port, name: 포트5
+ +--class: port, name: 포트6
+ +--class: port, name: 포트7
+ +--class: port, name: 포트8
 
- +--class: the module, the name: the Phy3
- +--class: the sensor, the name: the PhyTmp3
- +--class: the port, the name: the Port9
+ +--class: module, name: Phy3
+ +--class: sensor, name: PhyTmp3
+ +--class: port, name: 포트9
 
- +--class: the container, the name: the Sfp10
- +--class: the port, the name: the Port10
- +--class: the container, the name: the Sfp11
- +--class: the port, the name: the Port11</pre>
+ +--class: container, name: Sfp10
+ +--class: port, name: 포트10
+ +--class: container, name: Sfp11
+ +--class: port, name: 포트11</pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_hardware_components"><a class="anchor" href="#_hardware_components"></a>1. Hardware components</h2>
+<h2 id="_hardware_components"><a class="anchor" href="#_hardware_components"></a>1. 어려운ware components</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> hardware components can be queried 아래에 표시된 대로:</p>
@@ -392,148 +392,148 @@ capabilities, and status.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-hardware:hardware":
  component:
- - the name: the Board
- the class: the iana-hardware:chassis
- the firmware-rev: the VelocitySP-DEV-1988-d0a52f34e-250304095248
- the serial-num: '0'
- the mfg-name: the Microchip Technology Inc.
- the model-name: the LAN969x - the ev23x71a (pcb8398)
- - the name: the Switch
- the class: the iana-hardware:module
- the parent: the Board
- the hardware-rev: '0'
- the model-name: the LAN9696RED
- - the name: the SwTmp
- the class: the iana-hardware:sensor
- the parent: the Switch
- the sensor-data:
- the value: the 72
- the value-type: the celsius
- the value-scale: the units
- the value-precision: the 0
- the oper-status: the ok
- the units-display: the C
- the value-update-rate: the 0
- - the name: the Phy1
- the class: the iana-hardware:module
- the parent: the Switch
- the hardware-rev: '3'
- the model-name: '8814'
- - the name: the Port1
- the class: the iana-hardware:port
- the parent: the Phy1
- - the name: the Port2
- the class: the iana-hardware:port
- the parent: the Phy1
- - the name: the Port3
- the class: the iana-hardware:port
- the parent: the Phy1
- - the name: the Port4
- the class: the iana-hardware:port
- the parent: the Phy1
- - the name: the Phy2
- the class: the iana-hardware:module
- the parent: the Switch
- the hardware-rev: '3'
- the model-name: '8814'
- - the name: the Port5
- the class: the iana-hardware:port
- the parent: the Phy2
- - the name: the Port6
- the class: the iana-hardware:port
- the parent: the Phy2
- - the name: the Port7
- the class: the iana-hardware:port
- the parent: the Phy2
- - the name: the Port8
- the class: the iana-hardware:port
- the parent: the Phy2
- - the name: the Phy3
- the class: the iana-hardware:module
- the parent: the Switch
- the hardware-rev: '3'
- the model-name: '8814'
- - the name: the Port9
- the class: the iana-hardware:port
- the parent: the Phy3
- - the name: the Port10
- the class: the iana-hardware:port
- the parent: the Phy3
- - the name: the Port11
- the class: the iana-hardware:port
- the parent: the Phy3
- - the name: the Port12
- the class: the iana-hardware:port
- the parent: the Phy3
- - the name: the Phy4
- the class: the iana-hardware:module
- the parent: the Switch
- the hardware-rev: '3'
- the model-name: '8814'
- - the name: the Port13
- the class: the iana-hardware:port
- the parent: the Phy4
- - the name: the Port14
- the class: the iana-hardware:port
- the parent: the Phy4
- - the name: the Port15
- the class: the iana-hardware:port
- the parent: the Phy4
- - the name: the Port16
- the class: the iana-hardware:port
- the parent: the Phy4
- - the name: the Phy5
- the class: the iana-hardware:module
- the parent: the Switch
- the hardware-rev: '3'
- the model-name: '8814'
- - the name: the Port17
- the class: the iana-hardware:port
- the parent: the Phy5
- - the name: the Port18
- the class: the iana-hardware:port
- the parent: the Phy5
- - the name: the Port19
- the class: the iana-hardware:port
- the parent: the Phy5
- - the name: the Port20
- the class: the iana-hardware:port
- the parent: the Phy5
- - the name: the Phy6
- the class: the iana-hardware:module
- the parent: the Switch
- the hardware-rev: '3'
- the model-name: '8814'
- - the name: the Port21
- the class: the iana-hardware:port
- the parent: the Phy6
- - the name: the Port22
- the class: the iana-hardware:port
- the parent: the Phy6
- - the name: the Port23
- the class: the iana-hardware:port
- the parent: the Phy6
- - the name: the Port24
- the class: the iana-hardware:port
- the parent: the Phy6
- - the name: the Sfp25
- the class: the iana-hardware:container
- the parent: the Switch
- - the name: the Port25
- the class: the iana-hardware:port
- the parent: the Sfp25
- - the name: the Sfp26
- the class: the iana-hardware:container
- the parent: the Switch
- - the name: the Port26
- the class: the iana-hardware:port
- the parent: the Sfp26
- - the name: the Sfp27
- the class: the iana-hardware:container
- the parent: the Switch
- - the name: the Sfp28
- the class: the iana-hardware:container
- the parent: the Switch</code></pre>
+ - name: Board
+ class: iana-hardware:chassis
+ firmware-rev: VelocitySP-DEV-1988-d0a52f34e-250304095248
+ serial-num: '0'
+ mfg-name: Microchip Technology Inc.
+ model-name: LAN969x - ev23x71a (pcb8398)
+ - name: Switch
+ class: iana-hardware:module
+ parent: Board
+ hardware-rev: '0'
+ model-name: LAN9696RED
+ - name: SwTmp
+ class: iana-hardware:sensor
+ parent: Switch
+ sensor-data:
+ value: 72
+ value-type: celsius
+ value-scale: units
+ value-precision: 0
+ oper-status: ok
+ units-display: C
+ value-update-rate: 0
+ - name: Phy1
+ class: iana-hardware:module
+ parent: Switch
+ hardware-rev: '3'
+ model-name: '8814'
+ - name: 포트1
+ class: iana-hardware:port
+ parent: Phy1
+ - name: 포트2
+ class: iana-hardware:port
+ parent: Phy1
+ - name: 포트3
+ class: iana-hardware:port
+ parent: Phy1
+ - name: 포트4
+ class: iana-hardware:port
+ parent: Phy1
+ - name: Phy2
+ class: iana-hardware:module
+ parent: Switch
+ hardware-rev: '3'
+ model-name: '8814'
+ - name: 포트5
+ class: iana-hardware:port
+ parent: Phy2
+ - name: 포트6
+ class: iana-hardware:port
+ parent: Phy2
+ - name: 포트7
+ class: iana-hardware:port
+ parent: Phy2
+ - name: 포트8
+ class: iana-hardware:port
+ parent: Phy2
+ - name: Phy3
+ class: iana-hardware:module
+ parent: Switch
+ hardware-rev: '3'
+ model-name: '8814'
+ - name: 포트9
+ class: iana-hardware:port
+ parent: Phy3
+ - name: 포트10
+ class: iana-hardware:port
+ parent: Phy3
+ - name: 포트11
+ class: iana-hardware:port
+ parent: Phy3
+ - name: 포트12
+ class: iana-hardware:port
+ parent: Phy3
+ - name: Phy4
+ class: iana-hardware:module
+ parent: Switch
+ hardware-rev: '3'
+ model-name: '8814'
+ - name: 포트13
+ class: iana-hardware:port
+ parent: Phy4
+ - name: 포트14
+ class: iana-hardware:port
+ parent: Phy4
+ - name: 포트15
+ class: iana-hardware:port
+ parent: Phy4
+ - name: 포트16
+ class: iana-hardware:port
+ parent: Phy4
+ - name: Phy5
+ class: iana-hardware:module
+ parent: Switch
+ hardware-rev: '3'
+ model-name: '8814'
+ - name: 포트17
+ class: iana-hardware:port
+ parent: Phy5
+ - name: 포트18
+ class: iana-hardware:port
+ parent: Phy5
+ - name: 포트19
+ class: iana-hardware:port
+ parent: Phy5
+ - name: 포트20
+ class: iana-hardware:port
+ parent: Phy5
+ - name: Phy6
+ class: iana-hardware:module
+ parent: Switch
+ hardware-rev: '3'
+ model-name: '8814'
+ - name: 포트21
+ class: iana-hardware:port
+ parent: Phy6
+ - name: 포트22
+ class: iana-hardware:port
+ parent: Phy6
+ - name: 포트23
+ class: iana-hardware:port
+ parent: Phy6
+ - name: 포트24
+ class: iana-hardware:port
+ parent: Phy6
+ - name: Sfp25
+ class: iana-hardware:container
+ parent: Switch
+ - name: 포트25
+ class: iana-hardware:port
+ parent: Sfp25
+ - name: Sfp26
+ class: iana-hardware:container
+ parent: Switch
+ - name: 포트26
+ class: iana-hardware:port
+ parent: Sfp26
+ - name: Sfp27
+ class: iana-hardware:container
+ parent: Switch
+ - name: Sfp28
+ class: iana-hardware:container
+ parent: Switch</code></pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -543,13 +543,13 @@ capabilities, and status.</p>
 <i class="fa icon-note" title="참고"></i>
 </td>
 <td class="content">
-Component "Board" has no parent, the which indicates that it is root component.<br>
-Component "Switch" has "Board" the as parent and is a LAN9696RED 66G Ethernet switch.<br>
-Component "SwTmp" has "Switch" the as parent and switch temperature is 72&deg; the Celsius.<br>
-Component "Phy1" has "Switch" the as parent and is a LAN8814 4-port Gigabit Ethernet PHY.<br>
-Components "Port1", "Port2", "Port3" and "Port4" the have "Phy1" the as parent.<br>
-Component "Sfp25" has "Switch" the as parent and "Port25" the as child.<br>
-Component "Sfp27" has "Switch" the as parent and currently no port inserted.<br>
+구성 요소 "Board" has no parent, which indicates that it is root component.<br>
+구성 요소 "Switch" has "Board" as parent and is a LAN9696RED 66G Ethernet switch.<br>
+구성 요소 "SwTmp" has "Switch" as parent and switch temperature is 72&deg; Celsius.<br>
+구성 요소 "Phy1" has "Switch" as parent and is a LAN8814 4-port Gigabit Ethernet PHY.<br>
+구성 요소s "포트1", "포트2", "포트3" and "포트4" have "Phy1" as parent.<br>
+구성 요소 "Sfp25" has "Switch" as parent and "포트25" as child.<br>
+구성 요소 "Sfp27" has "Switch" as parent and currently no port inserted.<br>
 </td>
 </tr>
 </table>

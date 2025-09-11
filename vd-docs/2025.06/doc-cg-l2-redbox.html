@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>HSR/PRP RedBox :: VelocityDRIVE-SP Documentation</title>
+ <title>HSR/PRP RedBox :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,18 +295,18 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
 <h1 class="page">HSR/PRP RedBox</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p> High-availability Redundancy Protocol (HSR) the and Parallel Redundancy Protocol (PRP)
-can be used to provide redundancy in network. the switch supports a number of
-Redundancy Box (RedBox) the instances for this purpose.</p>
+<p> 높음-availability Redundancy 프로토콜 (HSR) and Parallel Redundancy 프로토콜 (PRP)
+can be used to provide redundancy in network. switch supports a number of
+Redundancy Box (RedBox) instances for this purpose.</p>
 </div>
 <div class="paragraph">
 <p>HSR and PRP are described in IEC-62439-3 standard. following terminology is used:</p>
@@ -314,10 +314,10 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div class="ulist">
 <ul>
 <li>
-<p>SAN: Singly Attached Node.</p>
+<p>SAN: Singly Attached 아니오de.</p>
 </li>
 <li>
-<p>DAN: Doubly Attached Node.</p>
+<p>DAN: Doubly Attached 아니오de.</p>
 </li>
 <li>
 <p>DANH: DAN with HSR.</p>
@@ -347,7 +347,7 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 </div>
 <div class="paragraph">
 <p> diagram below shows PRP and HSR networks connected 사용하여 RedBoxes.
- the network has following parts seen from left to right:</p>
+ network has following parts seen from left to right:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -362,11 +362,11 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 </div>
 </li>
 <li>
-<p>PRP Network</p>
+<p>PRP 네트워크</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Network A and B are independent switched networks.</p>
+<p>네트워크 A and B are independent switched networks.</p>
 </li>
 <li>
 <p>RedBox in PRP-SAN mode provides redundancy through network A and B.</p>
@@ -378,7 +378,7 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 </div>
 </li>
 <li>
-<p>HSR Network</p>
+<p>HSR 네트워크</p>
 <div class="ulist">
 <ul>
 <li>
@@ -409,21 +409,21 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div class="content">
 <pre> | | |
  | | |
- SANs | the PRP Network | the HSR Network | the SANs
+ SANs | PRP 네트워크 | HSR 네트워크 | SANs
  | | |
  | | |
 +---------+ | +---------+ +---------+ | +---------+ +---------+ | +---------+
-| the SAN +-----+ the PRP-SAN +-------+ | | | the HSR-PRP | | the HSR-SAN +-----+ the SAN |
-| the VDANP | | | the RedBox | | the Net A +-----+ the RedBox |&lt;---&gt;| the RedBox | | | the VDANH |
-| | |+--+ +---+ +-+ | | | the A | | +--+| | |
+| SAN +-----+ PRP-SAN +-------+ | | | HSR-PRP | | HSR-SAN +-----+ SAN |
+| VDANP | | | RedBox | | Net A +-----+ RedBox |&lt;---&gt;| RedBox | | | VDANH |
+| | |+--+ +---+ +-+ | | | A | | +--+| | |
 +---------+ || +---------+ | | +---------+ | +---------+ +---------+ || +---------+
  || | | | ^ ^ ||
  || +-|-+ | | | ||
- || | | | the v v ||
+ || | | | v v ||
 +---------+ || +---------+ | | +---------+ | +---------+ +---------+ || +---------+
-| the SAN | || | +-+ +---+ | | | the HSR-PRP | | | || | the SAN |
-| the VDANP +--+ | the DANP | | the Net B +-----+ the RedBox |&lt;---&gt;| the DANH | +--+ the VDANH |
-| | | | +-------+ | | | the B | | | | | |
+| SAN | || | +-+ +---+ | | | HSR-PRP | | | || | SAN |
+| VDANP +--+ | DANP | | Net B +-----+ RedBox |&lt;---&gt;| DANH | +--+ VDANH |
+| | | | +-------+ | | | B | | | | | |
 +---------+ | +---------+ +---------+ | +---------+ +---------+ | +---------+
  | | |
  | | |</pre>
@@ -459,20 +459,20 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 </div>
 </li>
 <li>
-<p>Port A:</p>
+<p>포트 A:</p>
 <div class="ulist">
 <ul>
 <li>
 <p> bridge port is associated with RedBox port A.</p>
 </li>
 <li>
-<p> bridge port is active via RedBox port C (aka. the interlink).</p>
+<p> bridge port is active via RedBox port C (aka. interlink).</p>
 </li>
 </ul>
 </div>
 </li>
 <li>
-<p>Port B:</p>
+<p>포트 B:</p>
 <div class="ulist">
 <ul>
 <li>
@@ -496,13 +496,13 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Port 1-8 are capable as RedBox ports.</p>
+<p>포트 1-8 are capable as RedBox ports.</p>
 </li>
 <li>
-<p>Port 1 has been selected as RedBox port A.</p>
+<p>포트 1 has been selected as RedBox port A.</p>
 </li>
 <li>
-<p>Port 2 has been selected as RedBox port B.</p>
+<p>포트 2 has been selected as RedBox port B.</p>
 </li>
 </ul>
 </div>
@@ -512,7 +512,7 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Port 9-16 are capable as RedBox ports.</p>
+<p>포트 9-16 are capable as RedBox ports.</p>
 </li>
 <li>
 <p>RedBox is disabled.</p>
@@ -529,20 +529,20 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 || Bridge ||
 |+--------+--+--+--+--+--+--+--+----+--+--+--+--+--+--+--+--------+|
 | | | | | | | | | | | | | | | | | |
-| the 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 |
+| 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 |
 | +-----+ | | | | | | | | | | | | | | | |
-| the C | | | | | | | | | | | | | | the C |
+| C | | | | | | | | | | | | | | C |
 |+--+---+ | | | | | | | | | | | | | | +--+---+|
 ||RedBox| | | | | | | | | | | | | | | |RedBox||
 || #0 | | | | | | | | | | | | | | | | #1 ||
 |+-+--+-+ | | | | | | | | | | | | | | +-+--+-+|
-| the A B | | | | | | | | | | | | | | the A B |
+| A B | | | | | | | | | | | | | | A B |
 | | +------+ | | | | | | | | | | | | | | |
 | +------+ | | | | | | | | | | | | | | | |
 | | | | | | | | | | | | | | | | | |
 +---------+--+--+--+--+--+--+--+----+--+--+--+--+--+--+--+---------+
  | | | | | | | | | | | | | | | |
- the 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
  | | | | | | | | | | | | | | | |</pre>
 </div>
 </div>
@@ -563,8 +563,8 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div id="cg-fetch-res-redbox-cap" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-redbox:redbox/redbox-capable-list"
- : id: the 0
- the capable-port-list:
+ : id: 0
+ capable-port-list:
  - '1'
  - '2'
  - '3'
@@ -585,11 +585,11 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div id="cg-ipatch-req-redbox-conf" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-redbox:redbox/redbox-list"
- : id: the 0
- the config:
- the mode: the hsr-san
- the port-a: the 1
- the port-b: the 2</code></pre>
+ : id: 0
+ config:
+ mode: hsr-san
+ port-a: 1
+ port-b: 2</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -609,22 +609,22 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div id="cg-fetch-res-redbox-conf" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-redbox:redbox/redbox-list/config"
- : mode: the hsr-san
- the port-a: the 1
- the port-b: the 2
- the net-id: the 0
- the lan-id: the lan-a
- the nt-age-time: the 60
- the pnt-age-time: the 60
- the dd-age-time: the 40
- the sv-forward-rx-port-c: the false
- the sv-forward-tx-port-c: the false</code></pre>
+ : mode: hsr-san
+ port-a: 1
+ port-b: 2
+ net-id: 0
+ lan-id: lan-a
+ nt-age-time: 60
+ pnt-age-time: 60
+ dd-age-time: 40
+ sv-forward-rx-port-c: false
+ sv-forward-tx-port-c: false</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_redbox_counters"><a class="anchor" href="#_redbox_counters"></a>3. RedBox Counters</h2>
+<h2 id="_redbox_counters"><a class="anchor" href="#_redbox_counters"></a>3. RedBox 개수ers</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> RedBox counters are retrieved 아래에 표시된 대로 after sending these frames to system:</p>
@@ -632,13 +632,13 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div class="ulist">
 <ul>
 <li>
-<p>One HSR-tagged frame with SMAC 00-00-00-00-00-0A to port A (from DANH).</p>
+<p>켜기e HSR-tagged frame with SMAC 00-00-00-00-00-0A to port A (from DANH).</p>
 </li>
 <li>
-<p>One HSR-tagged frame with SMAC 00-00-00-00-00-0B to port B (from DANH).</p>
+<p>켜기e HSR-tagged frame with SMAC 00-00-00-00-00-0B to port B (from DANH).</p>
 </li>
 <li>
-<p>One untagged frame with SMAC 00-00-00-00-00-0C to port C (from SAN).</p>
+<p>켜기e untagged frame with SMAC 00-00-00-00-00-0C to port C (from SAN).</p>
 </li>
 </ul>
 </div>
@@ -651,10 +651,10 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
  port-counters[port='port-a']"
 
 - "/mchp-velocitysp-redbox:redbox/redbox-list[id='0']/\
- the port-counters[port='port-b']"
+ port-counters[port='port-b']"
 
 - "/mchp-velocitysp-redbox:redbox/redbox-list[id='0']/\
- the port-counters[port='port-c']"</code></pre>
+ port-counters[port='port-c']"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -663,48 +663,48 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div id="cg-fetch-res-redbox-cnt" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-redbox:redbox/redbox-list/port-counters"
- : port: the port-a
- the rx-local: '0'
- the rx-untagged: '0'
- the rx-tagged: '1'
- the rx-wrong-lan: '0'
- the rx-own: '0'
- the tx-local: '0'
- the tx-untagged: '0'
- the tx-tagged: '2'
- the tx-dupl-zero: '1'
- the tx-dupl-one: '0'
- the tx-dupl-multi: '0'
+ : port: port-a
+ rx-local: '0'
+ rx-untagged: '0'
+ rx-tagged: '1'
+ rx-wrong-lan: '0'
+ rx-own: '0'
+ tx-local: '0'
+ tx-untagged: '0'
+ tx-tagged: '2'
+ tx-dupl-zero: '1'
+ tx-dupl-one: '0'
+ tx-dupl-multi: '0'
 
 
 - ? "/mchp-velocitysp-redbox:redbox/redbox-list/port-counters"
- : the port: the port-b
- the rx-local: '0'
- the rx-untagged: '0'
- the rx-tagged: '1'
- the rx-wrong-lan: '0'
- the rx-own: '0'
- the tx-local: '0'
- the tx-untagged: '0'
- the tx-tagged: '2'
- the tx-dupl-zero: '2'
- the tx-dupl-one: '0'
- the tx-dupl-multi: '0'
+ : port: port-b
+ rx-local: '0'
+ rx-untagged: '0'
+ rx-tagged: '1'
+ rx-wrong-lan: '0'
+ rx-own: '0'
+ tx-local: '0'
+ tx-untagged: '0'
+ tx-tagged: '2'
+ tx-dupl-zero: '2'
+ tx-dupl-one: '0'
+ tx-dupl-multi: '0'
 
 
 - ? "/mchp-velocitysp-redbox:redbox/redbox-list/port-counters"
- : the port: the port-c
- the rx-local: '0'
- the rx-untagged: '1'
- the rx-tagged: '0'
- the rx-wrong-lan: '0'
- the rx-own: '0'
- the tx-local: '0'
- the tx-untagged: '2'
- the tx-tagged: '0'
- the tx-dupl-zero: '2'
- the tx-dupl-one: '0'
- the tx-dupl-multi: '0'</code></pre>
+ : port: port-c
+ rx-local: '0'
+ rx-untagged: '1'
+ rx-tagged: '0'
+ rx-wrong-lan: '0'
+ rx-own: '0'
+ tx-local: '0'
+ tx-untagged: '2'
+ tx-tagged: '0'
+ tx-dupl-zero: '2'
+ tx-dupl-one: '0'
+ tx-dupl-multi: '0'</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -722,11 +722,11 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_redbox_node_table"><a class="anchor" href="#_redbox_node_table"></a>4. RedBox Node Table</h2>
+<h2 id="_redbox_node_table"><a class="anchor" href="#_redbox_node_table"></a>4. RedBox 아니오de 테이블</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> RedBox maintains a node table with source MAC addresses seen on port A/B.
- the node table is retrieved 아래에 표시된 대로.</p>
+ node table is retrieved 아래에 표시된 대로.</p>
 </div>
 <div class="paragraph">
 <p>FETCH request message:</p>
@@ -742,28 +742,28 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div id="cg-fetch-res-redbox-nt" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-redbox:redbox/redbox-list/node-table"
- : - addr: the 00-00-00-00-00-0A
- the type: the dan
- the rx-a: the 1
- the rx-wrong-lan-a: the 0
- the rx-b: the 0
- the rx-wrong-lan-b: the 0
- - the addr: the 00-00-00-00-00-0B
- the type: the dan
- the rx-a: the 0
- the rx-wrong-lan-a: the 0
- the rx-b: the 1
- the rx-wrong-lan-b: the 0</code></pre>
+ : - addr: 00-00-00-00-00-0A
+ type: dan
+ rx-a: 1
+ rx-wrong-lan-a: 0
+ rx-b: 0
+ rx-wrong-lan-b: 0
+ - addr: 00-00-00-00-00-0B
+ type: dan
+ rx-a: 0
+ rx-wrong-lan-a: 0
+ rx-b: 1
+ rx-wrong-lan-b: 0</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_redbox_proxy_node_table"><a class="anchor" href="#_redbox_proxy_node_table"></a>5. RedBox Proxy Node Table</h2>
+<h2 id="_redbox_proxy_node_table"><a class="anchor" href="#_redbox_proxy_node_table"></a>5. RedBox Proxy 아니오de 테이블</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> RedBox maintains a proxy node table with source MAC addresses seen on port C.
- the proxy node table is retrieved 아래에 표시된 대로.</p>
+ proxy node table is retrieved 아래에 표시된 대로.</p>
 </div>
 <div class="paragraph">
 <p>FETCH request message:</p>
@@ -779,10 +779,10 @@ Redundancy Box (RedBox) the instances for this purpose.</p>
 <div id="cg-fetch-res-redbox-pnt" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/mchp-velocitysp-redbox:redbox/redbox-list/proxy-node-table"
- : - addr: the 00-00-00-00-00-0C
- the type: the san
- the rx-c: the 1
- the rx-wrong-lan-c: the 0</code></pre>
+ : - addr: 00-00-00-00-00-0C
+ type: san
+ rx-c: 1
+ rx-wrong-lan-c: 0</code></pre>
 </div>
 </div>
 </div>

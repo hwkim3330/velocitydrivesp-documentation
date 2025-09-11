@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Switch L2 Forwarding :: VelocityDRIVE-SP Documentation</title>
+ <title>Switch L2 앞으로ing :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -294,23 +294,23 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Switch L2 Forwarding</h1>
+<h1 class="page">Switch L2 앞으로ing</h1>
 <div class="sect1">
-<h2 id="forward-disable"><a class="anchor" href="#forward-disable"></a>1. Controlling Forwarding state of port.</h2>
+<h2 id="forward-disable"><a class="anchor" href="#forward-disable"></a>1. 제어ling 앞으로ing state of port.</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> port forwarding state is by default enabled and frames are forwarded to and from port depending on VLAN 구성.<br>
-Forwarding can be disabled on a port without affecting link status.</p>
+앞으로ing can be disabled on a port without affecting link status.</p>
 </div>
 <div class="paragraph">
 <p>Lets get forwarding state to confirm that forwarding is enabled.</p>
 </div>
 <div class="paragraph">
-<p> interface (port) the name is '1'<br></p>
+<p> interface (port) name is '1'<br></p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message.</p>
@@ -319,7 +319,7 @@ Forwarding can be disabled on a port without affecting link status.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:forwarding-disable"</code></pre>
+ mchp-velocitysp-bridge:forwarding-disable"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -329,11 +329,11 @@ Forwarding can be disabled on a port without affecting link status.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  mchp-velocitysp-bridge:forwarding-disable"
- : the false</code></pre>
+ : false</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Now disable forwarding:</p>
+<p>아니오w disable forwarding:</p>
 </div>
 <div class="paragraph">
 <p><code>IPATCH</code> request message.</p>
@@ -342,12 +342,12 @@ Forwarding can be disabled on a port without affecting link status.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:forwarding-disable"
- : the true</code></pre>
+ mchp-velocitysp-bridge:forwarding-disable"
+ : true</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Confirm that forwarding state is disabled:</p>
+<p>확인 that forwarding state is disabled:</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message.</p>
@@ -356,7 +356,7 @@ Forwarding can be disabled on a port without affecting link status.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:forwarding-disable"</code></pre>
+ mchp-velocitysp-bridge:forwarding-disable"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -366,7 +366,7 @@ Forwarding can be disabled on a port without affecting link status.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  mchp-velocitysp-bridge:forwarding-disable"
- : the true</code></pre>
+ : true</code></pre>
 </div>
 </div>
 </div>

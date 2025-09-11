@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Link aggregation :: VelocityDRIVE-SP Documentation</title>
+ <title>Link aggregation :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,7 +295,7 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
@@ -303,7 +303,7 @@
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>Ports between two switches may be grouped, forming a link aggregation.
+<p>포트s between two switches may be grouped, forming a link aggregation.
 An aggregation provides increased bandwidth and redundancy.
 This can be done with static aggregation or dynamic aggregation:</p>
 </div>
@@ -314,7 +314,7 @@ This can be done with static aggregation or dynamic aggregation:</p>
 </li>
 <li>
 <p>Dymamic aggregations must also be 설정 in both switches. Link
-Aggregation Control Protocol (LACP) the is used to control aggregation.</p>
+Aggregation 제어 프로토콜 (LACP) is used to control aggregation.</p>
 </li>
 </ul>
 </div>
@@ -329,12 +329,12 @@ Aggregation Control Protocol (LACP) the is used to control aggregation.</p>
 | |
 +--1-------------2--+
  | |
- | the Aggregation |
+ | Aggregation |
  | &lt;---------&gt; |
  | |
 +--4-------------3--+
 | |
-| the Switch B |
+| Switch B |
 | |
 +-------------------+</pre>
 </div>
@@ -345,7 +345,7 @@ Aggregation Control Protocol (LACP) the is used to control aggregation.</p>
 <h2 id="_dynamic_aggregation"><a class="anchor" href="#_dynamic_aggregation"></a>1. Dynamic Aggregation</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_lacp_port_구성"><a class="anchor" href="#_lacp_port_구성"></a>1.1. LACP Port 구성</h3>
+<h3 id="_lacp_port_구성"><a class="anchor" href="#_lacp_port_구성"></a>1.1. LACP 포트 구성</h3>
 <div class="paragraph">
 <p> 구성 of a dynamic aggregation is shown below.</p>
 </div>
@@ -356,14 +356,14 @@ Aggregation Control Protocol (LACP) the is used to control aggregation.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  mchp-velocitysp-aggr:aggr-port/config"
- : the group: the 1
- the mode: the lacp-active
+ : group: 1
+ mode: lacp-active
 
 
 - ? "/ietf-interfaces:interfaces/interface[name='2']/\
- the mchp-velocitysp-aggr:aggr-port/config"
- : the group: the 1
- the mode: the lacp-active</code></pre>
+ mchp-velocitysp-aggr:aggr-port/config"
+ : group: 1
+ mode: lacp-active</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -385,15 +385,15 @@ Aggregation Control Protocol (LACP) the is used to control aggregation.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/mchp-velocitysp-aggr:aggr-port/\
  config"
- : the group: the 1
- the mode: the lacp-active
- the lacp-timeout: the fast
- the port-priority: the 32768</code></pre>
+ : group: 1
+ mode: lacp-active
+ lacp-timeout: fast
+ port-priority: 32768</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_lacp_group_구성"><a class="anchor" href="#_lacp_group_구성"></a>1.2. LACP Group 구성</h3>
+<h3 id="_lacp_group_구성"><a class="anchor" href="#_lacp_group_구성"></a>1.2. LACP 그룹 구성</h3>
 <div class="paragraph">
 <p>An aggreation interface must be created before group parameters and statistics can be accessed.
 IPATCH request message:</p>
@@ -401,12 +401,12 @@ IPATCH request message:</p>
 <div id="cg-ipatch-req-aggr-intf" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface"
- : name: the AGGR2
- the type: the iana-if-type:ieee8023adLag</code></pre>
+ : name: AGGR2
+ type: iana-if-type:ieee8023adLag</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> LACP group can be 설정 as a 1:1 Active/Standby link 아래에 표시된 대로.</p>
+<p> LACP group can be 설정 as a 1:1 활성/Standby link 아래에 표시된 대로.</p>
 </div>
 <div class="paragraph">
 <p>IPATCH request message:</p>
@@ -415,13 +415,13 @@ IPATCH request message:</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='AGGR2']/\
  mchp-velocitysp-aggr:aggregator/config"
- : the max-bundle: the 1
- the failover-mode: the revertive</code></pre>
+ : max-bundle: 1
+ failover-mode: revertive</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_lacp_port_status"><a class="anchor" href="#_lacp_port_status"></a>1.3. LACP Port Status</h3>
+<h3 id="_lacp_port_status"><a class="anchor" href="#_lacp_port_status"></a>1.3. LACP 포트 상태</h3>
 <div class="paragraph">
 <p> LACP status of first port is retrieved 아래에 표시된 대로.</p>
 </div>
@@ -441,24 +441,24 @@ IPATCH request message:</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/mchp-velocitysp-aggr:aggr-port/\
  status"
- : the actor-system-priority: the 32768
- the actor-system-mac: the 00-11-22-33-44-00
- the actor-key: the 1
- the actor-port-priority: the 32768
- the actor-port: the 0
- the actor-state: the lacp-activity lacp-timeout aggregation synchronization collecting distributing
- the partner-system-priority: the 32768
- the partner-system-mac: the 44-55-66-77-88-99
- the partner-key: the 1
- the partner-port-priority: the 32768
- the partner-port: the 3
- the partner-state: the lacp-activity lacp-timeout aggregation synchronization collecting distributing
- the aggr-name: the AGGR2</code></pre>
+ : actor-system-priority: 32768
+ actor-system-mac: 00-11-22-33-44-00
+ actor-key: 1
+ actor-port-priority: 32768
+ actor-port: 0
+ actor-state: lacp-activity lacp-timeout aggregation synchronization collecting distributing
+ partner-system-priority: 32768
+ partner-system-mac: 44-55-66-77-88-99
+ partner-key: 1
+ partner-port-priority: 32768
+ partner-port: 3
+ partner-state: lacp-activity lacp-timeout aggregation synchronization collecting distributing
+ aggr-name: AGGR2</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_lacp_port_counters"><a class="anchor" href="#_lacp_port_counters"></a>1.4. LACP Port Counters</h3>
+<h3 id="_lacp_port_counters"><a class="anchor" href="#_lacp_port_counters"></a>1.4. LACP 포트 개수ers</h3>
 <div class="paragraph">
 <p> LACP counters of first port are retrieved 아래에 표시된 대로.</p>
 </div>
@@ -478,14 +478,14 @@ IPATCH request message:</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/mchp-velocitysp-aggr:aggr-port/\
  statistics"
- : the rx-lacp-pdu: '0'
- the rx-marker-pdu: '0'
- the rx-marker-response-pdu: '0'
- the rx-unknown: '0'
- the rx-illegal: '0'
- the tx-lacp-pdu: '1'
- the tx-marker-pdu: '0'
- the tx-marker-response-pdu: '0'</code></pre>
+ : rx-lacp-pdu: '0'
+ rx-marker-pdu: '0'
+ rx-marker-response-pdu: '0'
+ rx-unknown: '0'
+ rx-illegal: '0'
+ tx-lacp-pdu: '1'
+ tx-marker-pdu: '0'
+ tx-marker-response-pdu: '0'</code></pre>
 </div>
 </div>
 </div>
@@ -504,24 +504,24 @@ IPATCH request message:</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  mchp-velocitysp-aggr:aggr-port/config"
- : the group: the 1
- the mode: the enabled
+ : group: 1
+ mode: enabled
 
 
 - ? "/ietf-interfaces:interfaces/interface[name='2']/\
- the mchp-velocitysp-aggr:aggr-port/config"
- : the group: the 1
- the mode: the enabled</code></pre>
+ mchp-velocitysp-aggr:aggr-port/config"
+ : group: 1
+ mode: enabled</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_aggregation_counters"><a class="anchor" href="#_aggregation_counters"></a>3. Aggregation Counters</h2>
+<h2 id="_aggregation_counters"><a class="anchor" href="#_aggregation_counters"></a>3. Aggregation 개수ers</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Interface counters of ports and aggregation group are retrieved 아래에 표시된 대로.
-One broadcast frame has been received by each port prior to accesses.</p>
+<p>인터페이스 counters of ports and aggregation group are retrieved 아래에 표시된 대로.
+켜기e broadcast frame has been received by each port prior to accesses.</p>
 </div>
 <div class="paragraph">
 <p>FETCH request message:</p>
@@ -542,50 +542,50 @@ One broadcast frame has been received by each port prior to accesses.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/statistics"
  : in-octets: '64'
- the in-unicast-pkts: '0'
- the in-broadcast-pkts: '1'
- the in-multicast-pkts: '0'
- the in-discards: the 0
- the in-errors: the 0
- the in-unknown-protos: the 0
- the out-octets: '0'
- the out-unicast-pkts: '0'
- the out-broadcast-pkts: '0'
- the out-multicast-pkts: '0'
- the out-discards: the 0
- the out-errors: the 0
+ in-unicast-pkts: '0'
+ in-broadcast-pkts: '1'
+ in-multicast-pkts: '0'
+ in-discards: 0
+ in-errors: 0
+ in-unknown-protos: 0
+ out-octets: '0'
+ out-unicast-pkts: '0'
+ out-broadcast-pkts: '0'
+ out-multicast-pkts: '0'
+ out-discards: 0
+ out-errors: 0
 
 
 - ? "/ietf-interfaces:interfaces/interface/statistics"
- : the in-octets: '64'
- the in-unicast-pkts: '0'
- the in-broadcast-pkts: '1'
- the in-multicast-pkts: '0'
- the in-discards: the 0
- the in-errors: the 0
- the in-unknown-protos: the 0
- the out-octets: '0'
- the out-unicast-pkts: '0'
- the out-broadcast-pkts: '0'
- the out-multicast-pkts: '0'
- the out-discards: the 0
- the out-errors: the 0
+ : in-octets: '64'
+ in-unicast-pkts: '0'
+ in-broadcast-pkts: '1'
+ in-multicast-pkts: '0'
+ in-discards: 0
+ in-errors: 0
+ in-unknown-protos: 0
+ out-octets: '0'
+ out-unicast-pkts: '0'
+ out-broadcast-pkts: '0'
+ out-multicast-pkts: '0'
+ out-discards: 0
+ out-errors: 0
 
 
 - ? "/ietf-interfaces:interfaces/interface/statistics"
- : the in-octets: '128'
- the in-unicast-pkts: '0'
- the in-broadcast-pkts: '2'
- the in-multicast-pkts: '0'
- the in-discards: the 0
- the in-errors: the 0
- the in-unknown-protos: the 0
- the out-octets: '0'
- the out-unicast-pkts: '0'
- the out-broadcast-pkts: '0'
- the out-multicast-pkts: '0'
- the out-discards: the 0
- the out-errors: the 0</code></pre>
+ : in-octets: '128'
+ in-unicast-pkts: '0'
+ in-broadcast-pkts: '2'
+ in-multicast-pkts: '0'
+ in-discards: 0
+ in-errors: 0
+ in-unknown-protos: 0
+ out-octets: '0'
+ out-unicast-pkts: '0'
+ out-broadcast-pkts: '0'
+ out-multicast-pkts: '0'
+ out-discards: 0
+ out-errors: 0</code></pre>
 </div>
 </div>
 </div>

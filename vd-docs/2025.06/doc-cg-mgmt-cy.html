@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>CORECONF Yang :: VelocityDRIVE-SP Documentation</title>
+ <title>CORECONF Yang :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,7 +295,7 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
@@ -303,7 +303,7 @@
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>VelocityDRIVE-SP supports ietf-constrained-yang-library module, which is a standardized data model developed by Internet Engineering Task Force (IETF) the that provides information about YANG modules, the datastores, the and datastore schemas used by a CORECONF server. the purpose is to enable a client to query YANG modules implemented by firmware, the including exact revisions and deviations that apply to those modules.</p>
+<p>VelocityDRIVE-SP supports ietf-constrained-yang-library module, which is a standardized data model developed by Internet 엔지니어링 중 작업 강제 (IETF) that provides information about YANG modules, datastores, and datastore schemas used by a CORECONF server. purpose is to enable a client to query YANG modules implemented by firmware, including exact revisions and deviations that apply to those modules.</p>
 </div>
 <div class="paragraph">
 <p> structure and representation of library in YANG Tree format is:</p>
@@ -316,7 +316,7 @@
  | +--ro index uint8
  | +--ro module* [identifier]
  | | +--ro identifier sid:sid
- | | +--ro revision? the revision-identifier
+ | | +--ro revision? revision-identifier
  | | +--ro deviation* -&gt; ../../module/identifier
  | +--ro import-only-module* [identifier revision]
  | +--ro identifier sid:sid
@@ -353,158 +353,158 @@
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-constrained-yang-library:yang-library"
  : module-set:
- - the index: the 0
- the module:
- - the identifier: '39200'
- the revision: ICUGMA==
- the deviation: []
- - the identifier: '31149'
- the revision: ICUDMQ==
- the deviation: []
- - the identifier: '31050'
- the revision: IBgDEw==
- the deviation:
+ - index: 0
+ module:
+ - identifier: '39200'
+ revision: ICUGMA==
+ deviation: []
+ - identifier: '31149'
+ revision: ICUDMQ==
+ deviation: []
+ - identifier: '31050'
+ revision: IBgDEw==
+ deviation:
  - '31149'
- - the identifier: '39000'
- the revision: ICUGMA==
- the deviation: []
- - the identifier: '19999'
- the revision: ICQEEg==
- the deviation: []
- - the identifier: '12999'
- the revision: ICQEEg==
- the deviation: []
- - the identifier: '18999'
- the revision: ICQEEg==
- the deviation: []
- - the identifier: '2999'
- the revision: ICQEEg==
- the deviation: []
- - the identifier: '29399'
- the revision: ICQEEg==
- the deviation: []
- - the identifier: '7999'
- the revision: ICQEEg==
- the deviation: []
- - the identifier: '24999'
- the revision: ICUGMA==
- the deviation: []
- - the identifier: '11999'
- the revision: ICQEEg==
- the deviation: []
- - the identifier: '15999'
- the revision: ICQEEg==
- the deviation: []
- - the identifier: '29300'
- the revision: IBkDKA==
- the deviation:
+ - identifier: '39000'
+ revision: ICUGMA==
+ deviation: []
+ - identifier: '19999'
+ revision: ICQEEg==
+ deviation: []
+ - identifier: '12999'
+ revision: ICQEEg==
+ deviation: []
+ - identifier: '18999'
+ revision: ICQEEg==
+ deviation: []
+ - identifier: '2999'
+ revision: ICQEEg==
+ deviation: []
+ - identifier: '29399'
+ revision: ICQEEg==
+ deviation: []
+ - identifier: '7999'
+ revision: ICQEEg==
+ deviation: []
+ - identifier: '24999'
+ revision: ICUGMA==
+ deviation: []
+ - identifier: '11999'
+ revision: ICQEEg==
+ deviation: []
+ - identifier: '15999'
+ revision: ICQEEg==
+ deviation: []
+ - identifier: '29300'
+ revision: IBkDKA==
+ deviation:
  - '29399'
- - the identifier: '24000'
- the revision: ICESCA==
- the deviation:
+ - identifier: '24000'
+ revision: ICESCA==
+ deviation:
  - '24999'
- - the identifier: '21000'
- the revision: ICUGJw==
- the deviation: []
- - the identifier: '20000'
- the revision: ICUGMA==
- the deviation: []
- - the identifier: '15000'
- the revision: ICIIMA==
- the deviation:
+ - identifier: '21000'
+ revision: ICUGJw==
+ deviation: []
+ - identifier: '20000'
+ revision: ICUGMA==
+ deviation: []
+ - identifier: '15000'
+ revision: ICIIMA==
+ deviation:
  - '15999'
- - the identifier: '19000'
- the revision: IBQIBg==
- the deviation:
+ - identifier: '19000'
+ revision: IBQIBg==
+ deviation:
  - '19999'
- - the identifier: '11000'
- the revision: ICIDFQ==
- the deviation:
+ - identifier: '11000'
+ revision: ICIDFQ==
+ deviation:
  - '11999'
- - the identifier: '7000'
- the revision: ICMEFw==
- the deviation:
+ - identifier: '7000'
+ revision: ICMEFw==
+ deviation:
  - '7999'
- - the identifier: '2000'
- the revision: IBgCIA==
- the deviation:
+ - identifier: '2000'
+ revision: IBgCIA==
+ deviation:
  - '2999'
- the import-only-module:
- - the identifier: '31000'
- the revision: ''
- - the identifier: '38400'
- the revision: ''
- - the identifier: '38000'
- the revision: ''
- - the identifier: '30000'
- the revision: ''
- - the identifier: '29200'
- the revision: ''
- - the identifier: '29000'
- the revision: ''
- - the identifier: '29100'
- the revision: ''
- - the identifier: '27000'
- the revision: ''
- - the identifier: '26000'
- the revision: ''
- - the identifier: '25000'
- the revision: ''
- - the identifier: '24899'
- the revision: ''
- - the identifier: '23100'
- the revision: ''
- - the identifier: '23000'
- the revision: ''
- - the identifier: '22000'
- the revision: ''
- - the identifier: '16000'
- the revision: ''
- - the identifier: '18000'
- the revision: ''
- - the identifier: '17000'
- the revision: ''
- - the identifier: '14000'
- the revision: ''
- - the identifier: '13000'
- the revision: ''
- - the identifier: '10000'
- the revision: ''
- - the identifier: '8000'
- the revision: ''
- - the identifier: '6000'
- the revision: ''
- - the identifier: '5000'
- the revision: ''
- - the identifier: '4000'
- the revision: ''
- - the identifier: '3000'
- the revision: ''
- - the identifier: '9000'
- the revision: ''
- - the identifier: '1000'
- the revision: ''
- - the identifier: '950'
- the revision: ''
- the schema:
- - the index: the 0
- the module-set:
- - the 0
- the datastore:
- - the identifier: the ietf-datastores:startup
- the schema: the 0
- - the identifier: the ietf-datastores:running
- the schema: the 0
- - the identifier: the ietf-datastores:operational
- the schema: the 0
- the checksum: the UVG64HZ3sVAfnPUmN/Kjjw==</code></pre>
+ import-only-module:
+ - identifier: '31000'
+ revision: ''
+ - identifier: '38400'
+ revision: ''
+ - identifier: '38000'
+ revision: ''
+ - identifier: '30000'
+ revision: ''
+ - identifier: '29200'
+ revision: ''
+ - identifier: '29000'
+ revision: ''
+ - identifier: '29100'
+ revision: ''
+ - identifier: '27000'
+ revision: ''
+ - identifier: '26000'
+ revision: ''
+ - identifier: '25000'
+ revision: ''
+ - identifier: '24899'
+ revision: ''
+ - identifier: '23100'
+ revision: ''
+ - identifier: '23000'
+ revision: ''
+ - identifier: '22000'
+ revision: ''
+ - identifier: '16000'
+ revision: ''
+ - identifier: '18000'
+ revision: ''
+ - identifier: '17000'
+ revision: ''
+ - identifier: '14000'
+ revision: ''
+ - identifier: '13000'
+ revision: ''
+ - identifier: '10000'
+ revision: ''
+ - identifier: '8000'
+ revision: ''
+ - identifier: '6000'
+ revision: ''
+ - identifier: '5000'
+ revision: ''
+ - identifier: '4000'
+ revision: ''
+ - identifier: '3000'
+ revision: ''
+ - identifier: '9000'
+ revision: ''
+ - identifier: '1000'
+ revision: ''
+ - identifier: '950'
+ revision: ''
+ schema:
+ - index: 0
+ module-set:
+ - 0
+ datastore:
+ - identifier: ietf-datastores:startup
+ schema: 0
+ - identifier: ietf-datastores:running
+ schema: 0
+ - identifier: ietf-datastores:operational
+ schema: 0
+ checksum: UVG64HZ3sVAfnPUmN/Kjjw==</code></pre>
 </div>
 </div>
 <div class="paragraph">
 <p>You will notice that module identifiers are integers encoded as strings.
  string encoding comes from <a href="https://datatracker.ietf.org/doc/html/rfc7951#section-6.1">RFC 7951 encoding of 64-bit integers</a>.
  integers themselves are SIDs of YANG modules.
-To accurately map identifiers to YANG modules, the YANG and SID files used by firmware must be retrieved.</p>
+까지 accurately map identifiers to YANG modules, YANG and SID files used by firmware must be retrieved.</p>
 </div>
 </div>
 </div>
@@ -516,15 +516,15 @@ To accurately map identifiers to YANG modules, the YANG and SID files used by fi
 </div>
 <div class="paragraph">
 <p> checksum names an archive hosted at <code><a href="https://artifacts.microchip.com/artifactory/UNGE-generic-local/lmstax/yang-by-sha/&lt;sha&gt;.tar.gz" class="bare">https://artifacts.microchip.com/artifactory/UNGE-generic-local/lmstax/yang-by-sha/&lt;sha&gt;.tar.gz</a></code> where <code>&lt;sha&gt;</code> is hash written in hex.
- the checksum leaf is a CBOR byte string encoded in base64, the per RFC 7951. the For 예제, the a checksum of <code>tC8LFMd9iiRIZlSVpWLyCA==</code> corresponds to URL <code><a href="https://artifacts.microchip.com/artifactory/UNGE-generic-local/lmstax/yang-by-sha/b42f0b14c77d8a2448665495a562f208.tar.gz" class="bare">https://artifacts.microchip.com/artifactory/UNGE-generic-local/lmstax/yang-by-sha/b42f0b14c77d8a2448665495a562f208.tar.gz</a></code></p>
+ checksum leaf is a CBOR byte string encoded in base64, per RFC 7951. For 예제, a checksum of <code>tC8LFMd9iiRIZlSVpWLyCA==</code> corresponds to URL <code><a href="https://artifacts.microchip.com/artifactory/UNGE-generic-local/lmstax/yang-by-sha/b42f0b14c77d8a2448665495a562f208.tar.gz" class="bare">https://artifacts.microchip.com/artifactory/UNGE-generic-local/lmstax/yang-by-sha/b42f0b14c77d8a2448665495a562f208.tar.gz</a></code></p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_module_and_deviation_identifiers"><a class="anchor" href="#_module_and_deviation_identifiers"></a>3. Module and deviation identifiers</h2>
+<h2 id="_module_and_deviation_identifiers"><a class="anchor" href="#_module_and_deviation_identifiers"></a>3. 모듈 and deviation identifiers</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>One can search in downloaded SID files and discover that e.g. 2000 is ietf-interfaces.yang module:</p>
+<p>켜기e can search in downloaded SID files and discover that e.g. 2000 is ietf-interfaces.yang module:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -542,13 +542,13 @@ To accurately map identifiers to YANG modules, the YANG and SID files used by fi
 </div>
 </div>
 <div class="sect1">
-<h2 id="_revision"><a class="anchor" href="#_revision"></a>4. Revision</h2>
+<h2 id="_revision"><a class="anchor" href="#_revision"></a>4. 개정</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p> revision leaf is a date written in hex and encoded as base64. the revision <code>IBgCIA==</code> is <code>20180220</code> in hex, the corresponding to revision 2018-02-20 of ietf-interfaces module used by a particular firmware release.</p>
+<p> revision leaf is a date written in hex and encoded as base64. revision <code>IBgCIA==</code> is <code>20180220</code> hex, corresponding to revision 2018-02-20 of ietf-interfaces module used by a particular firmware release.</p>
 </div>
 <div class="paragraph">
-<p>Revision values in import-only-module list can be empty. This means module is imported without caring which revision is used.</p>
+<p>개정 values in import-only-module list can be empty. This means module is imported without caring which revision is used.</p>
 </div>
 </div>
 </div>

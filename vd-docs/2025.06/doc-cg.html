@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Switch 구성 가이드 :: VelocityDRIVE-SP Documentation</title>
+ <title>Switch 구성 가이드 :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -293,7 +293,7 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
@@ -302,17 +302,17 @@
 <div class="sectionbody">
 <div class="paragraph">
 <p> set of switch 구성 documents will focus on how to manage switch
-사용하여 CORECONF/YANG interface. the se guides are intended for 사용자s to get
-started with a given feature. the Typically, the individual guide will provide some
-background and/or introduction to a given feature, the and then follow up with
+사용하여 CORECONF/YANG interface. se guides are intended for 사용자s to get
+started with a given feature. Typically, individual guide will provide some
+background and/or introduction to a given feature, and then follow up with
 hands-on examples on how to configure and/or inspect status.</p>
 </div>
 <div class="paragraph">
-<p>All 예제 in this material will be showing requests and responses in
-<a href="https://datatracker.ietf.org/doc/html/rfc7951">RFC7951</a> inspired format. the See
+<p>모두 예제 in this material will be showing requests and responses in
+<a href="https://datatracker.ietf.org/doc/html/rfc7951">RFC7951</a> inspired format. See
 <a href="doc-tech-yang.html#tech-yang-rfc7951" class="xref page">this</a> section for details on 
-request/response format. the This format has been chosen as it allows us to explain
- the features and provide 예제 in a client-agnostic way. the This means that
+request/response format. This format has been chosen as it allows us to explain
+ features and provide 예제 in a client-agnostic way. This means that
 readers who want to try out 예제 will need to adapt shown request
 into a format accepted by desired client.</p>
 </div>
@@ -333,10 +333,10 @@ interface, regardless of what client will be used.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_clients_and_connectivity"><a class="anchor" href="#_clients_and_connectivity"></a>2. Clients and Connectivity</h2>
+<h2 id="_clients_and_connectivity"><a class="anchor" href="#_clients_and_connectivity"></a>2. 클라이언트s and 연결ivity</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>To actually try requests shown in 구성 가이드, following is
+<p>까지 actually try requests shown in 구성 가이드, following is
 needed:</p>
 </div>
 <div class="ulist">
@@ -348,49 +348,49 @@ needed:</p>
 <p>A CORECONF client and a PC to 다음을 실행 client code</p>
 </li>
 <li>
-<p>Connectivity between client and board.</p>
+<p>연결ivity between client and board.</p>
 </li>
 </ul>
 </div>
 <div class="sect2">
-<h3 id="_clients"><a class="anchor" href="#_clients"></a>2.1. Clients</h3>
+<h3 id="_clients"><a class="anchor" href="#_clients"></a>2.1. 클라이언트s</h3>
 <div class="paragraph">
-<p>Following is a list of suitable clients:</p>
+<p>따르는 중 is a list of suitable clients:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p><strong>mup1cc:</strong> This client uses RFC7951 natively, the meaning that requests are given
-in this format, the and responses are printed in this format. 
+<p><strong>mup1cc:</strong> This client uses RFC7951 natively, meaning that requests are given
+in this format, and responses are printed in this format. 
 <a href="doc-getting-started.html" class="xref page">getting started guide</a> contains all details
-on how to get, the install, the and use tool. the This is most straightforward
-client to use along with 구성 가이드. the Notice that options
-'-m fetch -q d=a' the must be used to get all defaults in a container or list.
+on how to get, install, and use tool. This is most straightforward
+client to use along with 구성 가이드. 아니오tice that options
+'-m fetch -q d=a' must be used to get all defaults in a container or list.
 This has been used for examples shown in 구성 가이드.</p>
 </li>
 <li>
 <p><a href="doc-sup-ct.html" class="xref page"><strong>VelocityDRIVE-CT:</strong></a> This is a GUI PC-based client
-intended for interactive use. the Users of this client will typically be 사용하여 
-mouse to navigate YANG tree, the and then enter values in relevant
-leaves. the But it is worth noting that naming of all containers, the lists, the leaves,
-etc. the are same in RFC7951 format as names used in this client. the Both
+intended for interactive use. 사용자s of this client will typically be 사용하여 
+mouse to navigate YANG tree, and then enter values in relevant
+leaves. But it is worth noting that naming of all containers, lists, leaves,
+etc. are same in RFC7951 format as names used in this client. Both
 RFC7951 and VelocityDRIVE-CT are generated from same YANG models.</p>
 </li>
 <li>
-<p><em>Customer developed client:</em> If integrating VelocityDRIVE-SP in systems where
- the switch needs to be controlled or monitored by other devices, the it is
-typically best to do a custom client. the here 구성 가이드 can still
-be used to help understand feature, the and get some pointers to what YANG
-modules, the containers, the lists, the and/or leaves shall be used.</p>
+<p><em>사용자 지정er developed client:</em> If integrating VelocityDRIVE-SP in systems where
+ switch needs to be controlled or monitored by other devices, it is
+typically best to do a custom client. here 구성 가이드 can still
+be used to help understand feature, and get some pointers to what YANG
+modules, containers, lists, and/or leaves shall be used.</p>
 </li>
 </ul>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_connectivity"><a class="anchor" href="#_connectivity"></a>2.2. Connectivity</h3>
+<h3 id="_connectivity"><a class="anchor" href="#_connectivity"></a>2.2. 연결ivity</h3>
 <div class="paragraph">
 <p> client needs to have connectivity to management interface of switch
-in order to function. the If 사용하여 <code>mup1cc</code>, then connectivity is a
+in order to function. If 사용하여 <code>mup1cc</code>, then connectivity is a
 point-to-point UART connection and requires no 구성 of switch.</p>
 </div>
 <div class="paragraph">
@@ -398,11 +398,11 @@ point-to-point UART connection and requires no 구성 of switch.</p>
 </div>
 <div class="paragraph">
 <p>VelocityDRIVE-CT supports both MUP1 (UART connection) and IP-based connection.
-If 사용하여 MUP1/UART then no 구성 is needed, the but if 사용하여 IP connection
-is desired, the then an IP management address needs to be configured on switch.
+If 사용하여 MUP1/UART then no 구성 is needed, but if 사용하여 IP connection
+is desired, then an IP management address needs to be configured on switch.
 This initial 구성 needs to be configured 사용하여 P2P MUP/UART
 connection. <a href="doc-getting-started.html#ip-conf" class="xref page">IP address
-구성</a> for simple instructions, the or read <a href="doc-cg-mgmt-ip.html" class="xref page">Management IP</a> page
+구성</a> simple instructions, or read <a href="doc-cg-mgmt-ip.html" class="xref page">관리 IP</a> page
 for more details.</p>
 </div>
 </div>
@@ -413,19 +413,19 @@ for more details.</p>
 <div class="sectionbody">
 <div class="paragraph">
 <p> 구성 가이드 are intended to help 사용자s get started with a given
-feature, the but are not intended to be a complete reference of all supported
+feature, but are not intended to be a complete reference of all supported
 YANG elements.</p>
 </div>
 <div class="paragraph">
 <p> full reference of what is supported shall be found in YANG catalog.
-Client tools typically download YANG catalog in background and use
+클라이언트 tools typically download YANG catalog in background and use
 this to construct UI and/or to format messages (see
-<a href="doc-tech-cc.html#yang-catalog" class="xref page">this</a> for more details).</p>
+<a href="doc-tech-cc.html#yang-catalog" class="xref page">this</a> more details).</p>
 </div>
 <div class="paragraph">
 <p>But when working with 구성 가이드 alone, and/or if 사용하여 mup1cc
-tool, the it is useful to inspect YANG catalog to see full interface
-specification. the An HTML version of YANG catalog is compiled in its own page,
+tool, it is useful to inspect YANG catalog to see full interface
+specification. An HTML version of YANG catalog is compiled in its own page,
 and can be seen <a href="_attachments/yang-catalog.html" class="xref attachment">here</a>.</p>
 </div>
 </div>

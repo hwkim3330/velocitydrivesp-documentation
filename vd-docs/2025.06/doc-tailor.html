@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>SW Tailoring :: VelocityDRIVE-SP Documentation</title>
+ <title>SW 맞춤 중 :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -293,7 +293,7 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
@@ -302,14 +302,14 @@
 <div class="sectionbody">
 <div class="paragraph">
 <p> VelocityDRIVE-SP SW packets offered by Microchip support a given Switch-SoC
-along with some selected peripherals (like PHYs and flash chips). the But to build
-a functional switch, the SoC needs to be mounted on a board, the and when this board
-is designed, the certain decisions are made. the This includes:</p>
+along with some selected peripherals (like PHYs and flash chips). But to build
+a functional switch, SoC needs to be mounted on a board, and when this board
+is designed, certain decisions are made. This includes:</p>
 </div>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Port map and 구성</p>
+<p>포트 map and 구성</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
@@ -329,7 +329,7 @@ is designed, the certain decisions are made. the This includes:</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
-<p>Board reset, status LED, the etc.</p>
+<p>Board reset, status LED, etc.</p>
 </li>
 </ol>
 </div>
@@ -339,7 +339,7 @@ is designed, the certain decisions are made. the This includes:</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
-<p>예제: if box has a label saying default IP is 10.0.0.1, the then this
+<p>예제: if box has a label saying default IP is 10.0.0.1, then this
 구성 needs to go into factory defaults.</p>
 </li>
 </ol>
@@ -348,16 +348,16 @@ is designed, the certain decisions are made. the This includes:</p>
 </ol>
 </div>
 <div class="paragraph">
-<p>As SW is designed to support a SoC, not a board/box, the some tailoring layer is
-needed where decisions made when designing a given board (schematic) the can be
+<p>As SW is designed to support a SoC, not a board/box, some tailoring layer is
+needed where decisions made when designing a given board (schematic) can be
 augmented into generalized SoC SW.</p>
 </div>
 <div class="paragraph">
 <p>This is referred to as SW-tailoring and is covered in detail in this part of 
-documentation. VelocityDRIVE-SP is distributed as binaries, the and all 
+documentation. VelocityDRIVE-SP is distributed as binaries, and all 
 tailoring options described here can be used on binary packets of
-VelocityDRIVE-SP. the mechanisms described here are same as what Microchip
-uses to support their own EVBs, the and EVB tailoring is included in binary
+VelocityDRIVE-SP. mechanisms described here are same as what Microchip
+uses to support their own EVBs, and EVB tailoring is included in binary
 packets as a reference 예제.</p>
 </div>
 <div class="paragraph">
@@ -380,7 +380,7 @@ given board.</p>
 </li>
 <li>
 <p><strong>Factory defaults:</strong> This is 구성 applied if no 사용자 구성
-has been saved on board, the or if a board is being reset to factory defaults.</p>
+has been saved on board, or if a board is being reset to factory defaults.</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
@@ -392,7 +392,7 @@ settings.</p>
 </li>
 <li>
 <p><strong>EXTMOD:</strong> This is specific functionality which optionally can be provided by
- the customer.</p>
+ customer.</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
@@ -402,7 +402,7 @@ settings.</p>
 </div>
 </li>
 <li>
-<p><strong>Secure Boot:</strong> This is about signing artifacts with keys controlled by 
+<p><strong>Secure 부팅:</strong> This is about signing artifacts with keys controlled by 
 customer.</p>
 </li>
 </ol>
@@ -410,11 +410,11 @@ customer.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_build_process_개요"><a class="anchor" href="#_build_process_개요"></a>1. Build process 개요</h2>
+<h2 id="_build_process_개요"><a class="anchor" href="#_build_process_개요"></a>1. 건설 process 개요</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>To understand how SW Tailoring is working, it is a good idea to look at 
-build process, the which show how artifacts are generated and what are inputs,
+<p>까지 understand how SW 맞춤 중 is working, it is a good idea to look at 
+build process, which show how artifacts are generated and what are inputs,
 outputs and dependencies.</p>
 </div>
 <div class="sect2">
@@ -422,14 +422,14 @@ outputs and dependencies.</p>
 <div class="paragraph">
 <p><code>extmod</code> is a load-able C library capable of letting customer implement
 certain function to extend or tailor behavioral of binary SW packet.
-<code>extmod</code> is an optional component and if not needed, the it can be skipped entirely.</p>
+<code>extmod</code> is an optional component and if not needed, it can be skipped entirely.</p>
 </div>
 <div class="paragraph">
-<p>Build-wise, this is first step as it has no dependencies. the input here is
- the C sources, the which are compiled and linked 사용하여 GCC tool-chain to
+<p>건설-wise, this is first step as it has no dependencies. input here is
+ C sources, which are compiled and linked 사용하여 GCC tool-chain to
 generate a <code>ELF</code> 파일. <code>ELF</code> 파일 is then processed by a script which take
-care of extracting only object-code, the and extract information on what region
-needs to be executable ( the code) the and what needs to to be RW (initialized data
+care of extracting only object-code, and extract information on what region
+needs to be executable ( code) and what needs to to be RW (initialized data
 and BSS)</p>
 </div>
 <div class="paragraph">
@@ -441,14 +441,14 @@ and BSS)</p>
 </div>
 </div>
 <div class="paragraph">
-<p>In end a "extmod" 파일 is generated, the which contain text and region
-information. the This 파일 will be used as input in next step.</p>
+<p>In end a "extmod" 파일 is generated, which contain text and region
+information. This 파일 will be used as input in next step.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="extmod-phy"><a class="anchor" href="#extmod-phy"></a>1.2. EXTMOD PHY Support (Optional)</h3>
+<h3 id="extmod-phy"><a class="anchor" href="#extmod-phy"></a>1.2. EXTMOD PHY 지원 (선택)</h3>
 <div class="paragraph">
-<p><strong><code>extmod</code></strong> offers PHY support, the enabling a third-party PHY driver to be built and added to final binary (as described above). the This PHY driver will be called by application in same manner as other onboard PHYs, the following a defined call order:</p>
+<p><strong><code>extmod</code></strong> offers PHY support, enabling a third-party PHY driver to be built and added to final binary (as described above). This PHY driver will be called by application in same manner as other onboard PHYs, following a defined call order:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -474,10 +474,10 @@ information. the This 파일 will be used as input in next step.</p>
 More information is available in this header 파일: <code>lm_extmod.h</code></p>
 </div>
 <div class="paragraph">
-<p>To enable this feature, an <strong><code>extmod</code></strong> flag must be added to PHY 구성 in board YAML 파일. the See 파일: <code>lan9696TSN-ev23x71a-extmod.yaml</code></p>
+<p>까지 enable this feature, an <strong><code>extmod</code></strong> flag must be added to PHY 구성 in board YAML 파일. See 파일: <code>lan9696TSN-ev23x71a-extmod.yaml</code></p>
 </div>
 <div class="paragraph">
-<p> application also supports callout functions that PHY can use, the such as MIIM support, the which are described in header 파일: <code>lm_extmod_callout.h</code></p>
+<p> application also supports callout functions that PHY can use, such as MIIM support, which are described in header 파일: <code>lm_extmod_callout.h</code></p>
 </div>
 <div class="paragraph">
 <p>A complete 예제 of how to implement such a PHY (1G Clause-22) is provided in source 파일: <code>extmod_sample.c</code></p>
@@ -486,9 +486,9 @@ More information is available in this header 파일: <code>lm_extmod.h</code></p
 <div class="sect2">
 <h3 id="_board_구성"><a class="anchor" href="#_board_구성"></a>1.3. Board 구성</h3>
 <div class="paragraph">
-<p> board 구성, the a CBOR encoded data structure including all 
-tailoring 구성, the data and code. <code>docs/sw_refs/yang/board.yang</code> 파일
-in binary packet, the provide YANG schema documenting individual fields.</p>
+<p> board 구성, a CBOR encoded data structure including all 
+tailoring 구성, data and code. <code>docs/sw_refs/yang/board.yang</code> 파일
+in binary packet, provide YANG schema documenting individual fields.</p>
 </div>
 <div class="paragraph">
 <p> board 구성 contains following major sections:</p>
@@ -501,7 +501,7 @@ in binary packet, the provide YANG schema documenting individual fields.</p>
 <ul>
 <li>
 <p>This list all driver which needs to be instantiated at boot, and provide
- the needed parameters. the This section conceptually similar to device trees.</p>
+ needed parameters. This section conceptually similar to device trees.</p>
 </li>
 </ul>
 </div>
@@ -550,17 +550,17 @@ defaults.</p>
 <code>board:factory_default_config</code>.</p>
 </li>
 <li>
-<p>Optionally <code>extmod</code> 파일 from previous section.</p>
+<p>선택ly <code>extmod</code> 파일 from previous section.</p>
 </li>
 <li>
-<p> YANG catalog with all SID files. the This is needed to convert all 
-string based identifier to ID. the This YANG catalog is part of binary
+<p> YANG catalog with all SID files. This is needed to convert all 
+string based identifier to ID. This YANG catalog is part of binary
 packet.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p> <code>bc2cbor</code> will take these inputs, the and generate <code>board.cbor</code> 파일.</p>
+<p> <code>bc2cbor</code> will take these inputs, and generate <code>board.cbor</code> 파일.</p>
 </div>
 <div class="paragraph">
 <p>This process is illustrated below:</p>
@@ -575,10 +575,10 @@ packet.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_image_generation"><a class="anchor" href="#_image_generation"></a>1.4. Image generation</h3>
+<h3 id="_image_generation"><a class="anchor" href="#_image_generation"></a>1.4. 이미지 generation</h3>
 <div class="paragraph">
-<p> final step is image generation. the here <code>board.cbor</code> form earlier
-step is appended to binary, the then it is signed for secure boot, the and wrapped
+<p> final step is image generation. here <code>board.cbor</code> form earlier
+step is appended to binary, then it is signed for secure boot, and wrapped
 into a FIP image.</p>
 </div>
 <div class="paragraph">
@@ -590,8 +590,8 @@ into a FIP image.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Beside form producing a FIP, an <code>img</code> 파일 is also produced. <code>img</code> 파일
-contains 두 bootloader and FIP provisioned in both FW partitions. the This
+<p>옆에 form producing a FIP, an <code>img</code> 파일 is also produced. <code>img</code> 파일
+contains 두 bootloader and FIP provisioned in both FW partitions. This
 <code>img</code> 파일 can be programmed directly into flash.</p>
 </div>
 <div class="paragraph">

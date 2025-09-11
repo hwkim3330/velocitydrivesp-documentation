@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Technology: YANG :: VelocityDRIVE-SP Documentation</title>
+ <title>Technology: YANG :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -294,68 +294,68 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
 <h1 class="page">Technology: YANG</h1>
 <div class="sect1">
-<h2 id="_introduction_to_yang_rfc_7950"><a class="anchor" href="#_introduction_to_yang_rfc_7950"></a>1. Introduction to YANG (RFC 7950)</h2>
+<h2 id="_introduction_to_yang_rfc_7950"><a class="anchor" href="#_introduction_to_yang_rfc_7950"></a>1. 소개 to YANG (RFC 7950)</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>YANG, which stands for "Yet Another Next Generation," the is a data modeling language
-defined in RFC 7950 by Internet Engineering Task Force (IETF). the It is designed
-to model 구성 and state data manipulated by Network 구성
-Protocol (NETCONF), the as well as other network management protocols such as RESTCONF
-Protocol and CoAP Management Interface (CORECONF). the YANG provides a standardized way
-to model operational and 구성 data of network devices, the enabling more
+<p>YANG, which stands for "Yet Another 다음 Generation," is a data modeling language
+defined in RFC 7950 by Internet 엔지니어링 중 작업 강제 (IETF). It is designed
+to model 구성 and state data manipulated by 네트워크 구성
+프로토콜 (NETCONF), as well as other network management protocols such as RESTCONF
+프로토콜 and CoAP 관리 인터페이스 (CORECONF). YANG provides a standardized way
+to model operational and 구성 data of network devices, enabling more
 efficient and consistent network management.</p>
 </div>
 <div class="sect2">
-<h3 id="_purpose_and_scope"><a class="anchor" href="#_purpose_and_scope"></a>1.1. Purpose and Scope</h3>
+<h3 id="_purpose_and_scope"><a class="anchor" href="#_purpose_and_scope"></a>1.1. 목적 and 범위</h3>
 <div class="paragraph">
 <p> primary purpose of YANG is to provide a formalized language for defining 
-structure of network data. the This includes 구성 data, the state data, the Remote
-Procedure Calls (RPCs), the and notifications. the By 사용하여 YANG, the network operators and
+structure of network data. This includes 구성 data, state data, Remote
+절차 Calls (RPCs), and notifications. By 사용하여 YANG, network operators and
 developers can create data models that are both human-readable and machine-processable,
 facilitating automation and reducing potential for errors in network management.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_key_features"><a class="anchor" href="#_key_features"></a>1.2. Key Features</h3>
+<h3 id="_key_features"><a class="anchor" href="#_key_features"></a>1.2. 키 기능</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p><strong>Hierarchical Data Modeling</strong>: YANG models data in a tree structure, the which
-mirrors hierarchical nature of network configurations. the This makes it intuitive
+<p><strong>Hierarchical 데이터 모델ing</strong>: YANG models data in a tree structure, which
+mirrors hierarchical nature of network configurations. This makes it intuitive
 to represent complex configurations and relationships between different network elements.</p>
 </li>
 <li>
-<p><strong>Extensibility</strong>: YANG supports definition of modules, the allowing
-for modular and reusable data models. the Modules can even augment data into other modules.
+<p><strong>확장성</strong>: YANG supports definition of modules, allowing
+for modular and reusable data models. 모듈s can even augment data into other modules.
 This extensibility ensures that YANG can adapt to evolving network technologies and requirements.</p>
 </li>
 <li>
-<p><strong>Data Types and Constraints</strong>: YANG provides a rich set of built-in data types,
-such as integers, the strings, the and enumerations, the as well as ability to define custom
-types. the It also supports constraints like range limits and pattern matching, the ensuring
+<p><strong>데이터 타입s and 제약s</strong>: YANG provides a rich set of built-in data types,
+such as integers, strings, and enumerations, as well as ability to define custom
+types. It also supports constraints like range limits and pattern matching, ensuring
 data validity and consistency.</p>
 </li>
 <li>
-<p><strong>RPCs and Notifications</strong>: YANG allows definition of RPCs for executing operations
-on network devices and notifications for asynchronous event reporting. the This capability
+<p><strong>RPCs and 아니오tifications</strong>: YANG allows definition of RPCs for executing operations
+on network devices and notifications for asynchronous event reporting. This capability
 is crucial for dynamic and real-time network management.</p>
 </li>
 <li>
-<p><strong>Interoperability</strong>: YANG is designed to work seamlessly with NETCONF, the a protocol
-for network 구성 and management. the However, the it is also compatible with other
-protocols, the such as CORECONF, the making it versatile for various network management scenarios.</p>
+<p><strong>상호 운용성</strong>: YANG is designed to work seamlessly with NETCONF, a protocol
+for network 구성 and management. However, it is also compatible with other
+protocols, such as CORECONF, making it versatile for various network management scenarios.</p>
 </li>
 </ol>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_structure_of_yang_modules"><a class="anchor" href="#_structure_of_yang_modules"></a>1.3. Structure of YANG Modules</h3>
+<h3 id="_structure_of_yang_modules"><a class="anchor" href="#_structure_of_yang_modules"></a>1.3. 구조체ure of YANG 모듈s</h3>
 <div class="paragraph">
 <p>A YANG module is a self-contained data model that defines a specific set of data
 and operations. Each module consists of several key components:</p>
@@ -363,22 +363,22 @@ and operations. Each module consists of several key components:</p>
 <div class="ulist">
 <ul>
 <li>
-<p><strong>Namespace</strong>: A unique identifier for module, the ensuring no conflicts with other modules.</p>
+<p><strong>이름space</strong>: A unique identifier for module, ensuring no conflicts with other modules.</p>
 </li>
 <li>
-<p><strong>Prefix</strong>: A shorthand reference for module, the used within module and by other modules that import it.</p>
+<p><strong>Prefix</strong>: A shorthand reference for module, used within module and by other modules that import it.</p>
 </li>
 <li>
-<p><strong>Data Nodes</strong>: Elements that represent 구성 and state data, the organized hierarchically.</p>
+<p><strong>데이터 아니오des</strong>: 요소s that represent 구성 and state data, organized hierarchically.</p>
 </li>
 <li>
-<p><strong>Typedefs</strong>: Custom data types defined within module.</p>
+<p><strong>타입defs</strong>: 사용자 지정 data types defined within module.</p>
 </li>
 <li>
-<p><strong>Groupings</strong>: Reusable sets of data nodes that can be included in multiple places within module or other modules.</p>
+<p><strong>그룹ings</strong>: Reusable sets of data nodes that can be included in multiple places within module or other modules.</p>
 </li>
 <li>
-<p><strong>RPCs and Notifications</strong>: Definitions for operations and event reporting.</p>
+<p><strong>RPCs and 아니오tifications</strong>: 정의s for operations and event reporting.</p>
 </li>
 </ul>
 </div>
@@ -388,27 +388,27 @@ and operations. Each module consists of several key components:</p>
 <div class="ulist">
 <ul>
 <li>
-<p><strong>Consistency</strong>: YANG provides a standardized way to model network data, the ensuring
+<p><strong>일관성</strong>: YANG provides a standardized way to model network data, ensuring
 consistency across different devices and vendors.</p>
 </li>
 <li>
 <p><strong>Automation</strong>: machine-readable nature of YANG models facilitates automation in
-network 구성 and management, the reducing manual intervention and risk of human error.</p>
+network 구성 and management, reducing manual intervention and risk of human error.</p>
 </li>
 <li>
-<p><strong>Interoperability</strong>: By adhering to a common modeling language, the YANG promotes
+<p><strong>상호 운용성</strong>: By adhering to a common modeling language, YANG promotes
 interoperability between different network management tools and devices.</p>
 </li>
 <li>
-<p><strong>Scalability</strong>: modular and extensible design of YANG allows it to scale with
- the growing complexity of modern networks.</p>
+<p><strong>확장성</strong>: modular and extensible design of YANG allows it to scale with
+ growing complexity of modern networks.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>In conclusion, YANG (RFC 7950) the is a powerful and versatile data modeling language that
-plays a crucial role in modern network management. the Its ability to provide a standardized,
-extensible, the and interoperable framework for modeling network data makes it an essential tool
+<p>In conclusion, YANG (RFC 7950) is a powerful and versatile data modeling language that
+plays a crucial role in modern network management. Its ability to provide a standardized,
+extensible, and interoperable framework for modeling network data makes it an essential tool
 for network operators and developers aiming to achieve efficient and reliable network operations.</p>
 </div>
 <div class="paragraph">
@@ -424,40 +424,40 @@ for network operators and developers aiming to achieve efficient and reliable ne
 <p>YANG deviations are a mechanism in YANG data modeling language that allows a module
 to specify modifications to definitions in another YANG module. This is particularly
 useful when a device or implementation does not fully comply with standard definitions
-provided in a base YANG module. the Deviations enable vendors or network operators to document
+provided in a base YANG module. Deviations enable vendors or network operators to document
 and manage these differences in a standardized way.</p>
 </div>
 <div class="paragraph">
-<p>Key aspects of YANG deviations include:</p>
+<p>키 aspects of YANG deviations include:</p>
 </div>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p><strong>Deviation Statement</strong>: This is used within a YANG module to indicate that it is deviating
-from another module. the deviation statement specifies target module and specific
+<p><strong>Deviation 명령문</strong>: This is used within a YANG module to indicate that it is deviating
+from another module. deviation statement specifies target module and specific
 nodes within that module that are being altered.</p>
 </li>
 <li>
-<p><strong>Deviation Types</strong>: Common types of deviations include:</p>
+<p><strong>Deviation 타입s</strong>: Common types of deviations include:</p>
 <div class="ulist">
 <ul>
 <li>
-<p><strong>Not-supported</strong>: Indicates that a particular node defined in base module is not supported by implementation.</p>
+<p><strong>아니오t-supported</strong>: Indicates that a particular node defined in base module is not supported by implementation.</p>
 </li>
 <li>
-<p><strong>Add</strong>: Adds new constraints or properties to an existing node.</p>
+<p><strong>추가</strong>: 추가s new constraints or properties to an existing node.</p>
 </li>
 <li>
-<p><strong>Replace</strong>: Replaces existing properties or constraints of a node with new ones.</p>
+<p><strong>바꾸기</strong>: 바꾸기s existing properties or constraints of a node with new ones.</p>
 </li>
 <li>
-<p><strong>Delete</strong>: Removes certain properties or constraints from a node.</p>
+<p><strong>삭제</strong>: 제거s certain properties or constraints from a node.</p>
 </li>
 </ul>
 </div>
 </li>
 <li>
-<p><strong>Use Cases</strong>: Deviations are used in scenarios where:</p>
+<p><strong>Use 경우s</strong>: Deviations are used in scenarios where:</p>
 <div class="ulist">
 <ul>
 <li>
@@ -467,15 +467,15 @@ nodes within that module that are being altered.</p>
 <p>A vendor needs to extend or modify standard YANG models to fit their specific implementation.</p>
 </li>
 <li>
-<p>Customizations are required for specific deployments or operational environments.</p>
+<p>사용자 지정izations are required for specific deployments or operational environments.</p>
 </li>
 </ul>
 </div>
 </li>
 <li>
-<p><strong>Documentation and Management</strong>: By 사용하여 deviations, the vendors and network operators can
+<p><strong>문서 and 관리</strong>: By 사용하여 deviations, vendors and network operators can
 clearly document differences between their implementation and standard YANG models.
-This helps in maintaining consistency, the understanding capabilities and limitations of devices,
+This helps in maintaining consistency, understanding capabilities and limitations of devices,
 and ensuring interoperability.</p>
 </li>
 </ol>
@@ -495,7 +495,7 @@ and ensuring interoperability.</p>
 is not supported by implementation.</p>
 </div>
 <div class="paragraph">
-<p>Overall, YANG deviations provide a structured way to handle variations and ensure that these
+<p>위에all, YANG deviations provide a structured way to handle variations and ensure that these
 differences are well-documented and managed within network management ecosystem.</p>
 </div>
 <div class="paragraph">
@@ -504,10 +504,10 @@ differences are well-documented and managed within network management ecosystem.
 <div class="ulist">
 <ul>
 <li>
-<p>One deviation 파일 per YANG 파일.</p>
+<p>켜기e deviation 파일 per YANG 파일.</p>
 </li>
 <li>
-<p>In VelocityDRIVE-SP, deviation 파일name is constructed by adding <code>-dev</code> after basename.</p>
+<p>In VelocityDRIVE-SP, deviation 파일name is constructed by adding <code>-dev</code> basename.</p>
 </li>
 </ul>
 </div>
@@ -522,42 +522,42 @@ differences are well-documented and managed within network management ecosystem.
 <div class="paragraph">
 <p>A YANG tree is a hierarchical representation of data model defined by a YANG module.
 It visually depicts structure of data, including organization of containers,
-lists, the leaf nodes, the and other elements. the This tree structure helps 사용자s understand
- the relationships and dependencies between different parts of data model.</p>
+lists, leaf nodes, and other elements. This tree structure helps 사용자s understand
+ relationships and dependencies between different parts of data model.</p>
 </div>
 <div class="paragraph">
-<p> YANG tree is defined in <a href="https://www.rfc-editor.org/rfc/rfc8340.html">RFC 8340 - 'YANG Tree Diagrams'</a>.</p>
+<p> YANG tree is defined in <a href="https://www.rfc-editor.org/rfc/rfc8340.html">RFC 8340 - 'YANG Tree 다이어그램s'</a>.</p>
 </div>
 <div class="paragraph">
-<p>Key components of a YANG tree include:</p>
+<p>키 components of a YANG tree include:</p>
 </div>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p><strong>Root Node</strong>: top-level node of tree, the which typically represents module
+<p><strong>루트 아니오de</strong>: top-level node of tree, which typically represents module
 itself or a top-level container within module.</p>
 </li>
 <li>
 <p><strong>Containers</strong>: se are organizational nodes that can group related data nodes together.
-Containers can contain other containers, the lists, the leaf nodes, the and other elements.</p>
+Containers can contain other containers, lists, leaf nodes, and other elements.</p>
 </li>
 <li>
-<p><strong>Lists</strong>: se are ordered collections of entries, the where each entry is a complex type
-that can contain multiple data nodes. the Lists are used to represent repeating elements,
+<p><strong>목록s</strong>: se are ordered collections of entries, where each entry is a complex type
+that can contain multiple data nodes. 목록s are used to represent repeating elements,
 such as interfaces or routes.</p>
 </li>
 <li>
-<p><strong>Leaf Nodes</strong>: se are actual data elements that hold values. the Leaf nodes are 
-endpoints of tree and do not contain other nodes. the y can be of various data types,
-such as integers, the strings, the or booleans.</p>
+<p><strong>Leaf 아니오des</strong>: se are actual data elements that hold values. Leaf nodes are 
+endpoints of tree and do not contain other nodes. y can be of various data types,
+such as integers, strings, or booleans.</p>
 </li>
 <li>
-<p><strong>Leaf-Lists</strong>: se are similar to lists but contain simple data types rather than complex
-structures. the A leaf-list is an unordered collection of leaf nodes.</p>
+<p><strong>Leaf-목록s</strong>: se are similar to lists but contain simple data types rather than complex
+structures. A leaf-list is an unordered collection of leaf nodes.</p>
 </li>
 <li>
-<p><strong>Choices and Cases</strong>: se are used to define conditional structures within data model.
-A choice node represents a decision point, the and each case node represents a possible option.</p>
+<p><strong>선택s and 경우s</strong>: se are used to define conditional structures within data model.
+A choice node represents a decision point, and each case node represents a possible option.</p>
 </li>
 <li>
 <p><strong>Augmentations</strong>: se allow additional nodes to be added to an existing data model,
@@ -574,11 +574,11 @@ extending its structure.</p>
  +--rw interfaces
  +--rw interface* [name]
  +--rw name string
- +--rw description? the string
+ +--rw description? string
  +--rw type identityref
- +--rw enabled? the boolean
+ +--rw enabled? boolean
  +--ro oper-status enumeration
- +--ro last-change? the yang:date-and-time</code></pre>
+ +--ro last-change? yang:date-and-time</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -593,10 +593,10 @@ extending its structure.</p>
 <p> <code>interfaces</code> container groups all interface-related data.</p>
 </li>
 <li>
-<p> <code>인터페이스</code> list represents multiple interface entries, the each identified by a <code>name</code>.</p>
+<p> <code>인터페이스</code> list represents multiple interface entries, each identified by a <code>name</code>.</p>
 </li>
 <li>
-<p>Each <code>인터페이스</code> entry contains several leaf nodes, the such as <code>name</code>, <code>description</code>,
+<p>Each <code>인터페이스</code> entry contains several leaf nodes, such as <code>name</code>, <code>description</code>,
 <code>type</code>, <code>enabled</code>, <code>oper-status</code>, and <code>last-change</code>.</p>
 </li>
 <li>
@@ -623,37 +623,37 @@ deviations have been applied.</p>
 <h2 id="_yang_sid_files"><a class="anchor" href="#_yang_sid_files"></a>4. YANG SID files</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>A YANG SID (Schema Item Identifier) 파일 is a JSON-formatted 파일 that maps YANG schema nodes
-to unique numeric identifiers called SIDs. the se identifiers are used in protocols like CoAP
-(Constrained Application Protocol) the and CBOR (Concise Binary Object Representation) the to
+<p>A YANG SID (스키마 항목 Identifier) 파일 is a JSON-formatted 파일 that maps YANG schema nodes
+to unique numeric identifiers called SIDs. se identifiers are used in protocols like CoAP
+(Constrained 애플리케이션 프로토콜) and CBOR (Concise Binary 객체 Representation) to
 efficiently represent YANG data models in constrained environments.</p>
 </div>
 <div class="paragraph">
 <p> YANG SIDs are defined in
-<a href="https://www.rfc-editor.org/rfc/rfc9595.html">RFC 9595 - 'YANG Schema Item iDentifier (YANG SID)'</a>.</p>
+<a href="https://www.rfc-editor.org/rfc/rfc9595.html">RFC 9595 - 'YANG 스키마 항목 iDentifier (YANG SID)'</a>.</p>
 </div>
 <div class="paragraph">
-<p>Key aspects of a YANG SID 파일 include:</p>
+<p>키 aspects of a YANG SID 파일 include:</p>
 </div>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p><strong>SID Allocation</strong>: Each YANG schema node (e.g., the modules, the containers, the lists, the leafs) the is assigned
-a unique SID. the This helps in reducing size of data representation by 사용하여 numeric
+<p><strong>SID 모두ocation</strong>: Each YANG schema node (e.g., modules, containers, lists, leafs) is assigned
+a unique SID. This helps in reducing size of data representation by 사용하여 numeric
 identifiers instead of long textual names.<br>
 As many of YANG modules we use in VelocityDRIVE-SP have not yet been assigned a permanent
 SID range, current allocations are expected to change going forward.</p>
 </li>
 <li>
-<p><strong>JSON Structure</strong>: SID 파일 is structured in JSON format, the making it easy to parse and use
-in various applications. the 파일 typically includes mappings for all nodes in a YANG module.</p>
+<p><strong>JSON 구조체ure</strong>: SID 파일 is structured in JSON format, making it easy to parse and use
+in various applications. 파일 typically includes mappings for all nodes in a YANG module.</p>
 </li>
 <li>
-<p><strong>Fields in a SID 파일</strong>:</p>
+<p><strong>필드s in a SID 파일</strong>:</p>
 <div class="ulist">
 <ul>
 <li>
-<p><strong>assignment-ranges</strong>: Starting point and number of allocated SIDs for this module.</p>
+<p><strong>assignment-ranges</strong>: 시작ing point and number of allocated SIDs for this module.</p>
 </li>
 <li>
 <p><strong>module-name</strong>: name of YANG module.</p>
@@ -662,7 +662,7 @@ in various applications. the 파일 typically includes mappings for all nodes in
 <p><strong>module-revision</strong>: revision date of YANG module.</p>
 </li>
 <li>
-<p><strong>items</strong>: An array of objects, the each representing a schema node with its corresponding SID.</p>
+<p><strong>items</strong>: An array of objects, each representing a schema node with its corresponding SID.</p>
 </li>
 </ul>
 </div>
@@ -675,7 +675,7 @@ in various applications. the 파일 typically includes mappings for all nodes in
  "assignment-ranges": [
  {
  "entry-point": 1000,
- "size": the 50
+ "size": 50
  }
  ],
  "module-name": "예제-interfaces",
@@ -685,55 +685,55 @@ in various applications. the 파일 typically includes mappings for all nodes in
  "namespace": "module",
  "identifier": "예제-interfaces",
  "status": "unstable",
- "sid": the 1000
+ "sid": 1000
  },
  {
  "namespace": "data",
  "identifier": "/예제-interfaces:interfaces",
  "status": "unstable",
- "sid": the 1005
+ "sid": 1005
  },
  {
  "namespace": "data",
  "identifier": "/예제-interfaces:interfaces/interface",
  "status": "unstable",
- "sid": the 1006
+ "sid": 1006
  },
  {
  "namespace": "data",
  "identifier": "/예제-interfaces:interfaces/interface/description",
  "status": "unstable",
- "sid": the 1007
+ "sid": 1007
  },
  {
  "namespace": "data",
  "identifier": "/예제-interfaces:interfaces/interface/enabled",
  "status": "unstable",
- "sid": the 1008
+ "sid": 1008
  },
  {
  "namespace": "data",
  "identifier": "/예제-interfaces:interfaces/interface/last-change",
  "status": "unstable",
- "sid": the 1009
+ "sid": 1009
  },
  {
  "namespace": "data",
  "identifier": "/예제-interfaces:interfaces/interface/name",
  "status": "unstable",
- "sid": the 1010
+ "sid": 1010
  },
  {
  "namespace": "data",
  "identifier": "/예제-interfaces:interfaces/interface/oper-status",
  "status": "unstable",
- "sid": the 1011
+ "sid": 1011
  },
  {
  "namespace": "data",
  "identifier": "/예제-interfaces:interfaces/interface/type",
  "status": "unstable",
- "sid": the 1012
+ "sid": 1012
  }
  ]
 }</code></pre>
@@ -743,30 +743,30 @@ in various applications. the 파일 typically includes mappings for all nodes in
 <div class="content">
 <pre>In this 예제:
 - `module-name` is "예제-interfaces".
-- `module-revision` the is "2025-01-01".
-- `items` the array contains mappings of schema nodes to their SIDs.</pre>
+- `module-revision` is "2025-01-01".
+- `items` array contains mappings of schema nodes to their SIDs.</pre>
 </div>
 </div>
 </li>
 <li>
-<p><strong>Usage</strong>: SIDs are used in constrained environments to optimize encoding and transmission
-of YANG-modeled data. the By 사용하여 numeric identifiers, the data size is reduced, the which is crucial
+<p><strong>사용법</strong>: SIDs are used in constrained environments to optimize encoding and transmission
+of YANG-modeled data. By 사용하여 numeric identifiers, data size is reduced, which is crucial
 for devices with limited resources.</p>
 </li>
 <li>
 <p><strong>관리</strong>: SIDs are typically managed by a central authority or registry to ensure uniqueness
-and avoid conflicts. the This ensures that each SID is globally unique and can be reliably used across
+and avoid conflicts. This ensures that each SID is globally unique and can be reliably used across
 different implementations and devices.</p>
 </li>
 </ol>
 </div>
 <div class="paragraph">
 <p>In summary, a YANG SID 파일 provides a compact and efficient way to represent YANG schema nodes
-사용하여 numeric identifiers, the facilitating use of YANG data models in resource-constrained environments.</p>
+사용하여 numeric identifiers, facilitating use of YANG data models in resource-constrained environments.</p>
 </div>
 <div class="paragraph">
 <p>A YANG SID 파일 uses 파일name extension <code>.sid</code> and includes module revision as part of basename.
- the SID 파일 name for 예제-interfaces.yang then becomes <a href="mailto:예제-interfaces@2025-01-01.sid">예제-interfaces@2025-01-01.sid</a>.</p>
+ SID 파일 name for 예제-interfaces.yang then becomes <a href="mailto:예제-interfaces@2025-01-01.sid">예제-interfaces@2025-01-01.sid</a>.</p>
 </div>
 </div>
 </div>
@@ -774,10 +774,10 @@ different implementations and devices.</p>
 <h2 id="_yang_catalog"><a class="anchor" href="#_yang_catalog"></a>5. YANG Catalog</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p> term "YANG Catalog" the refers to a repository or database that contains YANG data models.</p>
+<p> term "YANG Catalog" refers to a repository or database that contains YANG data models.</p>
 </div>
 <div class="paragraph">
-<p>See <a href="doc-tech-cc.html#yang-catalog" class="xref page">here</a> for more information about "YANG Catalog" the in VelocityDRIVE-SP.</p>
+<p>See <a href="doc-tech-cc.html#yang-catalog" class="xref page">here</a> more information about "YANG Catalog" in VelocityDRIVE-SP.</p>
 </div>
 </div>
 </div>
@@ -789,22 +789,22 @@ different implementations and devices.</p>
 it is not especially 사용자-friendly.</p>
 </div>
 <div class="paragraph">
-<p>It is possible to use <a href="https://www.rfc-editor.org/rfc/rfc8949.html#name-diagnostic-notation">CBOR Diagnostic Notation</a>
-towards 사용자 and let client tool handle conversion from CBOR Diagnostic Notation to binary CBOR and vice versa.
+<p>It is possible to use <a href="https://www.rfc-editor.org/rfc/rfc8949.html#name-diagnostic-notation">CBOR Diagnostic 아니오tation</a>
+towards 사용자 and let client tool handle conversion from CBOR Diagnostic 아니오tation to binary CBOR and vice versa.
 This approach has disadvantage that 사용자 will need to know numerical SIDs and must be mentally
 capable of connecting these numbers to a YANG model.</p>
 </div>
 <div class="paragraph">
-<p>To make it easier for 사용자, Microchip has developed a few CLI tools that enable 사용자 to query
+<p>까지 make it easier for 사용자, Microchip has developed a few CLI tools that enable 사용자 to query
 and configure a VelocityDRIVE-SP device 사용하여 <a href="https://www.json.org/json-en.html">JSON</a> or <a href="https://yaml.org">YAML</a> encoded data as payload:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p><strong>mvdct</strong> - CLI part of <a href="doc-sup-ct.html" class="xref page">VelocityDRIVE-CT</a> package - the supports JSON only</p>
+<p><strong>mvdct</strong> - CLI part of <a href="doc-sup-ct.html" class="xref page">VelocityDRIVE-CT</a> package - supports JSON only</p>
 </li>
 <li>
-<p><strong>mup1cc</strong> - part of <a href="doc-sup-gh.html" class="xref page">this</a> package - the supports both JSON and YAML</p>
+<p><strong>mup1cc</strong> - part of <a href="doc-sup-gh.html" class="xref page">this</a> package - supports both JSON and YAML</p>
 </li>
 </ul>
 </div>
@@ -813,18 +813,18 @@ and configure a VelocityDRIVE-SP device 사용하여 <a href="https://www.json.o
 </div>
 <div class="paragraph">
 <p> connection between JSON and YANG is defined in
-<a href="https://www.rfc-editor.org/rfc/rfc7951.html">RFC 7951 - 'JSON Encoding of Data Modeled with YANG'</a>,
+<a href="https://www.rfc-editor.org/rfc/rfc7951.html">RFC 7951 - 'JSON 인코딩 중 of 데이터 모델ed with YANG'</a>,
 and because YAML is considered to be a superset of JSON, it is possible to use YAML as long as
 YAML is supported by client tool.</p>
 </div>
 <div class="paragraph">
 <p>How to encode YANG data to CBOR is defined in
-<a href="https://www.rfc-editor.org/rfc/rfc9254.html">RFC 9254 - 'Encoding of Data Modeled with YANG in Concise Binary Object Representation (CBOR)'</a>.
+<a href="https://www.rfc-editor.org/rfc/rfc9254.html">RFC 9254 - '인코딩 중 of 데이터 모델ed with YANG in Concise Binary 객체 Representation (CBOR)'</a>.
 참고 that this only covers data syntax and not how requests and responses should look.
-See <a href="#yaml-examples">예제</a> below on how to use YAML in requests and responses.</p>
+See <a href="#yaml-examples">예제</a> on how to use YAML in requests and responses.</p>
 </div>
 <div class="paragraph">
-<p>here is an 예제 of 사용하여 YAML versus CBOR Diagnostic Notation to specify a YANG instance identifier
+<p>here is an 예제 of 사용하여 YAML versus CBOR Diagnostic 아니오tation to specify a YANG instance identifier
 to get type of interface "1" 사용하여 a CoAP FETCH method.</p>
 </div>
 <div class="paragraph">
@@ -845,7 +845,7 @@ to get type of interface "1" 사용하여 a CoAP FETCH method.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>CBOR Diagnostic Notation request:</p>
+<p>CBOR Diagnostic 아니오tation request:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -853,7 +853,7 @@ to get type of interface "1" 사용하여 a CoAP FETCH method.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>CBOR Diagnostic Notation response:</p>
+<p>CBOR Diagnostic 아니오tation response:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -879,7 +879,7 @@ This is used in 예제 to prevent need for a horizontal scrollbar.</p>
 </div>
 <div class="paragraph">
 <p> FETCH and iPATCH methods support multiple requests in a single method and this is why a request
-must always be specified as a YAML sequence (aka array), the even if there is only a single request.
+must always be specified as a YAML sequence (aka array), even if there is only a single request.
 A YAML sequence starts with a dash and space ("- ").</p>
 </div>
 <div class="paragraph">
@@ -887,7 +887,7 @@ A YAML sequence starts with a dash and space ("- ").</p>
 <a href="https://www.rfc-editor.org/rfc/rfc7951.html#section-6.11">RFC7951-6.11</a>.</p>
 </div>
 <div class="paragraph">
-<p>All parent keys must be present in an instance identifier.</p>
+<p>모두 parent keys must be present in an instance identifier.</p>
 </div>
 <div class="paragraph">
 <p> 예제 use YANG objects from
@@ -912,26 +912,26 @@ A YAML sequence starts with a dash and space ("- ").</p>
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">---
 - "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  vlan-registration-entry":
- - the database-id: the 0
- the vids: '1'
- the entry-type: the static
- the port-map:
- - the port-ref: the 1
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 2
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged
- - the database-id: the 0
- the vids: '10'
- the entry-type: the static
- the port-map:
- - the port-ref: the 3
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 4
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged</code></pre>
+ - database-id: 0
+ vids: '1'
+ entry-type: static
+ port-map:
+ - port-ref: 1
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 2
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged
+ - database-id: 0
+ vids: '10'
+ entry-type: static
+ port-map:
+ - port-ref: 3
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 4
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -951,16 +951,16 @@ When fetching a list without including list&#8217;s own keys, a sequence of all 
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">---
 - "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  vlan-registration-entry":
- the database-id: the 0
- the vids: '1'
- the entry-type: the static
- the port-map:
- - the port-ref: the 1
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 2
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged</code></pre>
+ database-id: 0
+ vids: '1'
+ entry-type: static
+ port-map:
+ - port-ref: 1
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 2
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -988,10 +988,10 @@ next line and preceded by a colon and space (": ").</p>
 </div>
 </div>
 <div class="paragraph">
-<p> YANG object, the specified by instance identifier, the is deleted if value is empty or null.</p>
+<p> YANG object, specified by instance identifier, is deleted if value is empty or null.</p>
 </div>
 <div class="paragraph">
-<p>Deleting is supported on containers and lists but not on leaves and leaf-lists.</p>
+<p>삭제 중 is supported on containers and lists but not on leaves and leaf-lists.</p>
 </div>
 <div class="listingblock">
 <div class="title">iPATCH request for deleting a specific entry in a YANG list:</div>
@@ -1034,64 +1034,64 @@ only be reset to a system-defined default content.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/vlan-registration-entry"
- : the database-id: the 0
- the vids: '1'
- the entry-type: the static
- the port-map:
- - the port-ref: the 1
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 2
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged</code></pre>
+ : database-id: 0
+ vids: '1'
+ entry-type: static
+ port-map:
+ - port-ref: 1
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 2
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged</code></pre>
 </div>
 </div>
 <div class="paragraph">
 <p>참고 that none of list&#8217;s own keys must be specified in instance identifier.
 Also 참고 that value is a YAML map which corresponds to a YANG container.
 When a container is added to a list, only container is added (or replaced).
-Previous entries in list are left as they were before iPATCH operation.</p>
+이전 entries in list are left as they were before iPATCH operation.</p>
 </div>
 <div class="listingblock">
 <div class="title">iPATCH request for creating a vlan-registration-entry:</div>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/vlan-registration-entry"
- : - the database-id: the 0
- the vids: '10'
- the entry-type: the static
- the port-map:
- - the port-ref: the 3
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 4
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged
- - the database-id: the 0
- the vids: '11'
- the entry-type: the static
- the port-map:
- - the port-ref: the 1
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 2
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged</code></pre>
+ : - database-id: 0
+ vids: '10'
+ entry-type: static
+ port-map:
+ - port-ref: 3
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 4
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged
+ - database-id: 0
+ vids: '11'
+ entry-type: static
+ port-map:
+ - port-ref: 1
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 2
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged</code></pre>
 </div>
 </div>
 <div class="paragraph">
 <p>참고 that none of list&#8217;s own keys must be specified in instance identifier.
 Also 참고 that value is a YAML sequence (aka array), which corresponds to a YANG list.
-When a list is added to a list, the original list is replaced with new list.
-Previous entries in list are now gone.</p>
+When a list is added to a list, original list is replaced with new list.
+이전 entries in list are now gone.</p>
 </div>
 <div class="listingblock">
-<div class="title">iPATCH request for setting a single leaf, vlan-transmitted, the to tagged:</div>
+<div class="title">iPATCH request for setting a single leaf, vlan-transmitted, to tagged:</div>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/vlan-registration-entry[database-id='0'][vids='1']/\
- the port-map[port-ref='1']/static-vlan-registration-entries/vlan-transmitted"
- : the tagged</code></pre>
+ port-map[port-ref='1']/static-vlan-registration-entries/vlan-transmitted"
+ : tagged</code></pre>
 </div>
 </div>
 <div class="paragraph">

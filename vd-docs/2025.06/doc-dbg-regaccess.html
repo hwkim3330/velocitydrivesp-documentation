@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Debug Register Access :: VelocityDRIVE-SP Documentation</title>
+ <title>Debug Register 액세스 :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -293,16 +293,16 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Debug Register Access</h1>
+<h1 class="page">Debug Register 액세스</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document describes how to read and write registers directly in hardware.</p>
+<p>이 문서 describes how to read and write registers directly in hardware.</p>
 </div>
 </div>
 </div>
@@ -310,54 +310,54 @@
 <h2 id="_the_tool"><a class="anchor" href="#_the_tool"></a>2. tool</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>To support register access tool 'dbgreg' can be used.</p>
+<p>까지 support register access tool 'dbgreg' can be used.</p>
 </div>
 <div class="paragraph">
-<p>Execute to see help:</p>
+<p>실행 to see help:</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">$ dbgreg -h
-dbgreg - the Register access debug tool
+dbgreg - Register access debug tool
 
-Usage:
- the dbgreg [options] the miim [c22|c45] (&lt;PORT&gt;[:&lt;MMD&gt;]:&lt;REG_ADDR&gt;[=VAL])...
+사용법:
+ dbgreg [options] miim [c22|c45] (&lt;PORT&gt;[:&lt;MMD&gt;]:&lt;REG_ADDR&gt;[=VAL])...
 
-Options:
- -h --help Show this screen.
- -d --device &lt;URL&gt; the IP based terminal device 연결하려면.
- the Ex: the termhub://10.0.0.2:4000
+옵션:
+ -h --help 표시 this screen.
+ -d --device &lt;URL&gt; IP based terminal device 연결하려면.
+ Ex: termhub://10.0.0.2:4000
 
-Command details:
- the dbgreg [options] the miim|sw [(c22|c45)] (&lt;PORT&gt;[:&lt;MMD&gt;]:&lt;REG_ADDR&gt;[=VAL])...
- the Do a MIIM or Switch read or write request</code></pre>
+명령 details:
+ dbgreg [options] miim|sw [(c22|c45)] (&lt;PORT&gt;[:&lt;MMD&gt;]:&lt;REG_ADDR&gt;[=VAL])...
+ Do a MIIM or Switch read or write request</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Key word 'miim' means PHY register access.<br>
-Key word 'sw' means Switch register access.<br>
+<p>키 word 'miim' means PHY register access.<br>
+키 word 'sw' means Switch register access.<br>
 If [=VAL] is present it is register write otherwise it is register read.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_access_to_phy_register"><a class="anchor" href="#_access_to_phy_register"></a>3. Access to PHY register.</h2>
+<h2 id="_access_to_phy_register"><a class="anchor" href="#_access_to_phy_register"></a>3. 액세스 to PHY register.</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Reading registers in PHY can be done like this:<br>
+<p>읽기ing registers in PHY can be done like this:<br>
  PHY is supporting Clause 22 registers.<br>
- Port number is 1.<br>
+ 포트 number is 1.<br>
  register is 0.</p>
 </div>
 <div class="paragraph">
-<p>Command:</p>
+<p>명령:</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">$ dbgreg -d termhub://10.205.27.92:4113 miim c22 rd 1:0
 mup1ct -d termhub://10.205.27.92:4101 coap post /dbg/reg --content-type 60 --accept 60
-Status: the 0, the stderr: the RESPONSE-CODE: the class 2 detail 5 Success Content
-, the got 14 bytes
+상태: 0, stderr: RESPONSE-CODE: class 2 detail 5 성공 내용
+, got 14 bytes
 [{0=&gt;0, 4=&gt;1, 2=&gt;0, 3=&gt;4416}]</code></pre>
 </div>
 </div>
@@ -367,13 +367,13 @@ Status: the 0, the stderr: the RESPONSE-CODE: the class 2 detail 5 Success Conte
 </div>
 </div>
 <div class="sect1">
-<h2 id="_access_to_switch_register"><a class="anchor" href="#_access_to_switch_register"></a>4. Access to SWITCH register.</h2>
+<h2 id="_access_to_switch_register"><a class="anchor" href="#_access_to_switch_register"></a>4. 액세스 to SWITCH register.</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_calculating_register_address_on_lan969x"><a class="anchor" href="#_calculating_register_address_on_lan969x"></a>4.1. Calculating Register address on LAN969X</h3>
+<h3 id="_calculating_register_address_on_lan969x"><a class="anchor" href="#_calculating_register_address_on_lan969x"></a>4.1. 계산 중 Register address on LAN969X</h3>
 <div class="paragraph">
 <p>In order to calculate register offsets, information from some code source files is required.
- the files can be found here:</p>
+ files can be found here:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -385,9 +385,9 @@ Status: the 0, the stderr: the RESPONSE-CODE: the class 2 detail 5 Success Conte
 </div>
 <div class="listingblock">
 <div class="content">
-<pre>static inline u32 __ioreg(int t, int o, the int gi, the int gw, the int ri, the int rw, the int gc, the int rc)
+<pre>static inline u32 __ioreg(int t, int o, int gi, int gw, int ri, int rw, int gc, int rc)
 {
- the return (t + (o) + ((gi) * (gw)) + (ri) + (rw));
+ return (t + (o) + ((gi) * (gw)) + (ri) + (rw));
 }</pre>
 </div>
 </div>
@@ -396,7 +396,7 @@ Status: the 0, the stderr: the RESPONSE-CODE: the class 2 detail 5 Success Conte
 </div>
 <div class="paragraph">
 <p>예제 is register DEVCPU_GCB:CHIP_REGS:CHIP_ID<br>
- parameter set for '__ioreg()' the is given by this macro:</p>
+ parameter set for '__ioreg()' is given by this macro:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -412,25 +412,25 @@ Status: the 0, the stderr: the RESPONSE-CODE: the class 2 detail 5 Success Conte
 </div>
 </div>
 <div class="paragraph">
-<p>To calculate offsets to any register, information and macro&#8217;s can be found in 'vtss_fa_regs.h'.</p>
+<p>까지 calculate offsets to any register, information and macro&#8217;s can be found in 'vtss_fa_regs.h'.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_reading_the_chip_id_register_on_lan969x"><a class="anchor" href="#_reading_the_chip_id_register_on_lan969x"></a>4.2. Reading Chip ID register on LAN969X.</h3>
+<h3 id="_reading_the_chip_id_register_on_lan969x"><a class="anchor" href="#_reading_the_chip_id_register_on_lan969x"></a>4.2. 읽기ing Chip ID register on LAN969X.</h3>
 <div class="paragraph">
-<p>Reading registers in SWITCH can be done like this:<br>
+<p>읽기ing registers in SWITCH can be done like this:<br>
  register is '8404992' (DEVCPU_GCB:CHIP_REGS:CHIP_ID).</p>
 </div>
 <div class="paragraph">
-<p>Command:</p>
+<p>명령:</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">$ dbgreg -d termhub://10.205.27.92:4101 sw 8404992
 "[{0:4,2:8404992}]"
 mup1ct -d termhub://10.205.27.92:4101 coap post /dbg/reg --content-type 60 --accept 60
-Status: the 0, the stderr: the RESPONSE-CODE: the class 2 detail 5 Success Content
-, the got 18 bytes
+상태: 0, stderr: RESPONSE-CODE: class 2 detail 5 성공 내용
+, got 18 bytes
 [{0=&gt;4, 2=&gt;8404992, 3=&gt;157922373}]</code></pre>
 </div>
 </div>

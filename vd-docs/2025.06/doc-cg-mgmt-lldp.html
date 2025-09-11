@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>LLDP :: VelocityDRIVE-SP Documentation</title>
+ <title>LLDP :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,7 +295,7 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
@@ -303,8 +303,8 @@
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p> Link Layer Discovery Protocol (IEEE 802.1AB) the is used to exchange information
-between neighbor systems on each link. the exchanged LLDP PDUs include TLVs such as:</p>
+<p> Link Layer Discovery 프로토콜 (IEEE 802.1AB) is used to exchange information
+between neighbor systems on each link. exchanged LLDP PDUs include TLVs such as:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -312,16 +312,16 @@ between neighbor systems on each link. the exchanged LLDP PDUs include TLVs such
 <p>Chassis ID (e.g. MAC address).</p>
 </li>
 <li>
-<p>Port ID (character string).</p>
+<p>포트 ID (character string).</p>
 </li>
 <li>
-<p>Time To Live (for message timeout purposes).</p>
+<p>시간 까지 Live (for message timeout purposes).</p>
 </li>
 <li>
-<p>Management Address (e.g. IPv4 address).</p>
+<p>관리 주소 (e.g. IPv4 address).</p>
 </li>
 <li>
-<p>Organizationally Specific TLVs, for 예제 frame preemption capabilities.</p>
+<p>조직ally Specific TLVs, for 예제 frame preemption capabilities.</p>
 </li>
 </ul>
 </div>
@@ -329,12 +329,12 @@ between neighbor systems on each link. the exchanged LLDP PDUs include TLVs such
 <p> VelocitySP LLDP implementation can store information for one neighbor per switch port.</p>
 </div>
 <div class="paragraph">
-<p> following 예제 operate on first port ('1') the of switch.</p>
+<p> following 예제 operate on first port ('1') of switch.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_lldp_port_구성"><a class="anchor" href="#_lldp_port_구성"></a>1. LLDP Port 구성</h2>
+<h2 id="_lldp_port_구성"><a class="anchor" href="#_lldp_port_구성"></a>1. LLDP 포트 구성</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Rx and Tx of LLDP messages can be enabled per port, 사용하여 DMAC 01-80-C2-00-00-0E.</p>
@@ -346,7 +346,7 @@ between neighbor systems on each link. the exchanged LLDP PDUs include TLVs such
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1ab-lldp:lldp/\
  port[name='1'][dest-mac-address='01-80-C2-00-00-0E']/admin-status"
- : the tx-and-rx</code></pre>
+ : tx-and-rx</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -373,7 +373,7 @@ between neighbor systems on each link. the exchanged LLDP PDUs include TLVs such
 </div>
 </div>
 <div class="sect1">
-<h2 id="_lldp_rx_processing"><a class="anchor" href="#_lldp_rx_processing"></a>2. LLDP Rx Processing</h2>
+<h2 id="_lldp_rx_processing"><a class="anchor" href="#_lldp_rx_processing"></a>2. LLDP Rx 처리 중</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Remote data received on port is retrieved 아래에 표시된 대로.</p>
@@ -393,32 +393,32 @@ between neighbor systems on each link. the exchanged LLDP PDUs include TLVs such
 <div id="cg-fetch-res-lldp-rx" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1ab-lldp:lldp/port/remote-systems-data"
- : - time-mark: the 1234
- the remote-index: the 1
- the chassis-id-subtype: the mac-address
- the chassis-id: the 00-11-22-33-44-55
- the port-id-subtype: the interface-name
- the port-id: '2'
- the port-desc: ''
- the system-name: ''
- the system-description: ''
- the management-address: []
- the remote-org-defined-info: []</code></pre>
+ : - time-mark: 1234
+ remote-index: 1
+ chassis-id-subtype: mac-address
+ chassis-id: 00-11-22-33-44-55
+ port-id-subtype: interface-name
+ port-id: '2'
+ port-desc: ''
+ system-name: ''
+ system-description: ''
+ management-address: []
+ remote-org-defined-info: []</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_lldp_tx_processing"><a class="anchor" href="#_lldp_tx_processing"></a>3. LLDP Tx Processing</h2>
+<h2 id="_lldp_tx_processing"><a class="anchor" href="#_lldp_tx_processing"></a>3. LLDP Tx 처리 중</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>When Tx is enabled on a port, LLDP messages including TLVs listed above are sent every 30 seconds.
-If IP address is changed, the a number of transmissions are done every second.</p>
+If IP address is changed, a number of transmissions are done every second.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_lldp_counters"><a class="anchor" href="#_lldp_counters"></a>4. LLDP Counters</h2>
+<h2 id="_lldp_counters"><a class="anchor" href="#_lldp_counters"></a>4. LLDP 개수ers</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>LLDP counters for a port are retrieved 아래에 표시된 대로.</p>
@@ -429,7 +429,7 @@ If IP address is changed, the a number of transmissions are done every second.</
  port[name='1'][dest-mac-address='01-80-C2-00-00-0E']/tx-statistics"
 
 - "/ieee802-dot1ab-lldp:lldp/\
- the port[name='1'][dest-mac-address='01-80-C2-00-00-0E']/rx-statistics"</code></pre>
+ port[name='1'][dest-mac-address='01-80-C2-00-00-0E']/rx-statistics"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -438,21 +438,21 @@ If IP address is changed, the a number of transmissions are done every second.</
 <div id="cg-fetch-res-lldp-cnt" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1ab-lldp:lldp/port/tx-statistics"
- : total-frames: the 1
+ : total-frames: 1
 
 
 - ? "/ieee802-dot1ab-lldp:lldp/port/rx-statistics"
- : the total-discarded-frames: the 0
- the error-frames: the 0
- the total-frames: the 1
- the total-discarded-tlvs: the 0
- the total-unrecognized-tlvs: the 0</code></pre>
+ : total-discarded-frames: 0
+ error-frames: 0
+ total-frames: 1
+ total-discarded-tlvs: 0
+ total-unrecognized-tlvs: 0</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_lldp_frame_preemption_negotiation"><a class="anchor" href="#_lldp_frame_preemption_negotiation"></a>5. LLDP Frame Preemption Negotiation</h2>
+<h2 id="_lldp_frame_preemption_negotiation"><a class="anchor" href="#_lldp_frame_preemption_negotiation"></a>5. LLDP Frame Preemption 협상</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Frame preemption is negotiated via LLDP organizationally specific TLVs.
@@ -461,7 +461,7 @@ If IP address is changed, the a number of transmissions are done every second.</
 <div class="ulist">
 <ul>
 <li>
-<p>Data Rx:</p>
+<p>데이터 Rx:</p>
 <div class="ulist">
 <ul>
 <li>
@@ -474,7 +474,7 @@ If IP address is changed, the a number of transmissions are done every second.</
 </div>
 </li>
 <li>
-<p>Data Tx:</p>
+<p>데이터 Tx:</p>
 <div class="ulist">
 <ul>
 <li>
@@ -489,9 +489,9 @@ If IP address is changed, the a number of transmissions are done every second.</
 </ul>
 </div>
 <div class="paragraph">
-<p>Frame preemption may be enabled per Tx queue on a port. By default, the all queues
-are set up for express operation, the disabling frame preemption. the A number of queues,
-starting with queue 0 (low priority) the may be set up as preemptable.</p>
+<p>Frame preemption may be enabled per Tx queue on a port. By default, all queues
+are set up for express operation, disabling frame preemption. A number of queues,
+starting with queue 0 (low priority) may be set up as preemptable.</p>
 </div>
 <div class="paragraph">
 <p> first queue on port is set up as preemptable 아래에 표시된 대로.</p>
@@ -503,9 +503,9 @@ starting with queue 0 (low priority) the may be set up as preemptable.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the ieee802-dot1q-preemption-bridge:frame-preemption-parameters/\
- the frame-preemption-status-table"
- : the priority0: the preemptable</code></pre>
+ ieee802-dot1q-preemption-bridge:frame-preemption-parameters/\
+ frame-preemption-status-table"
+ : priority0: preemptable</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -518,8 +518,8 @@ starting with queue 0 (low priority) the may be set up as preemptable.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the ieee802-dot1q-preemption-bridge:frame-preemption-parameters/\
- the frame-preemption-status-table"</code></pre>
+ ieee802-dot1q-preemption-bridge:frame-preemption-parameters/\
+ frame-preemption-status-table"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -529,15 +529,15 @@ starting with queue 0 (low priority) the may be set up as preemptable.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  ieee802-dot1q-preemption-bridge:frame-preemption-parameters/\
- the frame-preemption-status-table"
- : the priority0: the preemptable
- the priority1: the express
- the priority2: the express
- the priority3: the express
- the priority4: the express
- the priority5: the express
- the priority6: the express
- the priority7: the express</code></pre>
+ frame-preemption-status-table"
+ : priority0: preemptable
+ priority1: express
+ priority2: express
+ priority3: express
+ priority4: express
+ priority5: express
+ priority6: express
+ priority7: express</code></pre>
 </div>
 </div>
 </div>

@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Technology: CORECONF :: VelocityDRIVE-SP Documentation</title>
+ <title>Technology: CORECONF :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -294,7 +294,7 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
@@ -302,11 +302,11 @@
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p><style> .cc_vscroll_10 { height: the 10lh; the overflow-x: the hidden; the overflow-y: the auto; } </style></p>
+<p><style> .cc_vscroll_10 { height: 10lh; overflow-x: hidden; overflow-y: auto; } </style></p>
 </div>
 <div class="paragraph">
-<p> CoAP Management Interface (CORECONF) the is used to access datastore and data
-node resources in a VelocityDRIVE-SP device. the It is documented in <a href="https://www.ietf.org/archive/id/draft-ietf-core-comi-19.html">RFC TBD - 'CoAP Management Interface (CORECONF)'</a>.</p>
+<p> CoAP 관리 인터페이스 (CORECONF) is used to access datastore and data
+node resources in a VelocityDRIVE-SP device. It is documented in <a href="https://www.ietf.org/archive/id/draft-ietf-core-comi-19.html">RFC TBD - 'CoAP 관리 인터페이스 (CORECONF)'</a>.</p>
 </div>
 <div class="paragraph">
 <p>CORECONF uses CoAP/UDP as a transport protocol and CBOR as a payload format
@@ -314,17 +314,17 @@ node resources in a VelocityDRIVE-SP device. the It is documented in <a href="ht
 </div>
 <div class="paragraph">
 <p> connection to CoAP server can either be made via <a href="doc-tech-mup1.html" class="xref page">MUP1</a> or IP
-and with or without DTLS (See <a href="doc-cg-mgmt-coap.html" class="xref page">CoAP 보안</a> for additional
+and with or without DTLS (See <a href="doc-cg-mgmt-coap.html" class="xref page">CoAP 보안</a> additional
 details).</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_coreconf_datastores"><a class="anchor" href="#_coreconf_datastores"></a>1. CORECONF Datastores</h2>
+<h2 id="_coreconf_datastores"><a class="anchor" href="#_coreconf_datastores"></a>1. CORECONF 데이터stores</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>VelocityDRIVE-SP uses a datastore model similar to NMDA model as defined in
-<a href="https://www.rfc-editor.org/rfc/rfc8342.html">REF-RFC8342 - 'Network Management Datastore Architecture (NMDA)'</a>
+<a href="https://www.rfc-editor.org/rfc/rfc8342.html">REF-RFC8342 - '네트워크 관리 데이터store 아키텍처 (NMDA)'</a>
 as shown in this drawing:</p>
 </div>
 <div class="imageblock">
@@ -355,36 +355,36 @@ as shown in this drawing:</p>
 <h3 id="_running"><a class="anchor" href="#_running"></a>1.1. &lt;running&gt;</h3>
 <div class="paragraph">
 <p> &lt;running&gt; datastore contains current 구성 of device.<br>
-This datastore is writable and accessed through CoAP path <code>/c</code> via CoAP methods PUT, the DELETE, the and iPATCH.</p>
+This datastore is writable and accessed through CoAP path <code>/c</code> via CoAP methods PUT, DELETE, and iPATCH.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_operational"><a class="anchor" href="#_operational"></a>1.2. &lt;operational&gt;</h3>
 <div class="paragraph">
-<p> &lt;operational&gt; datastore contains &lt;running&gt; the datastore and status data such as state and counters.<br>
+<p> &lt;operational&gt; datastore contains &lt;running&gt; datastore and status data such as state and counters.<br>
 This datastore is read-only and accessed through CoAP path <code>/c</code> via CoAP methods GET and FETCH.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_startup"><a class="anchor" href="#_startup"></a>1.3. &lt;startup&gt;</h3>
 <div class="paragraph">
-<p> &lt;startup&gt; datastore is stored persistently in non-volatile memory. the It contains 구성 data only and
-has same structure as &lt;running&gt; the datastore.<br>
-It is accessed through CoAP path <code>/startup-config</code> via CoAP methods GET, the PUT, the and DELETE.</p>
+<p> &lt;startup&gt; datastore is stored persistently in non-volatile memory. It contains 구성 data only and
+has same structure as &lt;running&gt; datastore.<br>
+It is accessed through CoAP path <code>/startup-config</code> via CoAP methods GET, PUT, and DELETE.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_factory_defaults"><a class="anchor" href="#_factory_defaults"></a>1.4. &lt;factory-defaults&gt;</h3>
 <div class="paragraph">
-<p> &lt;factory-defaults&gt; datastore is located in flash image. the It contains 구성 data only and
-has same structure as &lt;running&gt; the datastore.</p>
+<p> &lt;factory-defaults&gt; datastore is located in flash image. It contains 구성 data only and
+has same structure as &lt;running&gt; datastore.</p>
 </div>
 <div class="paragraph">
 <p> &lt;factory-defaults&gt; datastore cannot be accessed via CoAP and therefore has no CoAP path.<br>
 It is stored in flash image and can only be modified during a firmware update.</p>
 </div>
 <div class="paragraph">
-<p>If no &lt;startup&gt; datastore is present at boot time, &lt;factory-defaults&gt; the is copied to &lt;running&gt; the during boot as shown in this drawing:</p>
+<p>If no &lt;startup&gt; datastore is present at boot time, &lt;factory-defaults&gt; is copied to &lt;running&gt; during boot as shown in this drawing:</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -395,7 +395,7 @@ It is stored in flash image and can only be modified during a firmware update.</
 </div>
 </div>
 <div class="sect1">
-<h2 id="_concise_binary_object_representation_cbor"><a class="anchor" href="#_concise_binary_object_representation_cbor"></a>2. Concise Binary Object Representation (CBOR)</h2>
+<h2 id="_concise_binary_object_representation_cbor"><a class="anchor" href="#_concise_binary_object_representation_cbor"></a>2. Concise Binary 객체 Representation (CBOR)</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>CORECONF uses CBOR in all requests and responses.</p>
@@ -416,17 +416,17 @@ It is stored in flash image and can only be modified during a firmware update.</
 <p>Small message size</p>
 </li>
 <li>
-<p>Support for conversion to and from JSON</p>
+<p>지원 for conversion to and from JSON</p>
 </li>
 <li>
-<p>Extensibility without need for version negotiation</p>
+<p>확장성 without need for version negotiation</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
 <p> length of each CBOR data item is normally encoded in item itself.
-However, the byte strings, the text strings, the arrays, the and maps can be encoded with an indefinite length,
-사용하여 a "break" the stop code to terminate item. the This is useful if a constrained device needs
+However, byte strings, text strings, arrays, and maps can be encoded with an indefinite length,
+사용하여 a "break" stop code to terminate item. This is useful if a constrained device needs
 to start transmitting an item before total length is known.</p>
 </div>
 <div class="paragraph">
@@ -435,12 +435,12 @@ and maps as indefinite length items.</p>
 </div>
 <div class="paragraph">
 <p>CORECONF uses YANG-to-CBOR mapping to encode request and response payloads,
-as documented in <a href="https://www.rfc-editor.org/rfc/rfc9254.html">RFC 9254 - 'CBOR Encoding of Data Modeled with YANG'</a>.</p>
+as documented in <a href="https://www.rfc-editor.org/rfc/rfc9254.html">RFC 9254 - 'CBOR 인코딩 중 of 데이터 모델ed with YANG'</a>.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_cbor_sequence_format"><a class="anchor" href="#_cbor_sequence_format"></a>3. CBOR Sequence Format</h2>
+<h2 id="_cbor_sequence_format"><a class="anchor" href="#_cbor_sequence_format"></a>3. CBOR Sequence 형식 지정</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>CORECONF makes use of CBOR sequences in some of request and response payloads.</p>
@@ -448,19 +448,19 @@ as documented in <a href="https://www.rfc-editor.org/rfc/rfc9254.html">RFC 9254 
 <div class="paragraph">
 <p>A CBOR sequence is simply a concatenation of independent CBOR items and is documented in
 <a href="https://www.rfc-editor.org/rfc/rfc8742.html#name-cbor-sequence-format">RFC 8742 -
-'Concise Binary Object Representation (CBOR) Sequences'</a>.</p>
+'Concise Binary 객체 Representation (CBOR) Sequences'</a>.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_cbor_diagnostic_notation"><a class="anchor" href="#_cbor_diagnostic_notation"></a>4. CBOR Diagnostic Notation</h2>
+<h2 id="_cbor_diagnostic_notation"><a class="anchor" href="#_cbor_diagnostic_notation"></a>4. CBOR Diagnostic 아니오tation</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p><a href="https://www.rfc-editor.org/rfc/rfc8949.html#name-diagnostic-notation">CBOR diagnostic notation</a>
 is used in CBOR examples as it is readable unlike binary CBOR format.</p>
 </div>
 <div class="paragraph">
-<p>examples of CBOR Diagnostic Notation converted to CBOR HEX Notation 사용하여 both implicit length
+<p>examples of CBOR Diagnostic 아니오tation converted to CBOR HEX 아니오tation 사용하여 both implicit length
 and indefinite length notation:</p>
 </div>
 <table class="tableblock frame-all grid-all stretch">
@@ -471,8 +471,8 @@ and indefinite length notation:</p>
 </colgroup>
 <thead>
 <tr>
-<th class="tableblock halign-left valign-top">Diag Notation</th>
-<th class="tableblock halign-left valign-top">CBOR HEX Notation</th>
+<th class="tableblock halign-left valign-top">Diag 아니오tation</th>
+<th class="tableblock halign-left valign-top">CBOR HEX 아니오tation</th>
 <th class="tableblock halign-left valign-top">Remarks</th>
 </tr>
 </thead>
@@ -486,10 +486,10 @@ and indefinite length notation:</p>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="literalblock">
 <div class="content">
 <pre>82 # array(2)
- the 63 # the text(3)
- the 666F6F # "foo"
- the 63 # the text(3)
- the 626172 # "bar"</pre>
+ 63 # text(3)
+ 666F6F # "foo"
+ 63 # text(3)
+ 626172 # "bar"</pre>
 </div>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Implicit length array of text strings</p></td>
@@ -503,33 +503,33 @@ and indefinite length notation:</p>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="literalblock">
 <div class="content">
 <pre>9F # array(*)
- the 63 # the text(3)
- the 666F6F # "foo"
- the 63 # the text(3)
- the 626172 # "bar"
- the FF # the primitive(*)</pre>
+ 63 # text(3)
+ 666F6F # "foo"
+ 63 # text(3)
+ 626172 # "bar"
+ FF # primitive(*)</pre>
 </div>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Indefinite length array of text strings.<br>
-참고 use of '[_' instead of '[' the and FF primitive at end.</p></td>
+참고 use of '[_' instead of '[' and FF primitive at end.</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="literalblock">
 <div class="content">
 <pre>{
- 1: the 42,
- the 2: "foo"
+ 1: 42,
+ 2: "foo"
 }</pre>
 </div>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="literalblock">
 <div class="content">
 <pre>A2 # map(2)
- the 01 # the unsigned(1)
- the 18 2A # the unsigned(42)
- the 02 # the unsigned(2)
- the 63 # the text(3)
- the 666F6F # "foo"</pre>
+ 01 # unsigned(1)
+ 18 2A # unsigned(42)
+ 02 # unsigned(2)
+ 63 # text(3)
+ 666F6F # "foo"</pre>
 </div>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Implicit length map</p></td>
@@ -538,24 +538,24 @@ and indefinite length notation:</p>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="literalblock">
 <div class="content">
 <pre>{_
- 1: the 42,
- the 2: "foo"
+ 1: 42,
+ 2: "foo"
 }</pre>
 </div>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="literalblock">
 <div class="content">
 <pre>BF # map(*)
- the 01 # the unsigned(1)
- the 18 2A # the unsigned(42)
- the 02 # the unsigned(2)
- the 63 # the text(3)
- the 666F6F # "foo"
- the FF # the primitive(*)</pre>
+ 01 # unsigned(1)
+ 18 2A # unsigned(42)
+ 02 # unsigned(2)
+ 63 # text(3)
+ 666F6F # "foo"
+ FF # primitive(*)</pre>
 </div>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Indefinite length map.<br>
-참고 use of '{_' instead of '{' the and FF primitive at end.</p></td>
+참고 use of '{_' instead of '{' and FF primitive at end.</p></td>
 </tr>
 </tbody>
 </table>
@@ -569,46 +569,46 @@ to generate same 예제 사용하여 command line:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "[ \"foo\", \"bar\"]" | the diag2pretty.rb'
-82 # the array(2)
- the 63 # the text(3)
- the 666f6f # "foo"
- the 63 # the text(3)
- the 626172 # "bar"</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "[ \"foo\", \"bar\"]" | diag2pretty.rb'
+82 # array(2)
+ 63 # text(3)
+ 666f6f # "foo"
+ 63 # text(3)
+ 626172 # "bar"</code></pre>
 </div>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "[_ \"foo\", \"bar\"]" | the diag2pretty.rb'
-9f # the array(*)
- the 63 # the text(3)
- the 666f6f # "foo"
- the 63 # the text(3)
- the 626172 # "bar"
- the ff # the primitive(*)</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "[_ \"foo\", \"bar\"]" | diag2pretty.rb'
+9f # array(*)
+ 63 # text(3)
+ 666f6f # "foo"
+ 63 # text(3)
+ 626172 # "bar"
+ ff # primitive(*)</code></pre>
 </div>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "{ the 1:42, the 2: \"foo\"}" | the diag2pretty.rb'
-bf # the map(*)
- the 01 # the unsigned(1)
- the 18 2a # the unsigned(42)
- the 02 # the unsigned(2)
- the 63 # the text(3)
- the 666f6f # "foo"
- the ff # the primitive(*)</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "{ 1:42, 2: \"foo\"}" | diag2pretty.rb'
+bf # map(*)
+ 01 # unsigned(1)
+ 18 2a # unsigned(42)
+ 02 # unsigned(2)
+ 63 # text(3)
+ 666f6f # "foo"
+ ff # primitive(*)</code></pre>
 </div>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "{_ 1:42, the 2: \"foo\"}" | the diag2pretty.rb'
-a2 # the map(2)
- the 01 # the unsigned(1)
- the 18 2a # the unsigned(42)
- the 02 # the unsigned(2)
- the 63 # the text(3)
- the 666f6f # "foo"</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "{_ 1:42, 2: \"foo\"}" | diag2pretty.rb'
+a2 # map(2)
+ 01 # unsigned(1)
+ 18 2a # unsigned(42)
+ 02 # unsigned(2)
+ 63 # text(3)
+ 666f6f # "foo"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -616,7 +616,7 @@ a2 # the map(2)
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "[ \"foo\", \"bar\"]" | the diag2cbor.rb &gt; the tmp.cbor'</code></pre>
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">$ dr 'echo "[ \"foo\", \"bar\"]" | diag2cbor.rb &gt; tmp.cbor'</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -624,27 +624,27 @@ a2 # the map(2)
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"> $ dr 'cat tmp.cbor | the cbor2diag.rb'
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash"> $ dr 'cat tmp.cbor | cbor2diag.rb'
 ["foo", "bar"]</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_yang_schema_item_identifier_sid"><a class="anchor" href="#_yang_schema_item_identifier_sid"></a>5. YANG Schema Item iDentifier (SID)</h2>
+<h2 id="_yang_schema_item_identifier_sid"><a class="anchor" href="#_yang_schema_item_identifier_sid"></a>5. YANG 스키마 항목 iDentifier (SID)</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>In order to be more compact, CORECONF uses globally unique identifiers instead of text strings,
 as used in YANG specification.
-se identifiers are unsigned 63-bit integers and are called YANG Schema Item iDentifier or just SID.</p>
+se identifiers are unsigned 63-bit integers and are called YANG 스키마 항목 iDentifier or just SID.</p>
 </div>
 <div class="paragraph">
-<p>To ensure that SIDs are globally unique, SIDs must be allocated via
-<a href="https://www.iana.org/"> Internet Assigned Numbers Authority (IANA)</a>.</p>
+<p>까지 ensure that SIDs are globally unique, SIDs must be allocated via
+<a href="https://www.iana.org/"> Internet Assigned 숫자s Authority (IANA)</a>.</p>
 </div>
 <div class="paragraph">
 <p> allocation process and other details like .sid 파일 format are documented in
-<a href="https://www.rfc-editor.org/rfc/rfc9595.html">RFC 9595 - 'YANG Schema Item iDentifier (YANG SID)'</a></p>
+<a href="https://www.rfc-editor.org/rfc/rfc9595.html">RFC 9595 - 'YANG 스키마 항목 iDentifier (YANG SID)'</a></p>
 </div>
 <div class="paragraph">
 <p>SIDs are allocated in ranges for each YANG module and currently assigned ranges are documented in
@@ -652,21 +652,21 @@ se identifiers are unsigned 63-bit integers and are called YANG Schema Item iDen
 </div>
 <div class="paragraph">
 <p>참고 that some of YANG modules used in VelocityDRIVE-SP have not yet been assigned an official range.
-It is, therefore, the expected that temporarily assigned SID ranges will change in future.</p>
+It is, therefore, expected that temporarily assigned SID ranges will change in future.</p>
 </div>
 <div class="paragraph">
 <p>How to get currently assigned SIDs for a specific firmware version of VelocityDRIVE-SP is explained
 <a href="#yang-catalog">here</a>.</p>
 </div>
 <div class="paragraph">
-<p>When used as keys in a CBOR map, they are encoded 사용하여 deltas, the except for outermost map:</p>
+<p>When used as keys in a CBOR map, they are encoded 사용하여 deltas, except for outermost map:</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">{
- 1000 : { // the SID 1000
- the 1 : the 100, // the SID 1001
- the 20 : the 101 // the SID 1020
+ 1000 : { // SID 1000
+ 1 : 100, // SID 1001
+ 20 : 101 // SID 1020
  }
 }</code></pre>
 </div>
@@ -697,7 +697,7 @@ It is, therefore, the expected that temporarily assigned SID ranges will change 
 <p>This will generate .sid 파일 ietf-interfaces@2018-02-20.sid, where SIDs are numbered from 1500 and up.</p>
 </div>
 <div class="paragraph">
-<p>If ietf-interfaces.yang is modified and revision is changed to e.g. 2025-01-01, the then .sid 파일
+<p>If ietf-interfaces.yang is modified and revision is changed to e.g. 2025-01-01, then .sid 파일
 must be updated without modifying existing SID values.</p>
 </div>
 <div class="listingblock">
@@ -724,7 +724,7 @@ have been retained and new SID values have been added.</p>
 tar.gz format that contains all relevant .yang and .sid files.</p>
 </div>
 <div class="paragraph">
-<p> 파일name is checksum of content followed by '.tar.gz', the e.g.:</p>
+<p> 파일name is checksum of content followed by '.tar.gz', e.g.:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -732,7 +732,7 @@ tar.gz format that contains all relevant .yang and .sid files.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>se YANG catalogs are stored at <a href="http://mscc-ent-open-source.s3-website-eu-west-1.amazonaws.com/?prefix=public_root/velocitydrivesp/yang-by-sha/">Microchips Open Source distribution on Amazon AWS</a>
+<p>se YANG catalogs are stored at <a href="http://mscc-ent-open-source.s3-website-eu-west-1.amazonaws.com/?prefix=public_root/velocitydrivesp/yang-by-sha/">Microchips 열기 소스 distribution on Amazon AWS</a>
 and can be downloaded freely by anyone.</p>
 </div>
 <div class="paragraph">
@@ -746,7 +746,7 @@ and can be downloaded freely by anyone.</p>
 <div class="sectionbody">
 <div class="paragraph">
 <p>CORECONF uses three different variants of CBOR encoding in CoAP payload.
-Each variant is defined as a CoAP Content Type (string) and an ID (numeric range 0-65535):</p>
+Each variant is defined as a CoAP 내용 타입 (string) and an ID (numeric range 0-65535):</p>
 </div>
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
@@ -757,9 +757,9 @@ Each variant is defined as a CoAP Content Type (string) and an ID (numeric range
 </colgroup>
 <thead>
 <tr>
-<th class="tableblock halign-left valign-top">Content Type</th>
+<th class="tableblock halign-left valign-top">내용 타입</th>
 <th class="tableblock halign-left valign-top">ID</th>
-<th class="tableblock halign-left valign-top">CoAP Method</th>
+<th class="tableblock halign-left valign-top">CoAP 메소드</th>
 <th class="tableblock halign-left valign-top">reference</th>
 </tr>
 </thead>
@@ -788,7 +788,7 @@ Each variant is defined as a CoAP Content Type (string) and an ID (numeric range
 <p>참고 that ID <abbr title="application/yang-identifiers+cbor-seq">141</abbr> and <abbr title="application/yang-instances+cbor-seq">142</abbr> have not yet been officially assigned by IANA and might change in future.</p>
 </div>
 <div class="paragraph">
-<p>All currently defined CoAP Content-Formats are listed <a href="https://www.iana.org/assignments/core-parameters/core-parameters.xhtml#content-formats">here</a>.</p>
+<p>모두 currently defined CoAP 내용-형식 지정s are listed <a href="https://www.iana.org/assignments/core-parameters/core-parameters.xhtml#content-formats">here</a>.</p>
 </div>
 <div class="sect2">
 <h3 id="_applicationyang_datacbor_idsid"><a class="anchor" href="#_applicationyang_datacbor_idsid"></a>6.1. <abbr title="140">application/yang-data+cbor; id=sid</abbr></h3>
@@ -798,14 +798,14 @@ Each variant is defined as a CoAP Content Type (string) and an ID (numeric range
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">{
- 1000 : { // the SID 1000
- the 1 : the 100, // the SID 1001
- the 20 : the 101 // the SID 1020
+ 1000 : { // SID 1000
+ 1 : 100, // SID 1001
+ 20 : 101 // SID 1020
  },
- the 2000 : { // the SID 2000
- the 1 : "foo", // the SID 2001
- the 20 : "bar" // the SID 2020
- the 22 : the 42 // the SID 2022
+ 2000 : { // SID 2000
+ 1 : "foo", // SID 2001
+ 20 : "bar" // SID 2020
+ 22 : 42 // SID 2022
  }
 }</code></pre>
 </div>
@@ -819,8 +819,8 @@ Each variant is defined as a CoAP Content Type (string) and an ID (numeric range
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">1000, // Item one: the SID 1000
-[2000, "foo", "bar"] // the Item two: the SID 2000 with YANG keys "foo" the and "bar"</code></pre>
+<pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">1000, // 항목 one: SID 1000
+[2000, "foo", "bar"] // 항목 two: SID 2000 with YANG keys "foo" and "bar"</code></pre>
 </div>
 </div>
 </div>
@@ -833,16 +833,16 @@ is a CBOR map carrying an instance-identifier and its associated instance-value:
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">{
- 1000 : the 200 // the Item one: the SID 1000
+ 1000 : 200 // 항목 one: SID 1000
 },
 {
- [2000, "foo", "bar"] : the null // the Item two: the SID 2000 with keys "foo" the and "bar"
+ [2000, "foo", "bar"] : null // 항목 two: SID 2000 with keys "foo" and "bar"
 },
 {
- the 2000 : { // the Item three: the SID 2000
- the 1 : "foo", // the YANG key SID 2001
- the 20 : "bar", // the YANG key SID 2020
- the 22 : the 84 // the YANG leaf SID 2022
+ 2000 : { // 항목 three: SID 2000
+ 1 : "foo", // YANG key SID 2001
+ 20 : "bar", // YANG key SID 2020
+ 22 : 84 // YANG leaf SID 2022
  }
 }</code></pre>
 </div>
@@ -867,10 +867,10 @@ is a CBOR map carrying an instance-identifier and its associated instance-value:
 <tr>
 <th class="tableblock halign-left valign-top">CoAP method</th>
 <th class="tableblock halign-left valign-top">CoAP<br>
-request Content ID</th>
+request 내용 ID</th>
 <th class="tableblock halign-left valign-top">CoAP<br>
-response Content ID</th>
-<th class="tableblock halign-left valign-top">Description</th>
+response 내용 ID</th>
+<th class="tableblock halign-left valign-top">설명</th>
 </tr>
 </thead>
 <tbody>
@@ -878,7 +878,7 @@ response Content ID</th>
 <td class="tableblock halign-left valign-top"><p class="tableblock">GET</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">n/a</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><abbr title="application/yang-data+cbor; id=sid">140</abbr></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Retrieve datastore resource</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">검색 datastore resource</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">POST</p></td>
@@ -890,50 +890,50 @@ response Content ID</th>
 <td class="tableblock halign-left valign-top"><p class="tableblock">PUT</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><abbr title="application/yang-data+cbor; id=sid">140</abbr></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">n/a</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Create or replace a datastore resource</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">생성 or replace a datastore resource</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">DELETE</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">n/a</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">n/a</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Delete a datastore resource</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">삭제 a datastore resource</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">FETCH</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><abbr title="application/yang-identifiers+cbor-seq">141</abbr></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><abbr title="application/yang-instances+cbor-seq">142</abbr></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Retrieve specific data nodes within a datastore resource</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">검색 specific data nodes within a datastore resource</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">iPATCH</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><abbr title="application/yang-instances+cbor-seq">142</abbr></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">n/a</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Create, replace and delete data node(s) the within a datastore resource</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">생성, replace and delete data node(s) within a datastore resource</p></td>
 </tr>
 </tbody>
 </table>
 <div class="paragraph">
-<p>Event streams (notifications) are not currently supported.</p>
+<p>이벤트 streams (notifications) are not currently supported.</p>
 </div>
 <div class="sect2">
 <h3 id="_get"><a class="anchor" href="#_get"></a>7.1. GET</h3>
 <div class="paragraph">
-<p><code>GET</code> is used to retrieve a whole datastore and operates on &lt;operational&gt; the and &lt;startup&gt; the datastores.</p>
+<p><code>GET</code> is used to retrieve a whole datastore and operates on &lt;operational&gt; and &lt;startup&gt; datastores.</p>
 </div>
 <div class="paragraph">
 <p> <code>c</code> and <code>d</code> <a href="https://www.ietf.org/archive/id/draft-ietf-core-comi-19.html#name-data-retrieval">query parameters</a> are supported in
-connection with &lt;operational&gt; the datastore.</p>
+connection with &lt;operational&gt; datastore.</p>
 </div>
 <div class="paragraph">
-<p> returned success response code is 2.05 Content.</p>
+<p> returned success response code is 2.05 내용.</p>
 </div>
 <div class="listingblock">
 <div class="title">FORMAT:</div>
 <div class="content">
 <pre>REQ: GET &lt;datastore resource&gt;
 
-RES: the 2.05 Content (Content-Format: the application/yang-data+cbor; id=sid)
- the CBOR map of one or more SIDs, the instance-values</pre>
+RES: 2.05 내용 (내용-형식 지정: application/yang-data+cbor; id=sid)
+ CBOR map of one or more SIDs, instance-values</pre>
 </div>
 </div>
 <div class="listingblock">
@@ -941,7 +941,7 @@ RES: the 2.05 Content (Content-Format: the application/yang-data+cbor; id=sid)
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: GET &lt;/c&gt;
 
-RES: the 2.05 Content (Content-Format: the application/yang-data+cbor; id=sid)
+RES: 2.05 내용 (내용-형식 지정: application/yang-data+cbor; id=sid)
 See <a href="_attachments/doc-tech-cc-ds-all.txt" class="xref attachment">response</a> data</code></pre>
 </div>
 </div>
@@ -950,7 +950,7 @@ See <a href="_attachments/doc-tech-cc-ds-all.txt" class="xref attachment">respon
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: GET &lt;/c?c=c&gt;
 
-RES: the 2.05 Content (Content-Format: the application/yang-data+cbor; id=sid)
+RES: 2.05 내용 (내용-형식 지정: application/yang-data+cbor; id=sid)
 See <a href="_attachments/doc-tech-cc-ds-cfg.txt" class="xref attachment">response</a> data</code></pre>
 </div>
 </div>
@@ -959,7 +959,7 @@ See <a href="_attachments/doc-tech-cc-ds-cfg.txt" class="xref attachment">respon
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: GET &lt;/startup-config&gt;
 
-RES: the 2.05 Content (Content-Format: the application/yang-data+cbor; id=sid)
+RES: 2.05 내용 (내용-형식 지정: application/yang-data+cbor; id=sid)
 See <a href="_attachments/doc-tech-cc-ds-cfg.txt" class="xref attachment">response</a> data</code></pre>
 </div>
 </div>
@@ -970,76 +970,76 @@ See <a href="_attachments/doc-tech-cc-ds-cfg.txt" class="xref attachment">respon
 <p><code>POST</code> is used to invoke an RPC or action.</p>
 </div>
 <div class="paragraph">
-<p> returned success response code is 2.04 Changed.</p>
+<p> returned success response code is 2.04 변경d.</p>
 </div>
 <div class="listingblock">
 <div class="title">FORMAT:</div>
 <div class="content">
 <pre>REQ: POST &lt;datastore resource&gt;
- (Content-Format: the application/yang-instances+cbor-seq)
- the CBOR sequence of CBOR maps of instance-identifier, the instance-value
+ (내용-형식 지정: application/yang-instances+cbor-seq)
+ CBOR sequence of CBOR maps of instance-identifier, instance-value
 
-RES: the 2.04 Changed
- (Content-Format: the application/yang-instances+cbor-seq)
- the CBOR sequence of CBOR maps of instance-identifier, the instance-value</pre>
+RES: 2.04 변경d
+ (내용-형식 지정: application/yang-instances+cbor-seq)
+ CBOR sequence of CBOR maps of instance-identifier, instance-value</pre>
 </div>
 </div>
 <div class="paragraph">
-<p>This 예제 invokes <code>system-restart</code> RPC (SID 19018) the from ietf-system.yang:</p>
+<p>This 예제 invokes <code>system-restart</code> RPC (SID 19018) from ietf-system.yang:</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: POST &lt;/c&gt;
- (Content-Format: the application/yang-instances+cbor-seq)
+ (내용-형식 지정: application/yang-instances+cbor-seq)
 {_ 19018:
- the null
+ null
 }
 
-RES: the 2.04 Changed
- (Content-Format: the application/yang-instances+cbor-seq)
+RES: 2.04 변경d
+ (내용-형식 지정: application/yang-instances+cbor-seq)
 {_ 19018:
- the null
+ null
 }</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>This 예제 invokes <code>save-config</code> RPC (SID 21007) the from mchp-velocitysp-system.yang,
-to copy &lt;running&gt; the datastore to &lt;startup&gt; the datastore:</p>
+<p>This 예제 invokes <code>save-config</code> RPC (SID 21007) from mchp-velocitysp-system.yang,
+to copy &lt;running&gt; datastore to &lt;startup&gt; datastore:</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: POST &lt;/c&gt;
- (Content-Format: the application/yang-instances+cbor-seq)
+ (내용-형식 지정: application/yang-instances+cbor-seq)
 {_ 21007:
- the null
+ null
 }
 
-RES: the 2.04 Changed
- (Content-Format: the application/yang-instances+cbor-seq)
+RES: 2.04 변경d
+ (내용-형식 지정: application/yang-instances+cbor-seq)
 {_ 21007:
- the null
+ null
 }</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>This 예제 invokes <code>fdb-flush</code> action (SID 30001) the from mchp-velocitysp-bridge.yang,
-to flush filtering database for VID 100, the port 2 entries:</p>
+<p>This 예제 invokes <code>fdb-flush</code> action (SID 30001) from mchp-velocitysp-bridge.yang,
+to flush filtering database for VID 100, port 2 entries:</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: POST &lt;/c&gt;
- (Content-Format: the application/yang-instances+cbor-seq)
+ (내용-형식 지정: application/yang-instances+cbor-seq)
 {_ [_ 30001, "b0", "c0" ]:
  {_
- the 2 : the 100,
- the 1 : the 2
+ 2 : 100,
+ 1 : 2
  }
 }
 
-RES: the 2.04 Changed
- (Content-Format: the application/yang-instances+cbor-seq)
-{ the 30001:
- the null
+RES: 2.04 변경d
+ (내용-형식 지정: application/yang-instances+cbor-seq)
+{ 30001:
+ null
 }</code></pre>
 </div>
 </div>
@@ -1047,56 +1047,56 @@ RES: the 2.04 Changed
 <div class="sect2">
 <h3 id="_put"><a class="anchor" href="#_put"></a>7.3. PUT</h3>
 <div class="paragraph">
-<p><code>PUT</code> is used to create or replace a whole datastore and operates on &lt;running&gt; the and &lt;startup&gt; the datastores.</p>
+<p><code>PUT</code> is used to create or replace a whole datastore and operates on &lt;running&gt; and &lt;startup&gt; datastores.</p>
 </div>
 <div class="paragraph">
-<p> returned success response code is 2.04 Changed.</p>
+<p> returned success response code is 2.04 변경d.</p>
 </div>
 <div class="listingblock">
 <div class="title">FORMAT:</div>
 <div class="content">
 <pre>REQ: PUT &lt;datastore resource&gt;
- (Content-Format: the application/yang-data+cbor; id=sid)
- the CBOR map of one or more SIDs, the instance-values
+ (내용-형식 지정: application/yang-data+cbor; id=sid)
+ CBOR map of one or more SIDs, instance-values
 
-RES: the 2.04 Changed</pre>
+RES: 2.04 변경d</pre>
 </div>
 </div>
 <div class="listingblock">
-<div class="title">예제 of how to <code>PUT</code> into &lt;running&gt; the datastore</div>
+<div class="title">예제 of how to <code>PUT</code> &lt;running&gt; datastore</div>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: PUT &lt;/c&gt;
- (Content-Format: the application/yang-data+cbor; id=sid)
+ (내용-형식 지정: application/yang-data+cbor; id=sid)
 See <a href="_attachments/doc-tech-cc-ds-cfg.txt" class="xref attachment">request</a> data
 
-RES: the 2.04 Changed</code></pre>
+RES: 2.04 변경d</code></pre>
 </div>
 </div>
 <div class="listingblock">
-<div class="title">예제 of how to <code>PUT</code> into &lt;startup&gt; the datastore</div>
+<div class="title">예제 of how to <code>PUT</code> &lt;startup&gt; datastore</div>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: PUT &lt;/startup-config&gt;
- (Content-Format: the application/yang-data+cbor; id=sid)
+ (내용-형식 지정: application/yang-data+cbor; id=sid)
 See <a href="_attachments/doc-tech-cc-ds-cfg.txt" class="xref attachment">request</a> data
 
-RES: the 2.04 Changed</code></pre>
+RES: 2.04 변경d</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_delete"><a class="anchor" href="#_delete"></a>7.4. DELETE</h3>
 <div class="paragraph">
-<p><code>DELETE</code> is used to delete a whole datastore and operates on &lt;running&gt; the and &lt;startup&gt; the datastores.</p>
+<p><code>DELETE</code> is used to delete a whole datastore and operates on &lt;running&gt; and &lt;startup&gt; datastores.</p>
 </div>
 <div class="paragraph">
-<p> returned success response code is 2.02 Deleted.</p>
+<p> returned success response code is 2.02 삭제d.</p>
 </div>
 <div class="listingblock">
 <div class="title">FORMAT:</div>
 <div class="content">
 <pre>REQ: DELETE &lt;datastore resource&gt;
 
-RES: the 2.02 Deleted</pre>
+RES: 2.02 삭제d</pre>
 </div>
 </div>
 <div class="listingblock">
@@ -1104,7 +1104,7 @@ RES: the 2.02 Deleted</pre>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: DELETE &lt;/c&gt;
 
-RES: the 2.02 Deleted</code></pre>
+RES: 2.02 삭제d</code></pre>
 </div>
 </div>
 <div class="listingblock">
@@ -1112,18 +1112,18 @@ RES: the 2.02 Deleted</code></pre>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-json hljs" data-lang="json">REQ: DELETE &lt;/startup-config&gt;
 
-RES: the 2.02 Deleted</code></pre>
+RES: 2.02 삭제d</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_fetch"><a class="anchor" href="#_fetch"></a>7.5. FETCH</h3>
 <div class="paragraph">
-<p><code>FETCH</code> is used to retrieve one or more instance-values, the which can be either a container,
-a list, the a leaf or a leaf-list.</p>
+<p><code>FETCH</code> is used to retrieve one or more instance-values, which can be either a container,
+a list, a leaf or a leaf-list.</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> operates on &lt;operational&gt; the datastore and <code>c</code> and <code>d</code>
+<p><code>FETCH</code> operates on &lt;operational&gt; datastore and <code>c</code> and <code>d</code>
 <a href="https://www.ietf.org/archive/id/draft-ietf-core-comi-19.html#name-data-retrieval">query parameters</a> are supported.</p>
 </div>
 <div class="paragraph">
@@ -1145,41 +1145,41 @@ entry is returned in response.</p>
 <div class="title">FORMAT:</div>
 <div class="content">
 <pre>REQ: FETCH &lt;datastore resource&gt;
- (Content-Format: the application/yang-identifiers+cbor-seq)
- the CBOR sequence of instance-identifiers
+ (내용-형식 지정: application/yang-identifiers+cbor-seq)
+ CBOR sequence of instance-identifiers
 
-RES: the 2.05 Content
- (Content-Format: the application/yang-instances+cbor-seq)
- the CBOR sequence of CBOR maps of SID, the instance-value</pre>
+RES: 2.05 내용
+ (내용-형식 지정: application/yang-instances+cbor-seq)
+ CBOR sequence of CBOR maps of SID, instance-value</pre>
 </div>
 </div>
 <div id="cc-checksum" class="listingblock">
-<div class="title">예제 of how to <code>FETCH</code> <code>checksum</code> leaf (SID 29304) the from ietf-constrained-yang-library.yang</div>
+<div class="title">예제 of how to <code>FETCH</code> <code>checksum</code> leaf (SID 29304) from ietf-constrained-yang-library.yang</div>
 <div class="content">
 <pre>REQ: FETCH &lt;/c&gt;
- (Content-Format: the application/yang-identifiers+cbor-seq)
+ (내용-형식 지정: application/yang-identifiers+cbor-seq)
 29304
 
-RES: the 2.05 Content
- (Content-Format: the application/yang-instances+cbor-seq)
- the CBOR sequence of CBOR maps of SID, the instance-value
+RES: 2.05 내용
+ (내용-형식 지정: application/yang-instances+cbor-seq)
+ CBOR sequence of CBOR maps of SID, instance-value
 {_
- the 29304: the h'4E600DDE441AF320F35D89194FFD99FC'
+ 29304: h'4E600DDE441AF320F35D89194FFD99FC'
 }</pre>
 </div>
 </div>
 <div class="listingblock">
-<div class="title">예제 of how to <code>FETCH</code> <code>phys-address</code> leaf (SID 2044) the of port 1 from ietf-interfaces.yang</div>
+<div class="title">예제 of how to <code>FETCH</code> <code>phys-address</code> leaf (SID 2044) of port 1 from ietf-interfaces.yang</div>
 <div class="content">
 <pre>REQ: FETCH &lt;/c&gt;
- (Content-Format: the application/yang-identifiers+cbor-seq)
+ (내용-형식 지정: application/yang-identifiers+cbor-seq)
 [_ 2044, "1" ]
 
-RES: the 2.05 Content
- (Content-Format: the application/yang-instances+cbor-seq)
- the CBOR sequence of CBOR maps of SID, the instance-value
+RES: 2.05 내용
+ (내용-형식 지정: application/yang-instances+cbor-seq)
+ CBOR sequence of CBOR maps of SID, instance-value
 {_
- the 2044: "12-4C-AE-C0-BC-01"
+ 2044: "12-4C-AE-C0-BC-01"
 }</pre>
 </div>
 </div>
@@ -1187,33 +1187,33 @@ RES: the 2.05 Content
 <div class="title">예제 of how to <code>FETCH</code> two leaves above in a single operation</div>
 <div class="content">
 <pre>REQ: FETCH &lt;/c&gt;
- (Content-Format: the application/yang-identifiers+cbor-seq)
+ (내용-형식 지정: application/yang-identifiers+cbor-seq)
 29304,
 [_ 2044, "1" ]
 
-RES: the 2.05 Content
- (Content-Format: the application/yang-instances+cbor-seq)
- the CBOR sequence of CBOR maps of SID, the instance-value
+RES: 2.05 내용
+ (내용-형식 지정: application/yang-instances+cbor-seq)
+ CBOR sequence of CBOR maps of SID, instance-value
 {_
- the 29304: the h'4E600DDE441AF320F35D89194FFD99FC'
+ 29304: h'4E600DDE441AF320F35D89194FFD99FC'
 },
 {_
- the 2044: "12-4C-AE-C0-BC-01"
+ 2044: "12-4C-AE-C0-BC-01"
 }</pre>
 </div>
 </div>
 <div class="listingblock">
-<div class="title">예제 of an attempt to <code>FETCH</code> <code>phys-address</code> leaf (SID 2044) the of a non-existing port 100</div>
+<div class="title">예제 of an attempt to <code>FETCH</code> <code>phys-address</code> leaf (SID 2044) of a non-existing port 100</div>
 <div class="content">
 <pre>REQ: FETCH &lt;/c&gt;
- (Content-Format: the application/yang-identifiers+cbor-seq)
+ (내용-형식 지정: application/yang-identifiers+cbor-seq)
 [_ 2044, "100" ]
 
-RES: the 2.05 Content
- (Content-Format: the application/yang-instances+cbor-seq)
- the CBOR sequence of CBOR maps of SID, the instance-value
+RES: 2.05 내용
+ (내용-형식 지정: application/yang-instances+cbor-seq)
+ CBOR sequence of CBOR maps of SID, instance-value
 {_
- the 2044: the null
+ 2044: null
 }</pre>
 </div>
 </div>
@@ -1221,11 +1221,11 @@ RES: the 2.05 Content
 <div class="sect2">
 <h3 id="_ipatch"><a class="anchor" href="#_ipatch"></a>7.6. iPATCH</h3>
 <div class="paragraph">
-<p><code>iPATCH</code> is used to create, the replace, the and delete one or more instance-values, the which can be either a container,
-a list, the a leaf or a leaf-list.</p>
+<p><code>iPATCH</code> is used to create, replace, and delete one or more instance-values, which can be either a container,
+a list, a leaf or a leaf-list.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> operates on &lt;running&gt; the datastore.</p>
+<p><code>iPATCH</code> operates on &lt;running&gt; datastore.</p>
 </div>
 <div class="paragraph">
 <p>If instance in question has one or more lists as parents, then instance-identifier
@@ -1245,35 +1245,35 @@ to list or replaces existing instance in list.</p>
 </div>
 <div class="paragraph">
 <p>If instance in question is a list and instance value is a list, then new list replaces old list,
-i.e. the all old entries in list will be deleted.</p>
+i.e. all old entries in list will be deleted.</p>
 </div>
 <div class="listingblock">
 <div class="title">FORMAT:</div>
 <div class="content">
 <pre>REQ: iPATCH &lt;datastore resource&gt;
- (Content-Format: the application/yang-instances+cbor-seq)
- the CBOR sequence of CBOR maps of instance-identifier, the instance-value
+ (내용-형식 지정: application/yang-instances+cbor-seq)
+ CBOR sequence of CBOR maps of instance-identifier, instance-value
 
-RES: the 2.04 Changed</pre>
+RES: 2.04 변경d</pre>
 </div>
 </div>
 <div class="listingblock">
-<div class="title">예제 of how to use <code>iPATCH</code> to add a static entry into filtering database</div>
+<div class="title">예제 of how to use <code>iPATCH</code> add a static entry into filtering database</div>
 <div class="content">
 <pre>REQ: IPATCH &lt;/c&gt;
- (Content-Format: the application/yang-instances+cbor-seq)
+ (내용-형식 지정: application/yang-instances+cbor-seq)
 
 {_
  [_ 7083, "b0", "c0"]: {_
- the 2: the 0,
- the 1: "00-00-00-00-00-11",
- the 21: "42",
- the 3: the 0,
- the 4: [_ {_ 15: the 1}]
+ 2: 0,
+ 1: "00-00-00-00-00-11",
+ 21: "42",
+ 3: 0,
+ 4: [_ {_ 15: 1}]
  }
 }
 
-RES: the 2.04 Changed</pre>
+RES: 2.04 변경d</pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -1290,31 +1290,31 @@ This will add or replace instance value in list.
 </table>
 </div>
 <div class="listingblock">
-<div class="title">예제 of how to use <code>iPATCH</code> to replace filtering database with new static entries</div>
+<div class="title">예제 of how to use <code>iPATCH</code> replace filtering database with new static entries</div>
 <div class="content">
 <pre>REQ: IPATCH &lt;/c&gt;
- (Content-Format: the application/yang-instances+cbor-seq)
+ (내용-형식 지정: application/yang-instances+cbor-seq)
 
 {_
  [_ 7083, "b0", "c0"]: [_
  {_
- the 2: the 0,
- the 1: "00-00-00-00-00-11",
- the 21: "42",
- the 3: the 0,
- the 4: [_ {_ 15: the 1}]
+ 2: 0,
+ 1: "00-00-00-00-00-11",
+ 21: "42",
+ 3: 0,
+ 4: [_ {_ 15: 1}]
  },
  {_
- the 2: the 0,
- the 1: "00-00-00-00-00-22",
- the 21: "42",
- the 3: the 0,
- the 4: [_ {_ 15: the 2}]
+ 2: 0,
+ 1: "00-00-00-00-00-22",
+ 21: "42",
+ 3: 0,
+ 4: [_ {_ 15: 2}]
  }
  ]
 }
 
-RES: the 2.04 Changed</pre>
+RES: 2.04 변경d</pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -1331,16 +1331,16 @@ This will replace existing list with new list.
 </table>
 </div>
 <div class="listingblock">
-<div class="title">예제 of how to use <code>iPATCH</code> to delete a static entry from filtering database</div>
+<div class="title">예제 of how to use <code>iPATCH</code> delete a static entry from filtering database</div>
 <div class="content">
 <pre>REQ: IPATCH &lt;/c&gt;
- (Content-Format: the application/yang-instances+cbor-seq)
+ (내용-형식 지정: application/yang-instances+cbor-seq)
 
 {_
- [_ 7083, "b0", "c0", the 0, "42", "00-00-00-00-00-11"]: the null
+ [_ 7083, "b0", "c0", 0, "42", "00-00-00-00-00-11"]: null
 }
 
-RES: the 2.04 Changed</pre>
+RES: 2.04 변경d</pre>
 </div>
 </div>
 </div>

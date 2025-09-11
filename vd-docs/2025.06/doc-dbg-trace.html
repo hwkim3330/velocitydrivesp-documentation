@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Debug Trace :: VelocityDRIVE-SP Documentation</title>
+ <title>Debug Trace :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -294,63 +294,63 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
 <h1 class="page">Debug Trace</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document describes how to control and show trace output from VelocityDRIVE-SP.</p>
+<p>이 문서 describes how to control and show trace output from VelocityDRIVE-SP.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_the_tool"><a class="anchor" href="#_the_tool"></a>2. Tool</h2>
+<h2 id="_the_tool"><a class="anchor" href="#_the_tool"></a>2. 까지ol</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p> MUP1 client tool 'mup1ct' the is used to control trace.</p>
+<p> MUP1 client tool 'mup1ct' is used to control trace.</p>
 </div>
 <div class="paragraph">
 <p> command below is used to show help.
- the output only shows help for 'sysrq trace' the and 'listen' the commands.</p>
+ output only shows help for 'sysrq trace' and 'listen' commands.</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">$ mup1ct -h
- the mup1ct [options] the sysrq trace &lt;TRACE-SPECIFIER&gt;[,&lt;TRACE-SPECIFIER&gt;...]
- the This is used to set a trace level, the where &lt;TRACE-SPECIFIER&gt; the is defined as:
+ mup1ct [options] sysrq trace &lt;TRACE-SPECIFIER&gt;[,&lt;TRACE-SPECIFIER&gt;...]
+ This is used to set a trace level, where &lt;TRACE-SPECIFIER&gt; is defined as:
  &lt;MODULE&gt;:&lt;LEVEL&gt;
 
- the Where:
- &lt;MODULE&gt;: the Is name of a given module. the An "empty string" the may be used as an alias
- the for all modules.
- &lt;LEVEL&gt;: the Can be specified as one of: 'off', 'error', 'info', 'debug',
+ Where:
+ &lt;MODULE&gt;: Is name of a given module. An "empty string" may be used as an alias
+ for all modules.
+ &lt;LEVEL&gt;: Can be specified as one of: 'off', 'error', 'info', 'debug',
  'noise', 'get'.
- the here 'get' the is special as it will trigger given trace level
- the to be printed as a MUP1-Trace message.
- the All other will cause an update of trace level.
- the Default value is 'get'
- the If multiple trace-specifier are given, the then they will be evaluated in
- the sequence.
+ here 'get' is special as it will trigger given trace level
+ to be printed as a MUP1-Trace message.
+ 모두 other will cause an update of trace level.
+ 기본값 value is 'get'
+ If multiple trace-specifier are given, then they will be evaluated in
+ sequence.
 
- the 예제:
- the mup1ct -t sysrq trace : # the Print all trace levels
- the mup1ct -t sysrq trace :off # the Disable all traces
- the mup1ct -t sysrq trace port:info # the Set trace level in 'port' the to info level
+ 예제:
+ mup1ct -t sysrq trace : # 인쇄 all trace levels
+ mup1ct -t sysrq trace :off # 비활성화 all traces
+ mup1ct -t sysrq trace port:info # Set trace level in 'port' to info level
 
- the mup1ct [options] the listen
- the This command will not issue any requests, the but simply listen to UART line
- the and if used in combination with '-t' the then it shall print traces.
- the Notice default "waiting" ('-w') the time here is infinite.</code></pre>
+ mup1ct [options] listen
+ This command will not issue any requests, but simply listen to UART line
+ and if used in combination with '-t' then it shall print traces.
+ 아니오tice default "waiting" ('-w') time here is infinite.</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_port_polling_trace"><a class="anchor" href="#_port_polling_trace"></a>3. Port Polling Trace</h2>
+<h2 id="_port_polling_trace"><a class="anchor" href="#_port_polling_trace"></a>3. 포트 Polling Trace</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> 'sysrq trace' command can be used to show and enable debug trace for port module:</p>
@@ -358,50 +358,50 @@
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">$ mup1ct -d termhub://10.205.27.92:4113 -t sysrq trace port
-Module Level
+모듈 레벨
 -------- --------
- the port error
+ port error
 
-$ the mup1ct -d termhub://10.205.27.92:4113 -t sysrq trace port:debug</code></pre>
+$ mup1ct -d termhub://10.205.27.92:4113 -t sysrq trace port:debug</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> 'listen' command can be used to show trace output, the for 예제 for one second 사용하여 '-w' the option:</p>
+<p> 'listen' command can be used to show trace output, for 예제 for one second 사용하여 '-w' option:</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-shell hljs" data-lang="shell">$ mup1ct -d termhub://10.205.27.92:4113 -t -w 1 listen
 
-00:07:24-097202 port/debug 764 : the enter port 6 link_old 0 link 0 link_down 0
-00:07:24-131201 port/debug 764 : the enter port 7 link_old 0 link 0 link_down 0
-00:07:24-165202 port/debug 764 : the enter port 8 link_old 0 link 0 link_down 0
-00:07:24-199202 port/debug 764 : the enter port 9 link_old 0 link 0 link_down 0
-00:07:24-233203 port/debug 764 : the enter port 10 link_old 0 link 0 link_down 0
-00:07:24-267203 port/debug 764 : the enter port 11 link_old 0 link 0 link_down 0
-00:07:24-301203 port/debug 764 : the enter port 12 link_old 0 link 0 link_down 0
-00:07:24-335203 port/debug 764 : the enter port 13 link_old 0 link 0 link_down 0
-00:07:24-369203 port/debug 764 : the enter port 14 link_old 0 link 0 link_down 0
-00:07:24-403203 port/debug 764 : the enter port 15 link_old 0 link 0 link_down 0
-00:07:24-437203 port/debug 764 : the enter port 16 link_old 0 link 0 link_down 0
-00:07:24-471204 port/debug 764 : the enter port 17 link_old 0 link 0 link_down 0
-00:07:24-505203 port/debug 764 : the enter port 18 link_old 0 link 0 link_down 0
-00:07:24-539204 port/debug 764 : the enter port 19 link_old 0 link 0 link_down 0
-00:07:24-573204 port/debug 764 : the enter port 20 link_old 0 link 0 link_down 0
-00:07:24-607204 port/debug 764 : the enter port 21 link_old 0 link 0 link_down 0
-00:07:24-641204 port/debug 764 : the enter port 22 link_old 0 link 0 link_down 0
-00:07:24-675205 port/debug 764 : the enter port 23 link_old 0 link 0 link_down 0
-00:07:24-709144 port/debug 764 : the enter port 24 link_old 1 link 1 link_down 0
-00:07:24-743143 port/debug 764 : the enter port 25 link_old 1 link 1 link_down 0
-00:07:24-777144 port/debug 764 : the enter port 26 link_old 0 link 0 link_down 1
-00:07:24-811145 port/debug 764 : the enter port 27 link_old 0 link 0 link_down 1
-00:07:24-845206 port/debug 764 : the enter port 28 link_old 1 link 1 link_down 0
-00:07:24-879255 port/debug 764 : the enter port 0 link_old 1 link 1 link_down 0
-00:07:24-913255 port/debug 764 : the enter port 1 link_old 1 link 1 link_down 0
-00:07:24-947256 port/debug 764 : the enter port 2 link_old 1 link 1 link_down 0
-00:07:24-981256 port/debug 764 : the enter port 3 link_old 1 link 1 link_down 0
-00:07:25-015205 port/debug 764 : the enter port 4 link_old 0 link 0 link_down 0
-00:07:25-049205 port/debug 764 : the enter port 5 link_old 0 link 0 link_down 0
-End of listen</code></pre>
+00:07:24-097202 port/debug 764 : enter port 6 link_old 0 link 0 link_down 0
+00:07:24-131201 port/debug 764 : enter port 7 link_old 0 link 0 link_down 0
+00:07:24-165202 port/debug 764 : enter port 8 link_old 0 link 0 link_down 0
+00:07:24-199202 port/debug 764 : enter port 9 link_old 0 link 0 link_down 0
+00:07:24-233203 port/debug 764 : enter port 10 link_old 0 link 0 link_down 0
+00:07:24-267203 port/debug 764 : enter port 11 link_old 0 link 0 link_down 0
+00:07:24-301203 port/debug 764 : enter port 12 link_old 0 link 0 link_down 0
+00:07:24-335203 port/debug 764 : enter port 13 link_old 0 link 0 link_down 0
+00:07:24-369203 port/debug 764 : enter port 14 link_old 0 link 0 link_down 0
+00:07:24-403203 port/debug 764 : enter port 15 link_old 0 link 0 link_down 0
+00:07:24-437203 port/debug 764 : enter port 16 link_old 0 link 0 link_down 0
+00:07:24-471204 port/debug 764 : enter port 17 link_old 0 link 0 link_down 0
+00:07:24-505203 port/debug 764 : enter port 18 link_old 0 link 0 link_down 0
+00:07:24-539204 port/debug 764 : enter port 19 link_old 0 link 0 link_down 0
+00:07:24-573204 port/debug 764 : enter port 20 link_old 0 link 0 link_down 0
+00:07:24-607204 port/debug 764 : enter port 21 link_old 0 link 0 link_down 0
+00:07:24-641204 port/debug 764 : enter port 22 link_old 0 link 0 link_down 0
+00:07:24-675205 port/debug 764 : enter port 23 link_old 0 link 0 link_down 0
+00:07:24-709144 port/debug 764 : enter port 24 link_old 1 link 1 link_down 0
+00:07:24-743143 port/debug 764 : enter port 25 link_old 1 link 1 link_down 0
+00:07:24-777144 port/debug 764 : enter port 26 link_old 0 link 0 link_down 1
+00:07:24-811145 port/debug 764 : enter port 27 link_old 0 link 0 link_down 1
+00:07:24-845206 port/debug 764 : enter port 28 link_old 1 link 1 link_down 0
+00:07:24-879255 port/debug 764 : enter port 0 link_old 1 link 1 link_down 0
+00:07:24-913255 port/debug 764 : enter port 1 link_old 1 link 1 link_down 0
+00:07:24-947256 port/debug 764 : enter port 2 link_old 1 link 1 link_down 0
+00:07:24-981256 port/debug 764 : enter port 3 link_old 1 link 1 link_down 0
+00:07:25-015205 port/debug 764 : enter port 4 link_old 0 link 0 link_down 0
+00:07:25-049205 port/debug 764 : enter port 5 link_old 0 link 0 link_down 0
+끝 of listen</code></pre>
 </div>
 </div>
 </div>

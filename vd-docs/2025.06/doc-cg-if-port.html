@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Switch Interface Port :: VelocityDRIVE-SP Documentation</title>
+ <title>Switch 인터페이스 포트 :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,30 +295,30 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Switch Interface Port</h1>
+<h1 class="page">Switch 인터페이스 포트</h1>
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>Port interfaces are physical Ethernet ports of switch.</p>
+<p>포트 interfaces are physical Ethernet ports of switch.</p>
 </div>
 <div class="paragraph">
-<p> following examples operate on first port ('1') the of switch.</p>
+<p> following examples operate on first port ('1') of switch.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_port_구성"><a class="anchor" href="#_port_구성"></a>1. Port 구성</h2>
+<h2 id="_port_구성"><a class="anchor" href="#_port_구성"></a>1. 포트 구성</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_port_administrative_state"><a class="anchor" href="#_port_administrative_state"></a>1.1. Port Administrative State</h3>
+<h3 id="_port_administrative_state"><a class="anchor" href="#_port_administrative_state"></a>1.1. 포트 관리자istrative 상태</h3>
 <div class="paragraph">
 <p> administrative state can be used to force a port down.
-By default, the ports are enabled and become operational when connected to a compatible link partner.
- the administrative state is disabled 아래에 표시된 대로.</p>
+By default, ports are enabled and become operational when connected to a compatible link partner.
+ administrative state is disabled 아래에 표시된 대로.</p>
 </div>
 <div class="paragraph">
 <p>IPATCH request message:</p>
@@ -351,7 +351,7 @@ By default, the ports are enabled and become operational when connected to a com
 </div>
 </div>
 <div class="sect2">
-<h3 id="_port_speed"><a class="anchor" href="#_port_speed"></a>1.2. Port Speed</h3>
+<h3 id="_port_speed"><a class="anchor" href="#_port_speed"></a>1.2. 포트 속도</h3>
 <div class="paragraph">
 <p> 예제 below shows how to set port speed to 100 Mbps and disable auto-negotiation.</p>
 </div>
@@ -362,10 +362,10 @@ By default, the ports are enabled and become operational when connected to a com
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-ethernet-interface:ethernet/auto-negotiation/enable"
- : the false
+ : false
 
 - ? "/ietf-interfaces:interfaces/interface[name='1']/\
- the mchp-velocitysp-port:eth-port/config/speed"
+ mchp-velocitysp-port:eth-port/config/speed"
  : '0.1'</code></pre>
 </div>
 </div>
@@ -388,15 +388,15 @@ By default, the ports are enabled and become operational when connected to a com
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/mchp-velocitysp-port:eth-port/\
  config"
- : the max-frame-length: the 10240
- the duplex: the full
- the speed: '0.1'
- the phy-clock-role: the phy_clock_auto</code></pre>
+ : max-frame-length: 10240
+ duplex: full
+ speed: '0.1'
+ phy-clock-role: phy_clock_auto</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_port_maximum_frame_size"><a class="anchor" href="#_port_maximum_frame_size"></a>1.3. Port Maximum Frame Size</h3>
+<h3 id="_port_maximum_frame_size"><a class="anchor" href="#_port_maximum_frame_size"></a>1.3. 포트 최대 Frame 크기</h3>
 <div class="paragraph">
 <p> 예제 below shows how to set maximum frame size to standard Ethernet length.</p>
 </div>
@@ -407,17 +407,17 @@ By default, the ports are enabled and become operational when connected to a com
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  mchp-velocitysp-port:eth-port/config/max-frame-length"
- : the 1518</code></pre>
+ : 1518</code></pre>
 </div>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_port_status"><a class="anchor" href="#_port_status"></a>2. Port Status</h2>
+<h2 id="_port_status"><a class="anchor" href="#_port_status"></a>2. 포트 상태</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_port_link_status"><a class="anchor" href="#_port_link_status"></a>2.1. Port Link Status</h3>
+<h3 id="_port_link_status"><a class="anchor" href="#_port_link_status"></a>2.1. 포트 Link 상태</h3>
 <div class="paragraph">
 <p>Link status for a port is retrieved 아래에 표시된 대로.</p>
 </div>
@@ -440,7 +440,7 @@ By default, the ports are enabled and become operational when connected to a com
 </div>
 </div>
 <div class="sect2">
-<h3 id="_port_detailed_status"><a class="anchor" href="#_port_detailed_status"></a>2.2. Port Detailed Status</h3>
+<h3 id="_port_detailed_status"><a class="anchor" href="#_port_detailed_status"></a>2.2. 포트 Detailed 상태</h3>
 <div class="paragraph">
 <p>Detailed status for a port is retrieved 아래에 표시된 대로.</p>
 </div>
@@ -455,10 +455,10 @@ By default, the ports are enabled and become operational when connected to a com
  mchp-velocitysp-port:eth-port/status"
 
 - "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-ethernet-interface:ethernet/speed"
+ ieee802-ethernet-interface:ethernet/speed"
 
 - "/ietf-interfaces:interfaces/interface[name='1']/\
- the ieee802-ethernet-interface:ethernet/duplex"
+ ieee802-ethernet-interface:ethernet/duplex"
 
 - "/ietf-interfaces:interfaces/interface[name='1']/phys-address"</code></pre>
 </div>
@@ -473,33 +473,33 @@ By default, the ports are enabled and become operational when connected to a com
 
 
 - ? "/ietf-interfaces:interfaces/interface/mchp-velocitysp-port:eth-port/\
- the status"
- : the flow-control: the disabled
- the oper-info: the oper_speed_mgmt_based
+ status"
+ : flow-control: disabled
+ oper-info: oper_speed_mgmt_based
 
 
 - ? "/ietf-interfaces:interfaces/interface/ieee802-ethernet-interface:ethernet/\
- the speed"
+ speed"
  : '1.0'
 
 
 - ? "/ietf-interfaces:interfaces/interface/ieee802-ethernet-interface:ethernet/\
- the duplex"
- : the full
+ duplex"
+ : full
 
 
 - ? "/ietf-interfaces:interfaces/interface/phys-address"
- : the 00-11-22-33-44-01</code></pre>
+ : 00-11-22-33-44-01</code></pre>
 </div>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_port_counters"><a class="anchor" href="#_port_counters"></a>3. Port Counters</h2>
+<h2 id="_port_counters"><a class="anchor" href="#_port_counters"></a>3. 포트 개수ers</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Statistics counters are provided per switch port:</p>
+<p>통계 counters are provided per switch port:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -507,7 +507,7 @@ By default, the ports are enabled and become operational when connected to a com
 <p>RMON counters (RFC 2819)</p>
 </li>
 <li>
-<p>Interfaces group counters (RFC 2863)</p>
+<p>인터페이스s group counters (RFC 2863)</p>
 </li>
 <li>
 <p>Ethernet-like interface counters (RFC 3635)</p>
@@ -533,18 +533,18 @@ se frames have been received by port prior to accesses shown:</p>
 <div class="ulist">
 <ul>
 <li>
-<p>One frame with unicast DMAC and length 64</p>
+<p>켜기e frame with unicast DMAC and length 64</p>
 </li>
 <li>
-<p>One frame with multicast DMAC and length 128</p>
+<p>켜기e frame with multicast DMAC and length 128</p>
 </li>
 <li>
-<p>One frame with broadcast DMAC and length 256</p>
+<p>켜기e frame with broadcast DMAC and length 256</p>
 </li>
 </ul>
 </div>
 <div class="sect2">
-<h3 id="_rmon_frame_preemption_and_traffic_class_counters"><a class="anchor" href="#_rmon_frame_preemption_and_traffic_class_counters"></a>3.1. RMON, the Frame Preemption and traffic class counters</h3>
+<h3 id="_rmon_frame_preemption_and_traffic_class_counters"><a class="anchor" href="#_rmon_frame_preemption_and_traffic_class_counters"></a>3.1. RMON, Frame Preemption and traffic class counters</h3>
 <div class="paragraph">
 <p>RMON, Frame Preemption and traffic class counters are retrieved 아래에 표시된 대로.</p>
 </div>
@@ -564,60 +564,60 @@ se frames have been received by port prior to accesses shown:</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/mchp-velocitysp-port:eth-port/\
  statistics"
- : the rx-64-octets: '1'
- the rx-65-127-octets: '0'
- the rx-128-255-octets: '1'
- the rx-256-511-octets: '1'
- the rx-512-1023-octets: '0'
- the rx-1024-1518-octets: '0'
- the rx-1519-max-octets: '0'
- the rx-fragments: '0'
- the rx-jabbers: '0'
- the tx-64-octets: '0'
- the tx-65-127-octets: '0'
- the tx-128-255-octets: '0'
- the tx-256-511-octets: '0'
- the tx-512-1023-octets: '0'
- the tx-1024-1518-octets: '0'
- the tx-1519-max-octets: '0'
- the traffic-class:
- - the traffic-class: the 0
- the rx-packets: '3'
- the tx-packets: '0'
- - the traffic-class: the 1
- the rx-packets: '0'
- the tx-packets: '0'
- - the traffic-class: the 2
- the rx-packets: '0'
- the tx-packets: '0'
- - the traffic-class: the 3
- the rx-packets: '0'
- the tx-packets: '0'
- - the traffic-class: the 4
- the rx-packets: '0'
- the tx-packets: '0'
- - the traffic-class: the 5
- the rx-packets: '0'
- the tx-packets: '0'
- - the traffic-class: the 6
- the rx-packets: '0'
- the tx-packets: '0'
- - the traffic-class: the 7
- the rx-packets: '0'
- the tx-packets: '0'
- the rx-mm-fragments: '0'
- the rx-mm-asm-packets: '0'
- the rx-mm-asm-errors: '0'
- the rx-mm-smd-errors: '0'
- the tx-mm-fragments: '0'
- the tx-mm-holds: '0'</code></pre>
+ : rx-64-octets: '1'
+ rx-65-127-octets: '0'
+ rx-128-255-octets: '1'
+ rx-256-511-octets: '1'
+ rx-512-1023-octets: '0'
+ rx-1024-1518-octets: '0'
+ rx-1519-max-octets: '0'
+ rx-fragments: '0'
+ rx-jabbers: '0'
+ tx-64-octets: '0'
+ tx-65-127-octets: '0'
+ tx-128-255-octets: '0'
+ tx-256-511-octets: '0'
+ tx-512-1023-octets: '0'
+ tx-1024-1518-octets: '0'
+ tx-1519-max-octets: '0'
+ traffic-class:
+ - traffic-class: 0
+ rx-packets: '3'
+ tx-packets: '0'
+ - traffic-class: 1
+ rx-packets: '0'
+ tx-packets: '0'
+ - traffic-class: 2
+ rx-packets: '0'
+ tx-packets: '0'
+ - traffic-class: 3
+ rx-packets: '0'
+ tx-packets: '0'
+ - traffic-class: 4
+ rx-packets: '0'
+ tx-packets: '0'
+ - traffic-class: 5
+ rx-packets: '0'
+ tx-packets: '0'
+ - traffic-class: 6
+ rx-packets: '0'
+ tx-packets: '0'
+ - traffic-class: 7
+ rx-packets: '0'
+ tx-packets: '0'
+ rx-mm-fragments: '0'
+ rx-mm-asm-packets: '0'
+ rx-mm-asm-errors: '0'
+ rx-mm-smd-errors: '0'
+ tx-mm-fragments: '0'
+ tx-mm-holds: '0'</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_interface_group_counters"><a class="anchor" href="#_interface_group_counters"></a>3.2. Interface group counters</h3>
+<h3 id="_interface_group_counters"><a class="anchor" href="#_interface_group_counters"></a>3.2. 인터페이스 group counters</h3>
 <div class="paragraph">
-<p>Interface group counters are retrieved 아래에 표시된 대로.</p>
+<p>인터페이스 group counters are retrieved 아래에 표시된 대로.</p>
 </div>
 <div class="paragraph">
 <p>FETCH request message:</p>
@@ -634,18 +634,18 @@ se frames have been received by port prior to accesses shown:</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/statistics"
  : in-octets: '448'
- the in-unicast-pkts: '1'
- the in-broadcast-pkts: '1'
- the in-multicast-pkts: '1'
- the in-discards: the 0
- the in-errors: the 0
- the in-unknown-protos: the 0
- the out-octets: '0'
- the out-unicast-pkts: '0'
- the out-broadcast-pkts: '0'
- the out-multicast-pkts: '0'
- the out-discards: the 0
- the out-errors: the 0</code></pre>
+ in-unicast-pkts: '1'
+ in-broadcast-pkts: '1'
+ in-multicast-pkts: '1'
+ in-discards: 0
+ in-errors: 0
+ in-unknown-protos: 0
+ out-octets: '0'
+ out-unicast-pkts: '0'
+ out-broadcast-pkts: '0'
+ out-multicast-pkts: '0'
+ out-discards: 0
+ out-errors: 0</code></pre>
 </div>
 </div>
 </div>
@@ -670,15 +670,15 @@ se frames have been received by port prior to accesses shown:</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-ethernet-interface:ethernet/\
  statistics/frame"
- : the in-total-frames: '3'
- the in-error-fcs-frames: '0'
- the in-error-undersize-frames: '0'
- the in-error-oversize-frames: '0'
- the out-frames: '0'</code></pre>
+ : in-total-frames: '3'
+ in-error-fcs-frames: '0'
+ in-error-undersize-frames: '0'
+ in-error-oversize-frames: '0'
+ out-frames: '0'</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Pause frame counters are retrieved 아래에 표시된 대로:</p>
+<p>일시 정지 frame counters are retrieved 아래에 표시된 대로:</p>
 </div>
 <div class="paragraph">
 <p>FETCH request message:</p>
@@ -696,8 +696,8 @@ se frames have been received by port prior to accesses shown:</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-ethernet-interface:ethernet/\
  flow-control/pause/statistics"
- : the in-frames-pause: '0'
- the out-frames-pause: '0'</code></pre>
+ : in-frames-pause: '0'
+ out-frames-pause: '0'</code></pre>
 </div>
 </div>
 </div>
@@ -727,9 +727,9 @@ se frames have been received by port prior to accesses shown:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_clear_counters"><a class="anchor" href="#_clear_counters"></a>3.5. Clear counters</h3>
+<h3 id="_clear_counters"><a class="anchor" href="#_clear_counters"></a>3.5. 지우기 counters</h3>
 <div class="paragraph">
-<p>Counters for a port are cleared 아래에 표시된 대로.</p>
+<p>개수ers for a port are cleared 아래에 표시된 대로.</p>
 </div>
 <div class="paragraph">
 <p>POST request message:</p>

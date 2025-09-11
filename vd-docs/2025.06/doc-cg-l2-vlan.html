@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Virtual LAN 구성 Guide (VLAN) :: VelocityDRIVE-SP Documentation</title>
+ <title>Virtual LAN 구성 가이드 (VLAN) :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,35 +295,35 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Virtual LAN 구성 Guide (VLAN)</h1>
+<h1 class="page">Virtual LAN 구성 가이드 (VLAN)</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document describes VLAN-related 구성 and retrieval of status information.</p>
+<p>이 문서 describes VLAN-related 구성 and retrieval of status information.</p>
 </div>
 <div class="paragraph">
-<p>An Ethernet VLAN (Virtual Local Area Network) is a technology that allows segmentation of a physical network into
-multiple logical networks, the improving network performance, the enhancing security, the and simplifying management.</p>
+<p>An Ethernet VLAN (Virtual Local 영역 네트워크) is a technology that allows segmentation of a physical network into
+multiple logical networks, improving network performance, enhancing security, and simplifying management.</p>
 </div>
 <div class="sect2">
-<h3 id="_basic_concepts"><a class="anchor" href="#_basic_concepts"></a>1.1. Basic Concepts</h3>
+<h3 id="_basic_concepts"><a class="anchor" href="#_basic_concepts"></a>1.1. 기본 Concepts</h3>
 <div class="ulist">
 <ul>
 <li>
-<p>Segmentation: VLANs divide a single physical network into multiple logical networks.
-Each VLAN acts as a separate forwarding and learning domain, the separating frames from devices in 
+<p>세그먼트ation: VLANs divide a single physical network into multiple logical networks.
+Each VLAN acts as a separate forwarding and learning domain, separating frames from devices in 
 different VLANs.</p>
 </li>
 <li>
-<p>Tagging: VLANs use frame tagging (IEEE 802.1Q) the to identify which VLAN a particular Ethernet frame belongs to.</p>
+<p>태그ging: VLANs use frame tagging (IEEE 802.1Q) to identify which VLAN a particular Ethernet frame belongs to.</p>
 </li>
 <li>
-<p>VLAN ID: Each VLAN is assigned a unique identifier called a VLAN ID, the which ranges from 1 to 4094.</p>
+<p>VLAN ID: Each VLAN is assigned a unique identifier called a VLAN ID, which ranges from 1 to 4094.</p>
 </li>
 </ul>
 </div>
@@ -337,29 +337,29 @@ Frames in a VLAN can only be forwarded between member ports.</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Access Ports: se ports are assigned to a single VLAN and are typically used to connect end devices
+<p>액세스 포트s: se ports are assigned to a single VLAN and are typically used to connect end devices
 like computers and printers.<br></p>
 </li>
 <li>
-<p>Trunk Ports: se ports can carry traffic from multiple VLANs and are used to connect switches to each
-other. the Frame tagging is used to identify which VLAN traffic belongs to.</p>
+<p>Trunk 포트s: se ports can carry traffic from multiple VLANs and are used to connect switches to each
+other. Frame tagging is used to identify which VLAN traffic belongs to.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>Tagging behavior depends on type of port.</p>
+<p>태그ging behavior depends on type of port.</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Access Ports: When a frame ingresses port, the it is classified to VLAN ID associated with that port.
+<p>액세스 포트s: When a frame ingresses port, it is classified to VLAN ID associated with that port.
 Any tag in frame is preserved.
-When a frame egresses port, the a tag is NOT pushed with classified VLAN ID.</p>
+When a frame egresses port, a tag is NOT pushed with classified VLAN ID.</p>
 </li>
 <li>
-<p>Trunk Ports: When a frame ingresses port, the it is classified to VLAN ID based on VID in tag.
- the tag in frame is NOT preserved (popped).
-When a frame egresses port, the a tag is pushed with classified VLAN ID.</p>
+<p>Trunk 포트s: When a frame ingresses port, it is classified to VLAN ID based on VID in tag.
+ tag in frame is NOT preserved (popped).
+When a frame egresses port, a tag is pushed with classified VLAN ID.</p>
 </li>
 </ul>
 </div>
@@ -371,14 +371,14 @@ to ports that are part of that VLAN.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="vlan-custom-et"><a class="anchor" href="#vlan-custom-et"></a>2. Custom EtherType</h2>
+<h2 id="vlan-custom-et"><a class="anchor" href="#vlan-custom-et"></a>2. 사용자 지정 Ether타입</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p> switch can be configured with a Custom EtherType that can be recognized Tag EtherType on a Custom-Tag aware port.<br>
- port type has to be configured as <code>provider-custom-network-port</code> to be Custom-Tag aware.</p>
+<p> switch can be configured with a 사용자 지정 Ether타입 that can be recognized 태그 Ether타입 on a 사용자 지정-태그 aware port.<br>
+ port type has to be configured as <code>provider-custom-network-port</code> be 사용자 지정-태그 aware.</p>
 </div>
 <div class="paragraph">
-<p>In following, interface (port) the name '1' the is used.</p>
+<p>In following, interface (port) name '1' is used.</p>
 </div>
 <div class="paragraph">
 <p>Let&#8217;s see that port type is <code>d-bridge-port</code> (TAG un-aware) by default:</p>
@@ -399,11 +399,11 @@ to ports that are part of that VLAN.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  port-type"
- : the ieee802-dot1q-bridge:d-bridge-port</code></pre>
+ : ieee802-dot1q-bridge:d-bridge-port</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s see that switch Custom EtherType is 0x88A8 (S-TAG) by default:</p>
+<p>Let&#8217;s see that switch 사용자 지정 Ether타입 is 0x88A8 (S-TAG) by default:</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>
@@ -421,12 +421,12 @@ to ports that are part of that VLAN.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/\
  mchp-velocitysp-bridge:custom-ethertype"
- : the 88-A8</code></pre>
+ : 88-A8</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> following two requests will configure switch Custom EtherType to be 0x5555 and 
-port type as Custom-Tag aware on port '1':</p>
+<p> following two requests will configure switch 사용자 지정 Ether타입 to be 0x5555 and 
+port type as 사용자 지정-태그 aware on port '1':</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -435,7 +435,7 @@ port type as Custom-Tag aware on port '1':</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  mchp-velocitysp-bridge:custom-ethertype"
- : the 55-AA</code></pre>
+ : 55-AA</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -445,22 +445,22 @@ port type as Custom-Tag aware on port '1':</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/port-type"
- : the mchp-velocitysp-bridge:provider-custom-network-port</code></pre>
+ : mchp-velocitysp-bridge:provider-custom-network-port</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Now an ingress frame on port '1' with an outer Tag containing EtherType 0x5555 is considered a
-tagged frame and is classified to VLAN according to VID in Tag.
-On port '1' the egress, the a pushed Tag will contain EtherType 0x5555.</p>
+<p>아니오w an ingress frame on port '1' with an outer 태그 containing Ether타입 0x5555 is considered a
+tagged frame and is classified to VLAN according to VID in 태그.
+켜기 port '1' egress, a pushed 태그 will contain Ether타입 0x5555.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="vlan-dis-inner"><a class="anchor" href="#vlan-dis-inner"></a>3. Discard frames - the inner tag</h2>
+<h2 id="vlan-dis-inner"><a class="anchor" href="#vlan-dis-inner"></a>3. Discard frames - inner tag</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Ingress frames can be discarded based on inner (second) tag.
-By default, the there is no discard on inner tag enabled - the inner tag is considered as data.</p>
+By default, there is no discard on inner tag enabled - inner tag is considered as data.</p>
 </div>
 <div class="paragraph">
 <p>There are following possibilities:</p>
@@ -468,19 +468,19 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <div class="ulist">
 <ul>
 <li>
-<p>No Tag: Discard if there is no inner tag - the tag is required.</p>
+<p>아니오 태그: Discard if there is no inner tag - tag is required.</p>
 </li>
 <li>
-<p>Any Tag: Discard if there is any tag - the tag is not accepted.</p>
+<p>Any 태그: Discard if there is any tag - tag is not accepted.</p>
 </li>
 <li>
-<p>C-Tag: Discard if there is a C-Tag (EtherType 0x8100).</p>
+<p>C-태그: Discard if there is a C-태그 (Ether타입 0x8100).</p>
 </li>
 <li>
-<p>S-Tag: Discard if there is an S-Tag (EtherType 0x88A0).</p>
+<p>S-태그: Discard if there is an S-태그 (Ether타입 0x88A0).</p>
 </li>
 <li>
-<p>Custom Tag: Discard if there is a Custom-Tag (EtherType XXXX).</p>
+<p>사용자 지정 태그: Discard if there is a 사용자 지정-태그 (Ether타입 XXXX).</p>
 </li>
 </ul>
 </div>
@@ -494,7 +494,7 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:inner-tag-discard"</code></pre>
+ mchp-velocitysp-bridge:inner-tag-discard"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -517,12 +517,12 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:inner-tag-discard"
- : the any-tag</code></pre>
+ mchp-velocitysp-bridge:inner-tag-discard"
+ : any-tag</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Discard inner C-Tag:</p>
+<p>Discard inner C-태그:</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -531,12 +531,12 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:inner-tag-discard"
- : the c-tag</code></pre>
+ mchp-velocitysp-bridge:inner-tag-discard"
+ : c-tag</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s see that inner C-Tag discard is enabled:</p>
+<p>Let&#8217;s see that inner C-태그 discard is enabled:</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>
@@ -545,7 +545,7 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:inner-tag-discard"</code></pre>
+ mchp-velocitysp-bridge:inner-tag-discard"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -555,41 +555,41 @@ By default, the there is no discard on inner tag enabled - the inner tag is cons
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  mchp-velocitysp-bridge:inner-tag-discard"
- : the c-tag</code></pre>
+ : c-tag</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_use_case_how_to_set_up_a_vlan"><a class="anchor" href="#_use_case_how_to_set_up_a_vlan"></a>4. Use case - the how to set up a VLAN</h2>
+<h2 id="_use_case_how_to_set_up_a_vlan"><a class="anchor" href="#_use_case_how_to_set_up_a_vlan"></a>4. Use case - how to set up a VLAN</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>This use case will show an 예제 of how to set up VLANs in a network.<br></p>
 </div>
 <div class="paragraph">
-<p>Network view:<br>
-There are two switches (S1 and S2) each with two Access ports and a Trunk port
-connecting switch into a VLAN switched Network.</p>
+<p>네트워크 view:<br>
+There are two switches (S1 and S2) each with two 액세스 ports and a Trunk port
+connecting switch into a VLAN switched 네트워크.</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-ascii hljs" data-lang="ascii"> +--+ +--+
 +---+--+---------+--+---+
-| Port1 Port2 |
+| 포트1 포트2 |
 | (S1) |
-| the Port3 |
+| 포트3 |
 +----------+--+---------+
  +-++
  |
  +--------+--------+
- | the Network |
+ | 네트워크 |
  +--------+--------+
  |
  +-++
 +----------+--+---------+
-| the Port3 |
+| 포트3 |
 | (S2) |
-| the Port1 Port2 |
+| 포트1 포트2 |
 +---+--+---------+--+---+
  +--+ +--+</code></pre>
 </div>
@@ -608,52 +608,52 @@ In following, we only show 구성 of one switch (S1).
 </div>
 <div class="paragraph">
 <p>Two 중요 concepts:<br>
-On a TAG un-aware port, ingress frame (tagged or un-tagged) the is classified
+켜기 a TAG un-aware port, ingress frame (tagged or un-tagged) is classified
 to VLAN based on port default VID.<br>
-On a TAG aware port, ingress frame is classified to VLAN based on TAG VID.</p>
+켜기 a TAG aware port, ingress frame is classified to VLAN based on TAG VID.</p>
 </div>
 <div class="paragraph">
 <p> ports involved:<br>
-Access Port1: TAG un-aware, the any frames accepted. the Classified to VLAN10.<br>
-Access Port2: TAG un-aware, the any frames accepted. the Classified to VLAN20.<br>
-Trunk Port3: TAG aware and only C-Tagged frames accepted. the Classified to outer TAG VID.</p>
+액세스 포트1: TAG un-aware, any frames accepted. 클래스ified to VLAN10.<br>
+액세스 포트2: TAG un-aware, any frames accepted. 클래스ified to VLAN20.<br>
+Trunk 포트3: TAG aware and only C-태그ged frames accepted. 클래스ified to outer TAG VID.</p>
 </div>
 <div class="paragraph">
 <p> VLANs:<br>
-A VLAN10 is created with Port1 and Port3 as members.<br>
-A VLAN20 is created with Port2 and Port3 as members.</p>
+A VLAN10 is created with 포트1 and 포트3 as members.<br>
+A VLAN20 is created with 포트2 and 포트3 as members.</p>
 </div>
 <div class="paragraph">
 <p>In this 예제:<br>
-Frames on Port1 are un-tagged.<br>
-Frames on Port2 are tagged.<br>
-Frames on Port3 are tagged and double-tagged.</p>
+Frames on 포트1 are un-tagged.<br>
+Frames on 포트2 are tagged.<br>
+Frames on 포트3 are tagged and double-tagged.</p>
 </div>
 <div class="paragraph">
-<p>Forwarding:<br>
-Frames are forwarded between Port1 and Port3 on VLAN10.<br>
-Frames are forwarded between Port2 and Port3 on VLAN20.</p>
+<p>앞으로ing:<br>
+Frames are forwarded between 포트1 and 포트3 on VLAN10.<br>
+Frames are forwarded between 포트2 and 포트3 on VLAN20.</p>
 </div>
 <div class="paragraph">
-<p>Access direction:</p>
+<p>액세스 direction:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-ascii hljs" data-lang="ascii"> Access Ports:
- the Un-Tagged Tagged VID30
+<pre class="highlightjs highlight"><code class="language-ascii hljs" data-lang="ascii"> 액세스 포트s:
+ Un-태그ged 태그ged VID30
  | |
- the v v
+ v v
  +--+ +--+
  +---+--+---------+--+---+
- | the Port1 Port2 |
- | the pvid 10 pvid 20 |
+ | 포트1 포트2 |
+ | pvid 10 pvid 20 |
  | (S1) |
- | the Port3 |
+ | 포트3 |
  +----------+--+---------+
  +--+
-Tagged VID10 | | the Double-Tagged VID20 + the VID30
- the v v
- the Trunk Port:</code></pre>
+태그ged VID10 | | 배정밀도-태그ged VID20 + VID30
+ v v
+ Trunk 포트:</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -661,27 +661,27 @@ Tagged VID10 | | the Double-Tagged VID20 + the VID30
 </div>
 <div class="listingblock">
 <div class="content">
-<pre> Access Ports:
- the Un-Tagged Tagged VID30
+<pre> 액세스 포트s:
+ Un-태그ged 태그ged VID30
  ^ ^
  | |
  +--+ +--+
  +---+--+---------+--+---+
- | the Port1 Port2 |
- | the pvid 10 pvid 20 |
+ | 포트1 포트2 |
+ | pvid 10 pvid 20 |
  | (S1) |
- | the Port3 |
+ | 포트3 |
  +----------+--+---------+
  +--+
  ^ ^
-Tagged VID10 | | the Double-Tagged VID20 + the VID30
- the Trunk Port:</pre>
+태그ged VID10 | | 배정밀도-태그ged VID20 + VID30
+ Trunk 포트:</pre>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_delete_vlan_1"><a class="anchor" href="#_delete_vlan_1"></a>4.1. Delete VLAN 1</h3>
+<h3 id="_delete_vlan_1"><a class="anchor" href="#_delete_vlan_1"></a>4.1. 삭제 VLAN 1</h3>
 <div class="paragraph">
-<p>Delete default VLAN 1 to avoid any conflicts.</p>
+<p>삭제 default VLAN 1 to avoid any conflicts.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -690,7 +690,7 @@ Tagged VID10 | | the Double-Tagged VID20 + the VID30
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/\
- the vlan-registration-entry[database-id='0'][vids='1']"
+ vlan-registration-entry[database-id='0'][vids='1']"
  :</code></pre>
 </div>
 </div>
@@ -702,11 +702,11 @@ Tagged VID10 | | the Double-Tagged VID20 + the VID30
 classified based on TAG content but based on PVID.<br>
 If <code>port-type</code> is <code>c-vlan-bridge-port</code>, port is C-TAG aware.<br>
 If <code>port-type</code> is <code>provider-network-port</code>, port is S-TAG aware.
-If <code>port-type</code> is <code>provider-custom-network-port</code>, port is Custom-TAG aware.</p>
+If <code>port-type</code> is <code>provider-custom-network-port</code>, port is 사용자 지정-TAG aware.</p>
 </div>
 <div class="paragraph">
-<p> interface (port) the name '1' the and '2' the by default have correct <code>port-type</code> meaning TAG un-aware.<br>
- interface (port) the name '3' the must have <code>port-type</code> as <code>c-vlan-bridge-port</code> meaning C-TAG aware.</p>
+<p> interface (port) name '1' and '2' by default have correct <code>port-type</code> meaning TAG un-aware.<br>
+ interface (port) name '3' must have <code>port-type</code> as <code>c-vlan-bridge-port</code> meaning C-TAG aware.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -715,7 +715,7 @@ If <code>port-type</code> is <code>provider-custom-network-port</code>, port is 
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='3']/\
  ieee802-dot1q-bridge:bridge-port/port-type"
- : the ieee802-dot1q-bridge:c-vlan-bridge-port</code></pre>
+ : ieee802-dot1q-bridge:c-vlan-bridge-port</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -737,7 +737,7 @@ If <code>port-type</code> is <code>provider-custom-network-port</code>, port is 
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  port-type"
- : the ieee802-dot1q-bridge:c-vlan-bridge-port</code></pre>
+ : ieee802-dot1q-bridge:c-vlan-bridge-port</code></pre>
 </div>
 </div>
 </div>
@@ -749,8 +749,8 @@ If <code>acceptable-frame</code> type is set to <code>admit-only-VLAN-tagged-fra
 If <code>acceptable-frame</code> type is set to <code>admit-only-untagged-and-priority-tagged</code>, only un-tagged and priority-tagged frames are admitted.</p>
 </div>
 <div class="paragraph">
-<p> interface (port) the name '1' the and '2' the is TAG un-aware so this has no relevance.<br>
- interface (port) the name '3' the must have <code>acceptable-frame</code> as <code>admit-only-VLAN-tagged-frames</code>.</p>
+<p> interface (port) name '1' and '2' is TAG un-aware so this has no relevance.<br>
+ interface (port) name '3' must have <code>acceptable-frame</code> as <code>admit-only-VLAN-tagged-frames</code>.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -759,7 +759,7 @@ If <code>acceptable-frame</code> type is set to <code>admit-only-untagged-and-pr
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='3']/\
  ieee802-dot1q-bridge:bridge-port/acceptable-frame"
- : the admit-only-VLAN-tagged-frames</code></pre>
+ : admit-only-VLAN-tagged-frames</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -781,18 +781,18 @@ If <code>acceptable-frame</code> type is set to <code>admit-only-untagged-and-pr
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  acceptable-frame"
- : the admit-only-VLAN-tagged-frames</code></pre>
+ : admit-only-VLAN-tagged-frames</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_enable_ingress_filtering"><a class="anchor" href="#_enable_ingress_filtering"></a>4.4. Enable Ingress filtering.</h3>
+<h3 id="_enable_ingress_filtering"><a class="anchor" href="#_enable_ingress_filtering"></a>4.4. 활성화 Ingress filtering.</h3>
 <div class="paragraph">
 <p>Ingress filtering means that an ingress frame classified to a VID is only forwarded if port is a member of that VID.<br>
-By default, Ingress Filtering is disabled.</p>
+By default, Ingress 필터ing is disabled.</p>
 </div>
 <div class="paragraph">
-<p> interface (port) the name '3' the must have Ingress Filtering enabled.</p>
+<p> interface (port) name '3' must have Ingress 필터ing enabled.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -801,11 +801,11 @@ By default, Ingress Filtering is disabled.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='3']/\
  ieee802-dot1q-bridge:bridge-port/enable-ingress-filtering"
- : the true</code></pre>
+ : true</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s confirm that Ingress Filtering is indeed enabled:</p>
+<p>Let&#8217;s confirm that Ingress 필터ing is indeed enabled:</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>
@@ -823,7 +823,7 @@ By default, Ingress Filtering is disabled.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  enable-ingress-filtering"
- : the true</code></pre>
+ : true</code></pre>
 </div>
 </div>
 </div>
@@ -833,7 +833,7 @@ By default, Ingress Filtering is disabled.</p>
 <p>By default, pvid is 1.</p>
 </div>
 <div class="paragraph">
-<p> interface (port) the name '1' the must have PVID 10 in order to classify untagged frames to VLAN10.</p>
+<p> interface (port) name '1' must have PVID 10 in order to classify untagged frames to VLAN10.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -842,11 +842,11 @@ By default, Ingress Filtering is disabled.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/pvid"
- : the 10</code></pre>
+ : 10</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> interface (port) the name '2' the must have PVID 20 in order to classify untagged frames to VLAN20.</p>
+<p> interface (port) name '2' must have PVID 20 in order to classify untagged frames to VLAN20.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -855,7 +855,7 @@ By default, Ingress Filtering is disabled.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='2']/\
  ieee802-dot1q-bridge:bridge-port/pvid"
- : the 20</code></pre>
+ : 20</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -877,15 +877,15 @@ By default, Ingress Filtering is disabled.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  pvid"
- : the 10</code></pre>
+ : 10</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_the_vlans"><a class="anchor" href="#_add_the_vlans"></a>4.6. Add VLANs.</h3>
+<h3 id="_add_the_vlans"><a class="anchor" href="#_add_the_vlans"></a>4.6. 추가 VLANs.</h3>
 <div class="paragraph">
-<p>VLAN10 must have interface (port) name '1' the and name '3' the as members.<br>
-Port1 must be an <code>untagged</code> port and Port3 must be a <code>tagged</code> port.</p>
+<p>VLAN10 must have interface (port) name '1' and name '3' as members.<br>
+포트1 must be an <code>untagged</code> port and 포트3 must be a <code>tagged</code> port.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -894,21 +894,21 @@ Port1 must be an <code>untagged</code> port and Port3 must be a <code>tagged</co
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/vlan-registration-entry"
- : the database-id: the 0
- the vids: '10'
- the entry-type: the static
- the port-map:
- - the port-ref: the 1
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 3
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged</code></pre>
+ : database-id: 0
+ vids: '10'
+ entry-type: static
+ port-map:
+ - port-ref: 1
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 3
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>VLAN20 must have interface (port) name '2' the and name '3' the as members.<br>
-Port2 must be an <code>untagged</code> port and Port3 must be a <code>tagged</code> port.</p>
+<p>VLAN20 must have interface (port) name '2' and name '3' as members.<br>
+포트2 must be an <code>untagged</code> port and 포트3 must be a <code>tagged</code> port.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -917,16 +917,16 @@ Port2 must be an <code>untagged</code> port and Port3 must be a <code>tagged</co
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/vlan-registration-entry"
- : the database-id: the 0
- the vids: '20'
- the entry-type: the static
- the port-map:
- - the port-ref: the 2
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 3
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged</code></pre>
+ : database-id: 0
+ vids: '20'
+ entry-type: static
+ port-map:
+ - port-ref: 2
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 3
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -948,26 +948,26 @@ Port2 must be an <code>untagged</code> port and Port3 must be a <code>tagged</co
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  vlan-registration-entry"
- : - the database-id: the 0
- the vids: '10'
- the entry-type: the static
- the port-map:
- - the port-ref: the 1
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 3
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged
- - the database-id: the 0
- the vids: '20'
- the entry-type: the static
- the port-map:
- - the port-ref: the 2
- the static-vlan-registration-entries:
- the vlan-transmitted: the untagged
- - the port-ref: the 3
- the static-vlan-registration-entries:
- the vlan-transmitted: the tagged</code></pre>
+ : - database-id: 0
+ vids: '10'
+ entry-type: static
+ port-map:
+ - port-ref: 1
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 3
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged
+ - database-id: 0
+ vids: '20'
+ entry-type: static
+ port-map:
+ - port-ref: 2
+ static-vlan-registration-entries:
+ vlan-transmitted: untagged
+ - port-ref: 3
+ static-vlan-registration-entries:
+ vlan-transmitted: tagged</code></pre>
 </div>
 </div>
 </div>

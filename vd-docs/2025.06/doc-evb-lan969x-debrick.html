@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>LAN969x Flashing and Debrick Instruction :: VelocityDRIVE-SP Documentation</title>
+ <title>LAN969x 깜빡이는 중 and Debrick 지시 :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,21 +295,21 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">LAN969x Flashing and Debrick Instruction</h1>
+<h1 class="page">LAN969x 깜빡이는 중 and Debrick 지시</h1>
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
 <p>If VelocityDRIVE-SP is not capable of 부팅 on a given board, then it may be
-necessary to follow "de-brick" the procedure where NOR flash is erased
-and programmed with a new image. the This can be done in a few different ways; the this
+necessary to follow "de-brick" procedure where NOR flash is erased
+and programmed with a new image. This can be done in a few different ways; this
 page will describe simplest method.</p>
 </div>
 <div class="paragraph">
-<p>Before starting, make sure all of following 사전 요구사항 are met:</p>
+<p>이전 starting, make sure all of following 사전 요구사항 are met:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -320,14 +320,14 @@ page will describe simplest method.</p>
 <p>A USB-UART connection to a PC</p>
 </li>
 <li>
-<p>A browser with serial port support (Edge or Chrome)</p>
+<p>A browser with serial port support (가장자리 or Chrome)</p>
 </li>
 <li>
 <p>A firmware image 파일 to be installed (see <a href="doc-sw-packets.html" class="xref page">SW Binary Packets</a> for
 download instructions)</p>
 </li>
 <li>
-<p>Access to DIP switches</p>
+<p>액세스 to DIP switches</p>
 </li>
 </ul>
 </div>
@@ -338,7 +338,7 @@ download instructions)</p>
 <div class="sectionbody">
 <div class="paragraph">
 <p> LAN969x SoC contains a ROM monitor which can be used to download a new
-image over UART, the and then write it to NOR flash. the advantage of this
+image over UART, and then write it to NOR flash. advantage of this
 method is that it is simple to follow and does not require any special tools.</p>
 </div>
 <div class="paragraph">
@@ -347,8 +347,8 @@ method is that it is simple to follow and does not require any special tools.</p
 <div class="sect2">
 <h3 id="_prepare_the_board"><a class="anchor" href="#_prepare_the_board"></a>1.1. Prepare Board</h3>
 <div class="paragraph">
-<p>Toggle Boot-Mode DIP switch into position <code>1011 (0xb)</code> to select 
-high-speed monitor mode. the position of DIP switch is shown here ( the red
+<p>까지ggle 부팅-모드 DIP switch into position <code>1011 (0xb)</code> select 
+high-speed monitor mode. position of DIP switch is shown here ( red
 dots are added to picture to make it easier to see):</p>
 </div>
 <div class="imageblock">
@@ -357,13 +357,13 @@ dots are added to picture to make it easier to see):</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Once DIP setting is done, reset or power on board.</p>
+<p>켜기ce DIP setting is done, reset or power on board.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_open_fwu_html"><a class="anchor" href="#_open_fwu_html"></a>1.2. Open FWU.html</h3>
+<h3 id="_open_fwu_html"><a class="anchor" href="#_open_fwu_html"></a>1.2. 열기 FWU.html</h3>
 <div class="paragraph">
-<p>To communicate with board, <a href="https://github.com/microchip-ung/arm-trusted-firmware/releases/download/v2.8.17-mchp1/fwu-lan969x_a0-release.html">fwu-lan969x_a0-release.html</a>
+<p>까지 communicate with board, <a href="https://github.com/microchip-ung/arm-trusted-firmware/releases/download/v2.8.17-mchp1/fwu-lan969x_a0-release.html">fwu-lan969x_a0-release.html</a>
 tool is used.</p>
 </div>
 <div class="olist arabic">
@@ -372,7 +372,7 @@ tool is used.</p>
 <p>Follow link to save 파일 to your PC.</p>
 </li>
 <li>
-<p>Make sure to open downloaded HTML 파일 in either Chrome or Edge</p>
+<p>메이크 sure to open downloaded HTML 파일 in either Chrome or 가장자리</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
@@ -412,16 +412,16 @@ which may open UART.
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Start by selecting baud rate, and set this to 921600 baud per second.</p>
+<p>시작 by selecting baud rate, and set this to 921600 baud per second.</p>
 </li>
 <li>
-<p>n select "Connect device"</p>
+<p>n select "연결 device"</p>
 </li>
 </ol>
 </div>
 <div class="paragraph">
-<p>When selecting "Connect device" you should see a pop-up asking which UART device to
-use. the This should look like image below:</p>
+<p>When selecting "연결 device" you should see a pop-up asking which UART device to
+use. This should look like image below:</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -429,18 +429,18 @@ use. the This should look like image below:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Select one with "MCP2200" in its name, the and hit connect.</p>
+<p>선택 one with "MCP2200" in its name, and hit connect.</p>
 </div>
 <div class="paragraph">
 <p>At this point, fwu tool is initialized and is ready for usage.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_download_and_bl2u"><a class="anchor" href="#_download_and_bl2u"></a>1.3. Download and BL2u</h3>
+<h3 id="_download_and_bl2u"><a class="anchor" href="#_download_and_bl2u"></a>1.3. 다운로드 and BL2u</h3>
 <div class="paragraph">
 <p> BL2u image is a second-stage image including code needed to program 
-NOR flash. the This image is embedded in HTML page; the you just need to hit 
-"Download BL2u" the button 아래에 표시된 대로:</p>
+NOR flash. This image is embedded in HTML page; you just need to hit 
+"다운로드 BL2u" button 아래에 표시된 대로:</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -449,9 +449,9 @@ NOR flash. the This image is embedded in HTML page; the you just need to hit
 </div>
 </div>
 <div class="sect2">
-<h3 id="_programming_the_flash_image"><a class="anchor" href="#_programming_the_flash_image"></a>1.4. Programming Flash Image</h3>
+<h3 id="_programming_the_flash_image"><a class="anchor" href="#_programming_the_flash_image"></a>1.4. 프로그램ming Flash 이미지</h3>
 <div class="paragraph">
-<p>Once BL2u image in previous step is fully downloaded and loaded, UI will
+<p>켜기ce BL2u image in previous step is fully downloaded and loaded, UI will
 change a bit and should look like screenshot below:</p>
 </div>
 <div class="imageblock">
@@ -494,7 +494,7 @@ firmware and 구성 on board will be lost.
 </div>
 </li>
 <li>
-<p>Click "Incremental Write Image".</p>
+<p>Click "Incremental 쓰기 이미지".</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
@@ -514,7 +514,7 @@ chunks and written.</p>
 <i class="fa icon-important" title="중요"></i>
 </td>
 <td class="content">
-Once it has completed, make sure to close HTML browser/tab as this is 
+켜기ce it has completed, make sure to close HTML browser/tab as this is 
 only way to disconnect UART.
 </td>
 </tr>
@@ -522,10 +522,10 @@ only way to disconnect UART.
 </div>
 </div>
 <div class="sect2">
-<h3 id="_booting_newly_programmed_image"><a class="anchor" href="#_booting_newly_programmed_image"></a>1.5. 부팅 Newly Programmed Image</h3>
+<h3 id="_booting_newly_programmed_image"><a class="anchor" href="#_booting_newly_programmed_image"></a>1.5. 부팅 새로 만들기ly 프로그램med 이미지</h3>
 <div class="paragraph">
 <p>Finally, change boot-mode DIP switch back to: <code>0100 (0x4)</code> or <code>0001 (0x1)</code>
-to boot from newly programmed NOR flash. Settings shown here:</p>
+to boot from newly programmed NOR flash. 설정 shown here:</p>
 </div>
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
@@ -535,7 +535,7 @@ to boot from newly programmed NOR flash. Settings shown here:</p>
 </colgroup>
 <thead>
 <tr>
-<th class="tableblock halign-left valign-top">Strap Value</th>
+<th class="tableblock halign-left valign-top">Strap 값</th>
 <th class="tableblock halign-left valign-top">DIP-Setting</th>
 <th class="tableblock halign-left valign-top">LAN969x (A0)</th>
 </tr>
@@ -549,9 +549,9 @@ to boot from newly programmed NOR flash. Settings shown here:</p>
 </div>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
-<p><strong>Default development boot mode for VelocityDRIVE-SP</strong><br>
+<p><strong>기본값 development boot mode for VelocityDRIVE-SP</strong><br>
 부팅 from SPI-NOR 25MHz mode <code>1-1-1</code><br>
-BootROM traces activated on FlexCOM-0 in UART mode <code>115200 1N8</code>.</p>
+부팅ROM traces activated on FlexCOM-0 in UART mode <code>115200 1N8</code>.</p>
 </div></div></td>
 </tr>
 <tr>
@@ -562,9 +562,9 @@ BootROM traces activated on FlexCOM-0 in UART mode <code>115200 1N8</code>.</p>
 </div>
 </div></div></td>
 <td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
-<p><strong>Default boot mode for VelocityDRIVE-SP</strong><br>
+<p><strong>기본값 boot mode for VelocityDRIVE-SP</strong><br>
 부팅 from SPI-NOR 25MHz mode <code>1-1-1</code><br>
-BootROM traces disabled.<br>
+부팅ROM traces disabled.<br>
 VelocityDRIVE uses FlexCOM-0 in UART mode <code>115200 1N8</code>.<br></p>
 </div></div></td>
 </tr>

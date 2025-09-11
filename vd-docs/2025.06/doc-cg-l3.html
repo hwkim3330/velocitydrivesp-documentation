@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Switch L3 Forwarding (routing) :: VelocityDRIVE-SP Documentation</title>
+ <title>Switch L3 앞으로ing (routing) :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -294,16 +294,16 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Switch L3 Forwarding (routing)</h1>
+<h1 class="page">Switch L3 앞으로ing (routing)</h1>
 <div class="sect1">
-<h2 id="_l3_introduction"><a class="anchor" href="#_l3_introduction"></a>1. L3 Introduction</h2>
+<h2 id="_l3_introduction"><a class="anchor" href="#_l3_introduction"></a>1. L3 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Routing can be used for connectivity between IP nodes in different subnets.</p>
+<p>라우팅 중 can be used for connectivity between IP nodes in different subnets.</p>
 </div>
 <div class="paragraph">
 <p> VelocitySP routing solution is based on VLANs as shown in 예제 below.</p>
@@ -323,10 +323,10 @@
 </div>
 <div class="literalblock">
 <div class="content">
-<pre>+----+ 1.0.0.2/8 1.0.0.1/8 +----+ the 2.0.0.1/8 2.0.0.2/8 +----+
-| | | | | | the 4.4.0.0/16
-| the H1 +--------VID 1---------+ the R1 +---------VID 2---------+ the R2 |---&gt; the 3.3.0.0/16
-| | | | | | the 0.0.0.0/0
+<pre>+----+ 1.0.0.2/8 1.0.0.1/8 +----+ 2.0.0.1/8 2.0.0.2/8 +----+
+| | | | | | 4.4.0.0/16
+| H1 +--------VID 1---------+ R1 +---------VID 2---------+ R2 |---&gt; 3.3.0.0/16
+| | | | | | 0.0.0.0/0
 +----+ +----+ +----+</pre>
 </div>
 </div>
@@ -336,7 +336,7 @@
 </div>
 </div>
 <div class="sect1">
-<h2 id="_l3_interface_구성"><a class="anchor" href="#_l3_interface_구성"></a>2. L3 Interface 구성</h2>
+<h2 id="_l3_interface_구성"><a class="anchor" href="#_l3_interface_구성"></a>2. L3 인터페이스 구성</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> L3 interfaces of R1 are configured 아래에 표시된 대로:</p>
@@ -357,33 +357,33 @@
 <div id="cg-ipatch-req-l3-intf" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface"
- : name: the L3V1
- the type: the iana-if-type:l3ipvlan
+ : name: L3V1
+ type: iana-if-type:l3ipvlan
 
 
 - ? "/ietf-interfaces:interfaces/interface[name='L3V1']/ietf-ip:ipv4/address"
- : the ip: the 1.0.0.1
- the prefix-length: the 8
+ : ip: 1.0.0.1
+ prefix-length: 8
 
 
 - ? "/ietf-interfaces:interfaces/interface[name='L3V1']/ietf-ip:ipv4/\
- the forwarding"
- : the true
+ forwarding"
+ : true
 
 
 - ? "/ietf-interfaces:interfaces/interface"
- : the name: the L3V2
- the type: the iana-if-type:l3ipvlan
+ : name: L3V2
+ type: iana-if-type:l3ipvlan
 
 
 - ? "/ietf-interfaces:interfaces/interface[name='L3V2']/ietf-ip:ipv4/address"
- : the ip: the 2.0.0.1
- the prefix-length: the 8
+ : ip: 2.0.0.1
+ prefix-length: 8
 
 
 - ? "/ietf-interfaces:interfaces/interface[name='L3V2']/ietf-ip:ipv4/\
- the forwarding"
- : the true</code></pre>
+ forwarding"
+ : true</code></pre>
 </div>
 </div>
 </div>
@@ -397,13 +397,13 @@
 <div class="ulist">
 <ul>
 <li>
-<p>Network 4.4.0.0/16 via 2.0.0.2.</p>
+<p>네트워크 4.4.0.0/16 via 2.0.0.2.</p>
 </li>
 <li>
-<p>Network 3.3.0.0/16 via 2.0.0.2.</p>
+<p>네트워크 3.3.0.0/16 via 2.0.0.2.</p>
 </li>
 <li>
-<p>Network 0.0.0.0/0 via 2.0.0.2 (default route).</p>
+<p>네트워크 0.0.0.0/0 via 2.0.0.2 (default route).</p>
 </li>
 </ul>
 </div>
@@ -414,32 +414,32 @@
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-routing:routing/control-plane-protocols/\
  control-plane-protocol[type='ietf-routing:static'][name='0']/\
- the static-routes/ietf-ipv4-unicast-routing:ipv4/route"
- : the destination-prefix: the 4.4.0.0/16
- the next-hop:
- the next-hop-address: the 2.0.0.2
+ static-routes/ietf-ipv4-unicast-routing:ipv4/route"
+ : destination-prefix: 4.4.0.0/16
+ next-hop:
+ next-hop-address: 2.0.0.2
 
 
 - ? "/ietf-routing:routing/control-plane-protocols/\
- the control-plane-protocol[type='ietf-routing:static'][name='0']/\
- the static-routes/ietf-ipv4-unicast-routing:ipv4/route"
- : the destination-prefix: the 3.3.0.0/16
- the next-hop:
- the next-hop-address: the 2.0.0.2
+ control-plane-protocol[type='ietf-routing:static'][name='0']/\
+ static-routes/ietf-ipv4-unicast-routing:ipv4/route"
+ : destination-prefix: 3.3.0.0/16
+ next-hop:
+ next-hop-address: 2.0.0.2
 
 
 - ? "/ietf-routing:routing/control-plane-protocols/\
- the control-plane-protocol[type='ietf-routing:static'][name='0']/\
- the static-routes/ietf-ipv4-unicast-routing:ipv4/route"
- : the destination-prefix: the 0.0.0.0/0
- the next-hop:
- the next-hop-address: the 2.0.0.2</code></pre>
+ control-plane-protocol[type='ietf-routing:static'][name='0']/\
+ static-routes/ietf-ipv4-unicast-routing:ipv4/route"
+ : destination-prefix: 0.0.0.0/0
+ next-hop:
+ next-hop-address: 2.0.0.2</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_routing_table"><a class="anchor" href="#_routing_table"></a>4. Routing Table</h2>
+<h2 id="_routing_table"><a class="anchor" href="#_routing_table"></a>4. 라우팅 중 테이블</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> routing table of R1 is retrieved 아래에 표시된 대로.</p>
@@ -481,46 +481,46 @@
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-routing:routing/ribs/rib/routes/route"
  : - next-hop:
- the outgoing-interface: the L3V2
- the ietf-ipv4-unicast-routing:next-hop-address: the 2.0.0.2
- the source-protocol: the ietf-routing:static
- the active:
+ outgoing-interface: L3V2
+ ietf-ipv4-unicast-routing:next-hop-address: 2.0.0.2
+ source-protocol: ietf-routing:static
+ active:
  -
- the ietf-ipv4-unicast-routing:destination-prefix: the 0.0.0.0/0
- - the next-hop:
- the outgoing-interface: the L3V1
- the ietf-ipv4-unicast-routing:next-hop-address: the 0.0.0.0
- the source-protocol: the ietf-routing:direct
- the active:
+ ietf-ipv4-unicast-routing:destination-prefix: 0.0.0.0/0
+ - next-hop:
+ outgoing-interface: L3V1
+ ietf-ipv4-unicast-routing:next-hop-address: 0.0.0.0
+ source-protocol: ietf-routing:direct
+ active:
  -
- the ietf-ipv4-unicast-routing:destination-prefix: the 1.0.0.0/8
- - the next-hop:
- the outgoing-interface: the L3V2
- the ietf-ipv4-unicast-routing:next-hop-address: the 0.0.0.0
- the source-protocol: the ietf-routing:direct
- the active:
+ ietf-ipv4-unicast-routing:destination-prefix: 1.0.0.0/8
+ - next-hop:
+ outgoing-interface: L3V2
+ ietf-ipv4-unicast-routing:next-hop-address: 0.0.0.0
+ source-protocol: ietf-routing:direct
+ active:
  -
- the ietf-ipv4-unicast-routing:destination-prefix: the 2.0.0.0/8
- - the next-hop:
- the outgoing-interface: the L3V2
- the ietf-ipv4-unicast-routing:next-hop-address: the 2.0.0.2
- the source-protocol: the ietf-routing:static
- the active:
+ ietf-ipv4-unicast-routing:destination-prefix: 2.0.0.0/8
+ - next-hop:
+ outgoing-interface: L3V2
+ ietf-ipv4-unicast-routing:next-hop-address: 2.0.0.2
+ source-protocol: ietf-routing:static
+ active:
  -
- the ietf-ipv4-unicast-routing:destination-prefix: the 3.3.0.0/16
- - the next-hop:
- the outgoing-interface: the L3V2
- the ietf-ipv4-unicast-routing:next-hop-address: the 2.0.0.2
- the source-protocol: the ietf-routing:static
- the active:
+ ietf-ipv4-unicast-routing:destination-prefix: 3.3.0.0/16
+ - next-hop:
+ outgoing-interface: L3V2
+ ietf-ipv4-unicast-routing:next-hop-address: 2.0.0.2
+ source-protocol: ietf-routing:static
+ active:
  -
- the ietf-ipv4-unicast-routing:destination-prefix: the 4.4.0.0/16</code></pre>
+ ietf-ipv4-unicast-routing:destination-prefix: 4.4.0.0/16</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_arp_table"><a class="anchor" href="#_arp_table"></a>5. ARP Table</h2>
+<h2 id="_arp_table"><a class="anchor" href="#_arp_table"></a>5. ARP 테이블</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> ARP table of R1 is retrieved for each L3 interface 아래에 표시된 대로:</p>
@@ -551,19 +551,19 @@
 <div id="cg-fetch-res-l3-arp" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ietf-ip:ipv4/neighbor"
- : - ip: the 1.0.0.2
- the link-layer-address: the 00-00-00-00-00-12
+ : - ip: 1.0.0.2
+ link-layer-address: 00-00-00-00-00-12
 
 
 - ? "/ietf-interfaces:interfaces/interface/ietf-ip:ipv4/neighbor"
- : - the ip: the 2.0.0.2
- the link-layer-address: the 00-00-00-00-00-22</code></pre>
+ : - ip: 2.0.0.2
+ link-layer-address: 00-00-00-00-00-22</code></pre>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_l3_interface_counters"><a class="anchor" href="#_l3_interface_counters"></a>6. L3 Interface Counters</h2>
+<h2 id="_l3_interface_counters"><a class="anchor" href="#_l3_interface_counters"></a>6. L3 인터페이스 개수ers</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p> L3 interface counters of R1 are retrieved 아래에 표시된 대로.</p>
@@ -580,7 +580,7 @@
  mchp-velocitysp-ip:statistics"
 
 - "/ietf-interfaces:interfaces/interface[name='L3V2']/ietf-ip:ipv4/\
- the mchp-velocitysp-ip:statistics"</code></pre>
+ mchp-velocitysp-ip:statistics"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -590,34 +590,34 @@
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ietf-ip:ipv4/\
  mchp-velocitysp-ip:statistics"
- : the rx-total: '10'
- the rx-octets: '460'
- the rx-hdr-errors: '0'
- the rx-addr-errors: '0'
- the rx-forwards: '10'
- the rx-no-routes: '0'
- the rx-unknown-protos: '0'
- the rx-delivers: '0'
- the tx-requests: '0'
- the tx-forwards: '0'
- the tx-total: '0'
- the tx-octets: '0'
+ : rx-total: '10'
+ rx-octets: '460'
+ rx-hdr-errors: '0'
+ rx-addr-errors: '0'
+ rx-forwards: '10'
+ rx-no-routes: '0'
+ rx-unknown-protos: '0'
+ rx-delivers: '0'
+ tx-requests: '0'
+ tx-forwards: '0'
+ tx-total: '0'
+ tx-octets: '0'
 
 
 - ? "/ietf-interfaces:interfaces/interface/ietf-ip:ipv4/\
- the mchp-velocitysp-ip:statistics"
- : the rx-total: '0'
- the rx-octets: '0'
- the rx-hdr-errors: '0'
- the rx-addr-errors: '0'
- the rx-forwards: '0'
- the rx-no-routes: '0'
- the rx-unknown-protos: '0'
- the rx-delivers: '0'
- the tx-requests: '0'
- the tx-forwards: '10'
- the tx-total: '10'
- the tx-octets: '460'</code></pre>
+ mchp-velocitysp-ip:statistics"
+ : rx-total: '0'
+ rx-octets: '0'
+ rx-hdr-errors: '0'
+ rx-addr-errors: '0'
+ rx-forwards: '0'
+ rx-no-routes: '0'
+ rx-unknown-protos: '0'
+ rx-delivers: '0'
+ tx-requests: '0'
+ tx-forwards: '10'
+ tx-total: '10'
+ tx-octets: '460'</code></pre>
 </div>
 </div>
 </div>

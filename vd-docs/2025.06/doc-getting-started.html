@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -293,7 +293,7 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
@@ -301,7 +301,7 @@
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document will help new 사용자s get started 사용하여 support tool to
+<p>이 문서 will help new 사용자s get started 사용하여 support tool to
 interact with an EVB running VelocityDRIVE-SP.</p>
 </div>
 <div class="admonitionblock important">
@@ -314,8 +314,8 @@ interact with an EVB running VelocityDRIVE-SP.</p>
 이 섹션에서 다루는 도구들은 커맨드라인 도구입니다, running in
 a Linux environment (WSL 또는 VirtualBox를 사용하는 경우 Windows에서 실행할 수 있습니다).
 Microchip also offers a Windows GUI tool which can be used to interact with
-switches running VelocityDRIVE-SP. the Many 사용자s may find it easier to get started
-사용하여 GUI tools. the 이 도구에 액세스하려면, the contact your sales or support
+switches running VelocityDRIVE-SP. Many 사용자s may find it easier to get started
+사용하여 GUI tools. 이 도구에 액세스하려면, contact your sales or support
 representatives from Microchip and ask for VelocityDRIVE-CT.
 </td>
 </tr>
@@ -328,7 +328,7 @@ representatives from Microchip and ask for VelocityDRIVE-CT.
 <i class="fa icon-important" title="중요"></i>
 </td>
 <td class="content">
-Users who decide to use VelocityDRIVE-CT instead of command-line
+사용자s who decide to use VelocityDRIVE-CT instead of command-line
 tools described here can still benefit from reading 
 <a href="doc-cg.html" class="xref page">구성 가이드</a>.
 </td>
@@ -363,7 +363,7 @@ tools described here can still benefit from reading
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
-<p>네이티브 Linux PC, Linux 설치를 호스팅하는 VirtualBox, the 또는 WSL</p>
+<p>네이티브 Linux PC, Linux 설치를 호스팅하는 VirtualBox, 또는 WSL</p>
 </li>
 <li>
 <p>루트 액세스가 필요한 특정 도구들을 설치해야 합니다</p>
@@ -383,9 +383,9 @@ tools described here can still benefit from reading
 <div class="sectionbody">
 <div class="paragraph">
 <p>새로운 평가 보드를 시작하려면, it is a good idea to start by
-confirming basic UART connectivity. the 이를 위해, the add power to board and
-connect USB console to host PC, the and open UART 사용하여 a terminal
-emulation program like minicom, the picocom, the putty, the or teraterm.</p>
+confirming basic UART connectivity. 이를 위해, add power to board and
+connect USB console to host PC, and open UART 사용하여 a terminal
+emulation program like minicom, picocom, putty, or teraterm.</p>
 </div>
 <div class="paragraph">
 <p>UART/직렬 설정은 다음과 같이 구성해야 합니다:</p>
@@ -409,9 +409,9 @@ emulation program like minicom, the picocom, the putty, the or teraterm.</p>
 </div>
 <div class="paragraph">
 <p> VelocityDRIVE-SP firmware 부팅 시 한 번만 알림 프레임을 output합니다,
-그 후에는, the it will remain silent until a request is received or a trace
-message is issued. the To see if VelocityDRIVE-SP is loaded on board and capable of
-running, the it is easiest to hit reset button while your terminal emulation
+그 후에는, it will remain silent until a request is received or a trace
+message is issued. 까지 see if VelocityDRIVE-SP is loaded on board and capable of
+running, it is easiest to hit reset button while your terminal emulation
 application of choice is still running.</p>
 </div>
 <div class="paragraph">
@@ -424,9 +424,9 @@ application of choice is still running.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>처음에는 이상해 보이지만, 이는 예상되는 것입니다. the console is not used to
-implement a traditional human-friendly CLI, the but rather a machine interface
-called MUP1, the 클라이언트 소프트웨어가 장치와 통신할 수 있도록 합니다. the reference:
+<p>처음에는 이상해 보이지만, 이는 예상되는 것입니다. console is not used to
+implement a traditional human-friendly CLI, but rather a machine interface
+called MUP1, 클라이언트 소프트웨어가 장치와 통신할 수 있도록 합니다. reference:
  <a href="doc-tech-mup1.html" class="xref page">mup1</a> technology document if full set of
 details is of interest.</p>
 </div>
@@ -445,8 +445,8 @@ along with MUP1 settings.</p>
 determine if DUT is still there.</p>
 </div>
 <div class="paragraph">
-<p>이를 위해 다음을 붙여넣으세요 <code>&gt;p&lt;&lt;8553</code> message in console, the and watch out for
- the ping response which should look like this:</p>
+<p>이를 위해 다음을 붙여넣으세요 <code>&gt;p&lt;&lt;8553</code> message in console, and watch out for
+ ping response which should look like this:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -455,7 +455,7 @@ determine if DUT is still there.</p>
 </div>
 <div class="paragraph">
 <p>Beyond this, it is practically impossible to use MUP1 interface along with a
-classical terminal emulator. the following part of getting started guide
+classical terminal emulator. following part of getting started guide
 will provide instructions to get started with tools called <code>mup1cc</code> and
 <code>mup1ct</code> 이는 MUP1을 지원하는 클라이언트 애플리케이션입니다.</p>
 </div>
@@ -486,9 +486,9 @@ guidance:</p>
 <div class="sect3">
 <h4 id="_ttyacm0_is_not_there_andor_is_silent"><a class="anchor" href="#_ttyacm0_is_not_there_andor_is_silent"></a>1.1.1. ttyACM0이 존재하지 않거나 조용합니다</h4>
 <div class="paragraph">
-<p>여러 가지가 이러한 동작을 일으킬 수 있습니다. 하지만 이를 디버그하려면, the it is useful to
+<p>여러 가지가 이러한 동작을 일으킬 수 있습니다. 하지만 이를 디버그하려면, it is useful to
 have a basic understanding of how most of evaluation boards are designed with
-regards to USB console interface. the 이는 here에 설명되어 있습니다:</p>
+regards to USB console interface. 이는 here에 설명되어 있습니다:</p>
 </div>
 <div class="imageblock">
 <div class="content">
@@ -497,15 +497,15 @@ regards to USB console interface. the 이는 here에 설명되어 있습니다:<
 </div>
 <div class="paragraph">
 <p>그림에서 보는 바와 같이, USB-2-UART converter is a separate component on 
-board. the This means that USB device will not appear if cable is not
+board. This means that USB device will not appear if cable is not
 properly connected.</p>
 </div>
 <div class="paragraph">
-<p>USB-to-UART 변환기가 USB로 전원을 공급받는다는 것도 주목할 가치가 있습니다. On
-some (smaller) the boards, the USB is powering entire board, the and others need an
-external power supply. the But UART-LED(s) the can show activity even if board
-requires external power. the This is because USB-2-UART converter is a USB
-powered device, the and switch-core may not be that.</p>
+<p>USB-to-UART 변환기가 USB로 전원을 공급받는다는 것도 주목할 가치가 있습니다. 켜기
+some (smaller) boards, USB is powering entire board, and others need an
+external power supply. But UART-LED(s) can show activity even if board
+requires external power. This is because USB-2-UART converter is a USB
+powered device, and switch-core may not be that.</p>
 </div>
 <div class="paragraph">
 <p>이 정보를 바탕으로 잘못될 수 있는 몇 가지를 확인해보겠습니다.</p>
@@ -513,40 +513,40 @@ powered device, the and switch-core may not be that.</p>
 <div class="sect4">
 <h5 id="_power_issues"><a class="anchor" href="#_power_issues"></a>1.1.1.1. 전원 문제</h5>
 <div class="paragraph">
-<p> USB 케이블이 PC와 보드에 연결되어야 합니다, the and LED with 
+<p> USB 케이블이 PC와 보드에 연결되어야 합니다, and LED with 
 power-label on EVB must be on.</p>
 </div>
 <div class="paragraph">
 <p>그렇지 않은 경우, check if board needs external power in addition to
- the USB power driving UART converter.</p>
+ USB power driving UART converter.</p>
 </div>
 </div>
 <div class="sect4">
 <h5 id="_unexpected_console_activity"><a class="anchor" href="#_unexpected_console_activity"></a>1.1.1.2. 예상치 못한 콘솔 활동</h5>
 <div class="paragraph">
 <p>대부분의 평가 보드는 특정 소프트웨어 패키지를 지원합니다, and it could
-be that board has been prepared with a different software package. the 이 경우, 
-보드가 VelocityDRIVE-SP 대신 UBoot으로 부팅될 수 있습니다.</p>
+be that board has been prepared with a different software package. 이 경우, 
+보드가 VelocityDRIVE-SP 대신 U부팅으로 부팅될 수 있습니다.</p>
 </div>
 <div class="paragraph">
 <p>먼저 확인해야 할 것은 DIP 스위치로 제어되는 부트 미디어입니다. DIP
-switch must be configured to boot from NOR. the 두 <code>LAN966x</code> and <code>LAN969x</code>
+switch must be configured to boot from NOR. 두 <code>LAN966x</code> and <code>LAN969x</code>
 families of chips must have DIP switches controlling power set as follows to
 boot from NOR:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre> NOR with 부트로더 추적 | the NOR without 부트로더 추적
+<pre> NOR with 부트로더 추적 | NOR without 부트로더 추적
 ------------------------------------+-----------------------------
-VCORE0: the ON | the OFF
-VCORE1: the OFF | the OFF
-VCORE2: the OFF | the ON
-VCORE3: the OFF | the OFF</pre>
+VCORE0: ON | OFF
+VCORE1: OFF | OFF
+VCORE2: OFF | ON
+VCORE3: OFF | OFF</pre>
 </div>
 </div>
 <div class="paragraph">
-<p>추적으로 시작하는 것이 권장됩니다, 작동이 확인되면, the change to
- the setting without bootloader traces.</p>
+<p>추적으로 시작하는 것이 권장됩니다, 작동이 확인되면, change to
+ setting without bootloader traces.</p>
 </div>
 <div class="paragraph">
 <p> following image shows how to set DIP switches to boot from NOR with
@@ -571,24 +571,24 @@ traces:</p>
 </div>
 <div class="paragraph">
 <p>스트래핑이 올바르게 설정되었고/또는 보드가 여전히 부팅되지 않는 경우 (fatal
-error from bootrom) 또는 UBoot으로 부팅, the then it is necessary to follow
- the de-brick procedure described in EVB section. the LAN969x de-brick
-procedure can be found <a href="doc-evb-lan969x-debrick.html" class="xref page">here</a>. To follow this
-procedure, the 보드에 프로그램할 펌웨어 이미지가 필요합니다. the If
-you do not have this, the Microchip 담당자에게 연락하여 받으세요.</p>
+error from bootrom) 또는 U부팅으로 부팅, then it is necessary to follow
+ de-brick procedure described in EVB section. LAN969x de-brick
+procedure can be found <a href="doc-evb-lan969x-debrick.html" class="xref page">here</a>. 까지 follow this
+procedure, 보드에 프로그램할 펌웨어 이미지가 필요합니다. If
+you do not have this, Microchip 담당자에게 연락하여 받으세요.</p>
 </div>
 </div>
 <div class="sect4">
 <h5 id="_device_naming"><a class="anchor" href="#_device_naming"></a>1.1.1.3. 장치 명명</h5>
 <div class="paragraph">
 <p>USB 직렬 장치는 다른 이름으로 불릴 수 있습니다. Different Linux
-distributions use different naming conventions for devices, the and if multiple
-serial devices are connected, the 일반적으로 시퀀스 번호가 증가합니다
-(예: the 다음과 같이 불릴 수 있습니다 <code>ttyACM1</code>).</p>
+distributions use different naming conventions for devices, and if multiple
+serial devices are connected, 일반적으로 시퀀스 번호가 증가합니다
+(예: 다음과 같이 불릴 수 있습니다 <code>ttyACM1</code>).</p>
 </div>
 <div class="paragraph">
 <p>이름을 확인하려면, 커널 로그를 확인하는 것이 가장 쉽습니다 (requires root
-access) the 장치를 연결하는 동안. the 다음은 따라야 할 절차입니다:</p>
+access) 장치를 연결하는 동안. 다음은 따라야 할 절차입니다:</p>
 </div>
 <div class="olist arabic">
 <ol class="arabic">
@@ -609,13 +609,13 @@ access) the 장치를 연결하는 동안. the 다음은 따라야 할 절차입
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ sudo dmesg -w
-[2355481.783627] the usb 1-10: the new full-speed USB device number 102 사용하여 xhci_hcd
-[2355481.930538] the usb 1-10: the New USB device found, idVendor=04d8, idProduct=00dd, bcdDevice= the 1.00
-[2355481.930546] the usb 1-10: the New USB device strings: Mfr=1, Product=2, SerialNumber=0
-[2355481.930549] the usb 1-10: the Product: the MCP2221 USB-I2C/UART Combo
-[2355481.930551] the usb 1-10: the Manufacturer: the Microchip Technology Inc.
-[2355481.934864] the cdc_acm 1-10:1.0: the ttyACM0: the USB ACM device
-[2355481.936096] the mcp2221 0003:04D8:00DD.0053: the USB HID v1.11 Device [Microchip Technology Inc. the MCP2221 USB-I2C/UART Combo] the on usb-0000:00:14.0-10/input2</code></pre>
+[2355481.783627] usb 1-10: new full-speed USB device number 102 사용하여 xhci_hcd
+[2355481.930538] usb 1-10: 새로 만들기 USB device found, idVendor=04d8, id곱=00dd, bcd장치= 1.00
+[2355481.930546] usb 1-10: 새로 만들기 USB device strings: Mfr=1, 곱=2, Serial숫자=0
+[2355481.930549] usb 1-10: 곱: MCP2221 USB-I2C/UART Combo
+[2355481.930551] usb 1-10: 제조r: Microchip Technology Inc.
+[2355481.934864] cdc_acm 1-10:1.0: ttyACM0: USB ACM device
+[2355481.936096] mcp2221 0003:04D8:00DD.0053: USB HID v1.11 장치 [Microchip Technology Inc. MCP2221 USB-I2C/UART Combo] on usb-0000:00:14.0-10/input2</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -629,16 +629,16 @@ connected board can be accessed at <code>/dev/ttyACM0</code>.</p>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ # 장치 연결 해제
-$ the ls /dev &gt; /tmp/before
-$ # the 장치 연결
-$ the ls /dev &gt; /tmp/after
-$ the diff /tmp/before /tmp/after # the 변경된 사항 확인
+$ ls /dev &gt; /tmp/before
+$ # 장치 연결
+$ ls /dev &gt; /tmp/after
+$ diff /tmp/before /tmp/after # 변경된 사항 확인
 20a21
-&gt; the gpiochip1
+&gt; gpiochip1
 37a39
-&gt; the i2c-3
+&gt; i2c-3
 151a154
-&gt; the ttyACM0</code></pre>
+&gt; ttyACM0</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -653,17 +653,17 @@ and/또는 사용 중인 Linux 머신에 필요한 드라이버가 있는지 확
 </td>
 <td class="content">
 일부 배포판은 모든 커널 드라이버를 모듈로 설치합니다. If system
-has been updated, the and a new kernel has been installed, the and system has not
-been rebooted, the then it is likely modules belonging to running kernel have
-been deleted, the and cannot be loaded. the 이 경우 일부 <code>dmesg</code> messages are seen,
-but no device is attached. the To fix this, the remember to reboot system after kernel
+has been updated, and a new kernel has been installed, and system has not
+been rebooted, then it is likely modules belonging to running kernel have
+been deleted, and cannot be loaded. 이 경우 일부 <code>dmesg</code> messages are seen,
+but no device is attached. 까지 fix this, remember to reboot system after kernel
 updates.
 </td>
 </tr>
 </table>
 </div>
 <div class="paragraph">
-<p>다음 모든 예제에서는 다음을 사용합니다 <code>/dev/ttyACM0</code>. Make sure to use 
+<p>다음 모든 예제에서는 다음을 사용합니다 <code>/dev/ttyACM0</code>. 메이크 sure to use 
 correct name on your system.</p>
 </div>
 </div>
@@ -680,14 +680,14 @@ of your current 사용자:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ ls -la /dev/ttyACM0 # the 직렬 포트 권한 확인
-crw-rw---- the 1 root uucp 166, the 0 Jan 29 14:10 /dev/ttyACM0
-$ the id # the 현재 사용자의 자격 증명 확인
+<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ ls -la /dev/ttyACM0 # 직렬 포트 권한 확인
+crw-rw---- 1 root uucp 166, 0 Jan 29 14:10 /dev/ttyACM0
+$ id # 현재 사용자의 자격 증명 확인
 uid=1000(사용자) gid=1000(사용자) groups=1000(사용자),5(tty),100(사용자s),971(docker),986(uucp)</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>여기서 직렬 포트는 다음이 소유합니다 <code>root</code> 사용자 및 <code>uucp</code> 그룹이므로 액세스가 작동해야 합니다. the Access
+<p>여기서 직렬 포트는 다음이 소유합니다 <code>root</code> 사용자 및 <code>uucp</code> 그룹이므로 액세스가 작동해야 합니다. 액세스
 should work as current 사용자 is a member of <code>uucp</code> 그룹이므로 액세스가 작동해야 합니다.</p>
 </div>
 <div class="paragraph">
@@ -697,8 +697,8 @@ everybody access:</p>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ sudo chmod a+rw /dev/ttyACM0
-$ the ls -la /dev/ttyACM0
-crw-rw-rw- the 1 root uucp 166, the 0 Jan 29 14:10 /dev/ttyACM0</code></pre>
+$ ls -la /dev/ttyACM0
+crw-rw-rw- 1 root uucp 166, 0 Jan 29 14:10 /dev/ttyACM0</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -719,13 +719,13 @@ crw-rw-rw- the 1 root uucp 166, the 0 Jan 29 14:10 /dev/ttyACM0</code></pre>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ git clone https://github.com/microchip-ung/velocitydrivesp-support
-$ the cd velocitydrivesp-support</code></pre>
+$ cd velocitydrivesp-support</code></pre>
 </div>
 </div>
 <div class="paragraph">
 <p> easiest and recommended way to use tools just cloned is to run them
 through a small script called <code>dr</code> which will simply start a docker container,
-다음을 실행 requested command, the and then stop docker container again.</p>
+다음을 실행 requested command, and then stop docker container again.</p>
 </div>
 <div class="admonitionblock tip">
 <table>
@@ -734,10 +734,10 @@ through a small script called <code>dr</code> which will simply start a docker c
 <i class="fa icon-tip" title="팁"></i>
 </td>
 <td class="content">
-어떤 이유로든 <code>dr</code> and docker, the then it is
-still possible to use scripts in this 저장소. the But majority of 
-scripts are written in Ruby and have various dependencies. the To prepare a PC to
-run these examples without docker, the then use <code>dockerfile</code>
+어떤 이유로든 <code>dr</code> and docker, then it is
+still possible to use scripts in this 저장소. But majority of 
+scripts are written in Ruby and have various dependencies. 까지 prepare a PC to
+run these examples without docker, then use <code>dockerfile</code>
 <a href="https://github.com/microchip-ung/velocitydrivesp-support/blob/main/support/docker/support.Dockerfile">here</a>
 설치된 패키지 목록을 확인하세요.
 </td>
@@ -751,7 +751,7 @@ readme 파일 <a href="https://github.com/microchip-ung/docker-run/tree/main">he
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ sudo curl -o /usr/local/bin/dr https://raw.github사용자content.com/microchip-ung/docker-run/refs/heads/main/dr
-$ the sudo chmod +x /usr/local/bin/dr</code></pre>
+$ sudo chmod +x /usr/local/bin/dr</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -765,18 +765,18 @@ $ the sudo chmod +x /usr/local/bin/dr</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>이것은 (비어있을 수 있는) 이미지 목록을 output해야 합니다. the If it does so, the skip 
-rest of this session. the 어떤 종류의 오류라도 보인다면 계속하세요.</p>
+<p>이것은 (비어있을 수 있는) 이미지 목록을 output해야 합니다. If it does so, skip 
+rest of this session. 어떤 종류의 오류라도 보인다면 계속하세요.</p>
 </div>
 <div class="paragraph">
 <p> 다음 단계는 Fedora 40 워크스테이션에서 docker를 설치하는 방법을 보여줍니다:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console"># On Fedora 41
-$ the sudo dnf install docker-cli docker-ce containerd
-# the On Fedora 40
-$ the sudo dnf install moby-engine containerd</code></pre>
+<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console"># 켜기 Fedora 41
+$ sudo dnf install docker-cli docker-ce containerd
+# 켜기 Fedora 40
+$ sudo dnf install moby-engine containerd</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -815,9 +815,9 @@ properly before continuing.</p>
 <div class="sect2">
 <h3 id="_first_use_of_dr"><a class="anchor" href="#_first_use_of_dr"></a>2.2. 첫 번째 사용 <code>dr</code></h3>
 <div class="paragraph">
-<p>이제 docker가 설치되고 작동하므로 다음을 사용할 준비가 되었습니다 <code>dr</code> for 
+<p>이제 docker가 설치되고 작동하므로 다음을 사용할 준비가 되었습니다 <code>dr</code> 
 first time. <code>dr</code> 스크립트는 다음이라는 파일을 찾습니다 <code>.docker.env</code> and if 
-configured docker image is not downloaded, the it will start by downloading it. the Let&#8217;s
+configured docker image is not downloaded, it will start by downloading it. Let&#8217;s
 invoke a simple command to check this:</p>
 </div>
 <div class="listingblock">
@@ -827,12 +827,12 @@ invoke a simple command to check this:</p>
 </div>
 <div class="paragraph">
 <p>If running for first time, then you will see some docker output downloading
- the image. the Depending on network speed, the this will take from a few minutes to hours
-to complete. the Once download has completed, the then <code>ls</code> command will run and
- the content of folder should be listed.</p>
+ image. Depending on network speed, this will take from a few minutes to hours
+to complete. 켜기ce download has completed, then <code>ls</code> command will run and
+ content of folder should be listed.</p>
 </div>
 <div class="paragraph">
-<p>사용할 때 <code>dr</code> comm그 후에는, the docker image will be cached, the and
+<p>사용할 때 <code>dr</code> comm그 후에는, docker image will be cached, and
 it should only take a second or two to bring up docker image where 
 command is invoked.</p>
 </div>
@@ -843,9 +843,9 @@ command is invoked.</p>
 <i class="fa icon-tip" title="팁"></i>
 </td>
 <td class="content">
-다음을 실행하는 것이 가능합니다 <code>dr bash</code> to open a long-lived interactive bash
-shell within docker image. the This can be faster if 사용하여 a small PC where it
-takes a long time to spin up an image, the or if 사용하여 a std-in/out/err
+다음을 실행하는 것이 가능합니다 <code>dr bash</code> open a long-lived interactive bash
+shell within docker image. This can be faster if 사용하여 a small PC where it
+takes a long time to spin up an image, or if 사용하여 a std-in/out/err
 redirection which can also be conf사용하여 when 사용하여 <code>dr</code> command.
 </td>
 </tr>
@@ -858,12 +858,12 @@ redirection which can also be conf사용하여 when 사용하여 <code>dr</code>
 <h2 id="_basic_management_사용하여_coreconf_over_mup1"><a class="anchor" href="#_basic_management_사용하여_coreconf_over_mup1"></a>3. MUP1을 통한 CORECONF를 사용한 기본 관리</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>With docker fully configured, and a board confirmed to run VelocityDRIVE-SP, the we
+<p>With docker fully configured, and a board confirmed to run VelocityDRIVE-SP, we
 are ready to do some basic management of board.</p>
 </div>
 <div class="paragraph">
 <p>이 섹션에서는 몇 가지 <em>copy-paste&#8217;able</em> commands/examples which we
-encourage new 사용자s to try out. the All 예제 here will be 사용하여 <code>mup1cc</code>
+encourage new 사용자s to try out. 모두 예제 here will be 사용하여 <code>mup1cc</code>
 도구이며 이는 docker 이미지의 일부입니다.</p>
 </div>
 <div class="admonitionblock tip">
@@ -875,11 +875,11 @@ encourage new 사용자s to try out. the All 예제 here will be 사용하여 <c
 <td class="content">
 Most of 예제 in this section will start by preparing a request
 message which is written to a 파일, and then use this 파일 in following
-command. the 이를 위해, the we use 
+command. 이를 위해, we use 
 <a href="https://tldp.org/LDP/abs/html/here-docs.html">here document</a> syntax and
-pipe content into a 파일. the This is just a convenient way to make commands
-copy-paste&#8217;able, the but at end of day, the it does not matter how content in
- the 파일 is written - the as long as it is written correctly.
+pipe content into a 파일. This is just a convenient way to make commands
+copy-paste&#8217;able, but at end of day, it does not matter how content in
+ 파일 is written - as long as it is written correctly.
 </td>
 </tr>
 </table>
@@ -891,16 +891,16 @@ help option (output has been truncated):</p>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ dr mup1cc --help
-Usage: /home/m31684/work/sw-lmstax4/support/scripts/mup1cc [options]
+사용법: /home/m31684/work/sw-lmstax4/support/scripts/mup1cc [options]
  -h, --help MUP1CC help
 ...</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> <code>mup1cc</code> tool can be used to access CORECONF resources over MUP1, the and
-when doing so, the it will convert between CBOR encoding which is what it does on
- the wire, the and a variant of RFC7951 encoding which is used as input and output
-for this tool. the For a more in-depth description of CORECONF, the CBOR, the and RFC7951,
+<p> <code>mup1cc</code> tool can be used to access CORECONF resources over MUP1, and
+when doing so, it will convert between CBOR encoding which is what it does on
+ wire, and a variant of RFC7951 encoding which is used as input and output
+for this tool. For a more in-depth description of CORECONF, CBOR, and RFC7951,
 please reference documents in technology section.</p>
 </div>
 <div class="admonitionblock important">
@@ -918,27 +918,27 @@ device. 열린 터미널 에뮬레이터를 모두 닫으세요.
 </div>
 <div class="paragraph">
 <p>As a first step, let&#8217;s get running 구성 along with status and
-counters of entire switch. the 이를 위해, the serial device must be specified
+counters of entire switch. 이를 위해, serial device must be specified
 사용하여 <code>-d</code> 플래그를 사용하고 CoAP 방법을 다음으로 설정해야 합니다 <code>get</code> 사용하여 <code>-m</code>
 플래그:</p>
 </div>
 <div class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ dr mup1cc -d /dev/ttyACM0 -m get
-Opening serial port at /dev/ttyACM0
+열기ing serial port at /dev/ttyACM0
 ---
 ietf-interfaces:interfaces:
- the interface:
- - the name: '1'
- the type: the iana-if-type:ethernetCsmacd
- the enabled: the true
- the oper-status: the down
- the if-index: the 1
- the phys-address: the 22-94-0D-28-97-01
- the statistics:
- the in-octets: '0'
- the in-unicast-pkts: '0'
- the in-broadcast-pkts: '0'
+ interface:
+ - name: '1'
+ type: iana-if-type:ethernetCsmacd
+ enabled: true
+ oper-status: down
+ if-index: 1
+ phys-address: 22-94-0D-28-97-01
+ statistics:
+ in-octets: '0'
+ in-unicast-pkts: '0'
+ in-broadcast-pkts: '0'
 ...</code></pre>
 </div>
 </div>
@@ -947,11 +947,11 @@ ietf-interfaces:interfaces:
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; the fetch-req-port-get.yaml
+<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; fetch-req-port-get.yaml
 - "/ietf-interfaces:interfaces/interface[name='1']"
 - "/ietf-interfaces:interfaces/interface[name='2']"
 EOF
-$ the dr mup1cc -d /dev/ttyACM0 -m fetch -i fetch-req-port-get.yaml</code></pre>
+$ dr mup1cc -d /dev/ttyACM0 -m fetch -i fetch-req-port-get.yaml</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -962,7 +962,7 @@ $ the dr mup1cc -d /dev/ttyACM0 -m fetch -i fetch-req-port-get.yaml</code></pre>
 <div class="paragraph">
 <p>As an alternative to designated point-to-point UART/serial-based
 communication, it is also possible to do in-band management 사용하여 an IPv4
-network. the 이를 위해, the we need to create an L3 interface and assign an IP address.</p>
+network. 이를 위해, we need to create an L3 interface and assign an IP address.</p>
 </div>
 <div class="admonitionblock note">
 <table>
@@ -985,28 +985,28 @@ called <code>L3V1</code>, 그리고 다음을 할당합니다 <code>ip</code> an
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; the ipatch-req-set-ip.yaml
+<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; ipatch-req-set-ip.yaml
 - ? "/ietf-interfaces:interfaces/interface"
- : the name: "L3V1"
- the type: the iana-if-type:l3ipvlan
- the ietf-ip:ipv4:
- the address:
- - the ip: "10.0.0.1"
- the prefix-length: the 24
+ : name: "L3V1"
+ type: iana-if-type:l3ipvlan
+ ietf-ip:ipv4:
+ address:
+ - ip: "10.0.0.1"
+ prefix-length: 24
 EOF
-$ the dr mup1cc -d /dev/ttyACM0 -m ipatch -i ipatch-req-set-ip.yaml</code></pre>
+$ dr mup1cc -d /dev/ttyACM0 -m ipatch -i ipatch-req-set-ip.yaml</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Once this is done, it would be possible to do a simple ping test (remember to
+<p>켜기ce this is done, it would be possible to do a simple ping test (remember to
 connect and configure host PC accordingly).</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_disable_dtls"><a class="anchor" href="#_disable_dtls"></a>3.2. DTLS 비활성화</h3>
 <div class="paragraph">
-<p> firmware is designed to be secure by default, the which is a great help to do secure
-installations, the but if 설정 is being used for development, the it can be
+<p> firmware is designed to be secure by default, which is a great help to do secure
+installations, but if 설정 is being used for development, it can be
 desirable to start without security layer enabled.</p>
 </div>
 <div class="admonitionblock note">
@@ -1017,7 +1017,7 @@ desirable to start without security layer enabled.</p>
 </td>
 <td class="content">
 As of VelocityDRIVE-CT-2024.12 release, DTLS is not supported in Windows
-tool. the It is a roadmap item which we are working on, the but for now, the it is also
+tool. It is a roadmap item which we are working on, but for now, it is also
 required to DTLS 비활성화 if 사용하여 VelocityDRIVE-CT to manage DUT over an IPv4
 network.
 </td>
@@ -1032,8 +1032,8 @@ network.
 </td>
 <td class="content">
 보안 모드를 <code>no-sec</code> also disables authentication
-entirely. the This 구성 should only be used in an environment which is
-secured by other means, the or where security and authentication are not needed.
+entirely. This 구성 should only be used in an environment which is
+secured by other means, or where security and authentication are not needed.
 </td>
 </tr>
 </table>
@@ -1044,16 +1044,16 @@ is disabled.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; the ipatch-req-no-sec.yaml
+<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; ipatch-req-no-sec.yaml
 - "/mchp-velocitysp-system:coap-server/config/security-mode": "no-sec"
 EOF
-$ the dr mup1cc -d /dev/ttyACM0 -m ipatch -i ipatch-req-no-sec.yaml</code></pre>
+$ dr mup1cc -d /dev/ttyACM0 -m ipatch -i ipatch-req-no-sec.yaml</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Once request is completed, 구성 must be saved in
-startup-config, the and device needs to be reset to apply new security
-구성. the This is only 구성 change which requires a reboot; the all
+<p>켜기ce request is completed, 구성 must be saved in
+startup-config, and device needs to be reset to apply new security
+구성. This is only 구성 change which requires a reboot; all
 other configurations are applied directly.</p>
 </div>
 <div class="paragraph">
@@ -1061,10 +1061,10 @@ other configurations are applied directly.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; the rpc-req-save-running.yaml
+<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; rpc-req-save-running.yaml
 - "/mchp-velocitysp-system:save-config":
 EOF
-$ the dr mup1cc -d /dev/ttyACM0 -m post -i rpc-req-save-running.yaml</code></pre>
+$ dr mup1cc -d /dev/ttyACM0 -m post -i rpc-req-save-running.yaml</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -1072,10 +1072,10 @@ $ the dr mup1cc -d /dev/ttyACM0 -m post -i rpc-req-save-running.yaml</code></pre
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; the rpc-req-restart.yaml
+<pre class="highlightjs highlight"><code class="language-console hljs" data-lang="console">$ cat &lt;&lt;-EOF &gt; rpc-req-restart.yaml
 - "/ietf-system:system-restart":
 EOF
-$ the dr mup1cc -d /dev/ttyACM0 -m post -i rpc-req-restart.yaml</code></pre>
+$ dr mup1cc -d /dev/ttyACM0 -m post -i rpc-req-restart.yaml</code></pre>
 </div>
 </div>
 </div>

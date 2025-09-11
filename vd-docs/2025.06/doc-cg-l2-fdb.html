@@ -3,7 +3,7 @@
  <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Filtering Database (FDB) 구성 Guide :: VelocityDRIVE-SP Documentation</title>
+ <title>필터ing 데이터베이스 (FDB) 구성 가이드 :: VelocityDRIVE-SP 문서</title>
  <meta name="generator" content="Antora 3.1.10">
  <link rel="stylesheet" href="../../_/css/site.css">
  <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
@@ -157,7 +157,7 @@
  <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
  <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+ <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
  </li>
  <li class="nav-item" data-depth="3">
  <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
@@ -295,39 +295,39 @@
 </div>
 </div>
  <div class="content">
-<aside class="toc sidebar" data-title="Contents" data-levels="3">
+<aside class="toc sidebar" data-title="내용s" data-levels="3">
  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Filtering Database (FDB) 구성 Guide</h1>
+<h1 class="page">필터ing 데이터베이스 (FDB) 구성 가이드</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document describes Filtering Database related 구성 and retrieval of status
+<p>이 문서 describes 필터ing 데이터베이스 related 구성 and retrieval of status
 information.<br></p>
 </div>
 <div class="paragraph">
-<p> Filtering Database is also called Forwarding Database or MAC Address Table.
-It helps direct network frames to their intended destination. the database has these basic functions:<br></p>
+<p> 필터ing 데이터베이스 is also called 앞으로ing 데이터베이스 or MAC 주소 테이블.
+It helps direct network frames to their intended destination. database has these basic functions:<br></p>
 </div>
 <div class="paragraph">
 <p>Dynamic entries:<br>
-When a frame ingresses on a port, port, the classified VLAN, the and source MAC address
-are saved in database - the this is called a dynamic entry. the Over time, the switch builds a table
+When a frame ingresses on a port, port, classified VLAN, and source MAC address
+are saved in database - this is called a dynamic entry. 위에 time, switch builds a table
 mapping MAC addresses to specific ports in specific VLANs.<br></p>
 </div>
 <div class="paragraph">
 <p>Static entries:<br>
-In database, entries can be saved by management, the this is called a static entry.</p>
+In database, entries can be saved by management, this is called a static entry.</p>
 </div>
 <div class="paragraph">
-<p>Forwarding:<br>
+<p>앞으로ing:<br>
 When a frame ingresses on a port in a classified VLAN, switch looks in database to find 
-destination MAC address in this VLAN. the If found, the switch forwards frame to corresponding port.<br></p>
+destination MAC address in this VLAN. If found, switch forwards frame to corresponding port.<br></p>
 </div>
 <div class="paragraph">
-<p>Flooding:<br>
+<p>범람 중:<br>
 If destination MAC address in VLAN is not found in table, switch will send frame to
 all ports except one on which it was received.<br></p>
 </div>
@@ -337,15 +337,15 @@ If a dynamic entry source MAC address is not seen on learned port for a certain 
 then it is removed from database.<br></p>
 </div>
 <div class="paragraph">
-<p>Flush:
- database can be flushed by management, the meaning dynamic entries are deleted and learning
+<p>플러시:
+ database can be flushed by management, meaning dynamic entries are deleted and learning
 process is restarted.<br></p>
 </div>
 <div class="paragraph">
-<p>Filtering:<br>
+<p>필터ing:<br>
  switch uses MAC address table to filter traffic.
 Frames are only forwarded to necessary ports.
-For 예제, the if an ingress frame has a destination MAC address that is learned on ingress port,
+For 예제, if an ingress frame has a destination MAC address that is learned on ingress port,
 it is not forwarded.<br></p>
 </div>
 </div>
@@ -360,7 +360,7 @@ to all those ports.<br>
 Static entries can be deleted by management.</p>
 </div>
 <div class="sect2">
-<h3 id="_add_a_unicast_static_entry_with_one_destination_port"><a class="anchor" href="#_add_a_unicast_static_entry_with_one_destination_port"></a>2.1. Add a unicast static entry with one destination port.</h3>
+<h3 id="_add_a_unicast_static_entry_with_one_destination_port"><a class="anchor" href="#_add_a_unicast_static_entry_with_one_destination_port"></a>2.1. 추가 a unicast static entry with one destination port.</h3>
 <div class="paragraph">
 <p> entry has only one destination port.</p>
 </div>
@@ -371,17 +371,17 @@ Static entries can be deleted by management.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/filtering-entry"
- : the database-id: the 0
- the vids: '10'
- the address: the 00-00-00-00-00-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 2</code></pre>
+ : database-id: 0
+ vids: '10'
+ address: 00-00-00-00-00-01
+ entry-type: static
+ port-map:
+ - port-ref: 2</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_a_multicast_static_entry_with_two_destination_ports"><a class="anchor" href="#_add_a_multicast_static_entry_with_two_destination_ports"></a>2.2. Add a multicast static entry with two destination ports:</h3>
+<h3 id="_add_a_multicast_static_entry_with_two_destination_ports"><a class="anchor" href="#_add_a_multicast_static_entry_with_two_destination_ports"></a>2.2. 추가 a multicast static entry with two destination ports:</h3>
 <div class="paragraph">
 <p> entry has multiple destination ports.</p>
 </div>
@@ -392,13 +392,13 @@ Static entries can be deleted by management.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/filtering-entry"
- : the database-id: the 0
- the vids: '10'
- the address: the 01-00-00-00-00-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 2
- - the port-ref: the 3</code></pre>
+ : database-id: 0
+ vids: '10'
+ address: 01-00-00-00-00-01
+ entry-type: static
+ port-map:
+ - port-ref: 2
+ - port-ref: 3</code></pre>
 </div>
 </div>
 </div>
@@ -413,31 +413,31 @@ Dynamic entries have only one destination port, port it was last seen at ingress
 Dynamic entries can be flushed or deleted by management.</p>
 </div>
 <div class="sect2">
-<h3 id="_flush_the_filtering_database"><a class="anchor" href="#_flush_the_filtering_database"></a>3.1. Flush Filtering Database.</h3>
+<h3 id="_flush_the_filtering_database"><a class="anchor" href="#_flush_the_filtering_database"></a>3.1. 플러시 필터ing 데이터베이스.</h3>
 <div class="paragraph">
-<p>To remove dynamic entries, Filtering Database can be flushed in different ways:</p>
+<p>까지 remove dynamic entries, 필터ing 데이터베이스 can be flushed in different ways:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Flush whole database.</p>
+<p>플러시 whole database.</p>
 </li>
 <li>
-<p>Flush all entries on a port.</p>
+<p>플러시 all entries on a port.</p>
 </li>
 <li>
-<p>Flush all entries in a VLAN.</p>
+<p>플러시 all entries in a VLAN.</p>
 </li>
 <li>
-<p>Flush all entries on a port in a VLAN.</p>
+<p>플러시 all entries on a port in a VLAN.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>It is controlled by 'vid' and 'port' the input leaves in 'fdb-flush' the action as described in YANG.</p>
+<p>It is controlled by 'vid' and 'port' input leaves in 'fdb-flush' action as described in YANG.</p>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s start by showing content of Filtering Database:</p>
+<p>Let&#8217;s start by showing content of 필터ing 데이터베이스:</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>
@@ -455,33 +455,33 @@ Dynamic entries can be flushed or deleted by management.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  filtering-entry"
- : - the database-id: the 0
- the vids: '1'
- the address: the 00-00-00-00-01-01
- the entry-type: the dynamic
- the port-map:
- - the port-ref: the 1
- - the database-id: the 0
- the vids: '10'
- the address: the 00-00-00-00-00-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 2
- - the database-id: the 0
- the vids: '10'
- the address: the 01-00-00-00-00-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 2
- - the port-ref: the 3</code></pre>
+ : - database-id: 0
+ vids: '1'
+ address: 00-00-00-00-01-01
+ entry-type: dynamic
+ port-map:
+ - port-ref: 1
+ - database-id: 0
+ vids: '10'
+ address: 00-00-00-00-00-01
+ entry-type: static
+ port-map:
+ - port-ref: 2
+ - database-id: 0
+ vids: '10'
+ address: 01-00-00-00-00-01
+ entry-type: static
+ port-map:
+ - port-ref: 2
+ - port-ref: 3</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>In our case, Filtering Database only included 1 dynamic entry:<br>
-(VLAN: <code>1</code>, MAC:`00-00-00-00-01-01` the learned at port <code>1</code>).</p>
+<p>In our case, 필터ing 데이터베이스 only included 1 dynamic entry:<br>
+(VLAN: <code>1</code>, MAC:`00-00-00-00-01-01` learned at port <code>1</code>).</p>
 </div>
 <div class="paragraph">
-<p>Now flush (vid=1, port=1)</p>
+<p>아니오w flush (vid=1, port=1)</p>
 </div>
 <div class="paragraph">
 <p><code>POST</code> request message:</p>
@@ -490,13 +490,13 @@ Dynamic entries can be flushed or deleted by management.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  mchp-velocitysp-bridge:fdb-flush"
- : the input:
- the port: the 1
- the vid: the 1</code></pre>
+ : input:
+ port: 1
+ vid: 1</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Show that dynamic entry is removed from Filtering Database:</p>
+<p>표시 that dynamic entry is removed from 필터ing 데이터베이스:</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>
@@ -514,26 +514,26 @@ Dynamic entries can be flushed or deleted by management.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  filtering-entry"
- : - the database-id: the 0
- the vids: '10'
- the address: the 00-00-00-00-00-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 2
- - the database-id: the 0
- the vids: '10'
- the address: the 01-00-00-00-00-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 2
- - the port-ref: the 3</code></pre>
+ : - database-id: 0
+ vids: '10'
+ address: 00-00-00-00-00-01
+ entry-type: static
+ port-map:
+ - port-ref: 2
+ - database-id: 0
+ vids: '10'
+ address: 01-00-00-00-00-01
+ entry-type: static
+ port-map:
+ - port-ref: 2
+ - port-ref: 3</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_entry_aging_timer"><a class="anchor" href="#_entry_aging_timer"></a>3.2. Entry aging timer.</h3>
+<h3 id="_entry_aging_timer"><a class="anchor" href="#_entry_aging_timer"></a>3.2. 항목 aging timer.</h3>
 <div class="paragraph">
-<p> entry aging timer for all dynamically learned entries in Filtering Database can be configured.<br></p>
+<p> entry aging timer for all dynamically learned entries in 필터ing 데이터베이스 can be configured.<br></p>
 </div>
 <div class="paragraph">
 <p> aging time is set to 100 seconds.</p>
@@ -545,7 +545,7 @@ Dynamic entries can be flushed or deleted by management.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/aging-time"
- : the 100</code></pre>
+ : 100</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -567,18 +567,18 @@ Dynamic entries can be flushed or deleted by management.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  aging-time"
- : the 100</code></pre>
+ : 100</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_all_entry_aging"><a class="anchor" href="#_all_entry_aging"></a>3.3. All entry aging.</h3>
+<h3 id="_all_entry_aging"><a class="anchor" href="#_all_entry_aging"></a>3.3. 모두 entry aging.</h3>
 <div class="paragraph">
-<p>By default, dynamic Filtering Database entries are subject to aging and will eventually be
+<p>By default, dynamic 필터ing 데이터베이스 entries are subject to aging and will eventually be
 deleted.<br></p>
 </div>
 <div class="paragraph">
-<p>This disables aging for all entries in Filtering Database:</p>
+<p>This disables aging for all entries in 필터ing 데이터베이스:</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -587,7 +587,7 @@ deleted.<br></p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/mchp-velocitysp-bridge:ageing-disable"
- : the true</code></pre>
+ : true</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -609,7 +609,7 @@ deleted.<br></p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  mchp-velocitysp-bridge:ageing-disable"
- : the true</code></pre>
+ : true</code></pre>
 </div>
 </div>
 </div>
@@ -620,7 +620,7 @@ deleted.<br></p>
 to a static entry.</p>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s start by showing content of Filtering Database:</p>
+<p>Let&#8217;s start by showing content of 필터ing 데이터베이스:</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>
@@ -638,26 +638,26 @@ to a static entry.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  filtering-entry"
- : - the database-id: the 0
- the vids: '1'
- the address: the 00-00-00-00-01-01
- the entry-type: the dynamic
- the port-map:
- - the port-ref: the 1
- - the database-id: the 0
- the vids: '10'
- the address: the 00-00-00-00-00-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 2</code></pre>
+ : - database-id: 0
+ vids: '1'
+ address: 00-00-00-00-01-01
+ entry-type: dynamic
+ port-map:
+ - port-ref: 1
+ - database-id: 0
+ vids: '10'
+ address: 00-00-00-00-00-01
+ entry-type: static
+ port-map:
+ - port-ref: 2</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>In our case, Filtering Database only included 1 dynamic entry (VLAN: <code>1</code>, MAC:
+<p>In our case, 필터ing 데이터베이스 only included 1 dynamic entry (VLAN: <code>1</code>, MAC:
 <code>00-00-00-00-01-01</code> learned at port '1').</p>
 </div>
 <div class="paragraph">
-<p>To disable aging on this entry, we will convert it into a static entry:</p>
+<p>까지 disable aging on this entry, we will convert it into a static entry:</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -666,16 +666,16 @@ to a static entry.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/filtering-entry"
- : the database-id: the 0
- the vids: '1'
- the address: the 00-00-00-00-01-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 1</code></pre>
+ : database-id: 0
+ vids: '1'
+ address: 00-00-00-00-01-01
+ entry-type: static
+ port-map:
+ - port-ref: 1</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s dump Filtering Database again to see that entry is now static:</p>
+<p>Let&#8217;s dump 필터ing 데이터베이스 again to see that entry is now static:</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>
@@ -693,22 +693,22 @@ to a static entry.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  filtering-entry"
- : - the database-id: the 0
- the vids: '1'
- the address: the 00-00-00-00-01-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 1
- - the database-id: the 0
- the vids: '10'
- the address: the 00-00-00-00-00-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 2</code></pre>
+ : - database-id: 0
+ vids: '1'
+ address: 00-00-00-00-01-01
+ entry-type: static
+ port-map:
+ - port-ref: 1
+ - database-id: 0
+ vids: '10'
+ address: 00-00-00-00-00-01
+ entry-type: static
+ port-map:
+ - port-ref: 2</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Enable aging again on a MAC address by deleting static entry:</p>
+<p>활성화 aging again on a MAC address by deleting static entry:</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -717,21 +717,21 @@ to a static entry.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/\
- the filtering-entry[database-id='0'][vids='1'][address='00-00-00-00-01-01']"
+ filtering-entry[database-id='0'][vids='1'][address='00-00-00-00-01-01']"
  :</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> next ingress frame with SMAC '00-00-00-00-01-01' the will create a dynamic entry with aging enabled.</p>
+<p> next ingress frame with SMAC '00-00-00-00-01-01' will create a dynamic entry with aging enabled.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_mac_address_learning"><a class="anchor" href="#_mac_address_learning"></a>3.5. MAC address learning.</h3>
 <div class="paragraph">
-<p>By default, dynamic MAC address learning is enabled on all ports; the this can be disabled per port.</p>
+<p>By default, dynamic MAC address learning is enabled on all ports; this can be disabled per port.</p>
 </div>
 <div class="paragraph">
-<p>Disable learning on port '1':</p>
+<p>비활성화 learning on port '1':</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -740,8 +740,8 @@ to a static entry.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:fdb-learning-disable"
- : the true</code></pre>
+ mchp-velocitysp-bridge:fdb-learning-disable"
+ : true</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -754,7 +754,7 @@ to a static entry.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:fdb-learning-disable"</code></pre>
+ mchp-velocitysp-bridge:fdb-learning-disable"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -764,21 +764,21 @@ to a static entry.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  mchp-velocitysp-bridge:fdb-learning-disable"
- : the true</code></pre>
+ : true</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_one_shot_mac_address_learning"><a class="anchor" href="#_one_shot_mac_address_learning"></a>3.6. One-Shot MAC address learning.</h3>
+<h3 id="_one_shot_mac_address_learning"><a class="anchor" href="#_one_shot_mac_address_learning"></a>3.6. 켜기e-Shot MAC address learning.</h3>
 <div class="paragraph">
 <p>By default in 802.1Q, MAC addresses shall be learned on last port they
-are seen on. the This means that it is possible for a MAC address to be moved from
-one port to another (if it is first seen on port A, the and then on port B).</p>
+are seen on. This means that it is possible for a MAC address to be moved from
+one port to another (if it is first seen on port A, and then on port B).</p>
 </div>
 <div class="paragraph">
 <p>If this is not desired behavior, then this can be disabled by enabling
 <code>one-shot</code> mode in switch and entry will stay learned on ingress port first seen.<br>
-In one-shot mode, aging is disabled, the meaning entries can only be removed from database by
+In one-shot mode, aging is disabled, meaning entries can only be removed from database by
 management delete or flush.</p>
 </div>
 <div class="paragraph">
@@ -788,7 +788,7 @@ management delete or flush.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/mchp-velocitysp-bridge:one-shot"
- : the true</code></pre>
+ : true</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -810,24 +810,24 @@ management delete or flush.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  mchp-velocitysp-bridge:one-shot"
- : the true</code></pre>
+ : true</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_mac_entry_limit"><a class="anchor" href="#_mac_entry_limit"></a>3.7. MAC entry limit.</h3>
 <div class="paragraph">
-<p> Filtering Database is a resource shared by all ports and has a given limited capacity.
-By default, the there is no restriction on how many entries can be learned on a given port. <br>
+<p> 필터ing 데이터베이스 is a resource shared by all ports and has a given limited capacity.
+By default, there is no restriction on how many entries can be learned on a given port. <br>
 An entry limit per port can be configured.</p>
 </div>
 <div class="paragraph">
 <p>This can be used to protect against an attack, where database is being filled with entries on one port.
-When database is full, the no entries can be learned on other ports, the which will create undesired flooding.
-Flooding should be avoided as it can create congestion in switch and in network.</p>
+When database is full, no entries can be learned on other ports, which will create undesired flooding.
+범람 중 should be avoided as it can create congestion in switch and in network.</p>
 </div>
 <div class="paragraph">
-<p>Following is an 예제 of how to limit learning budget to <code>200</code> entries on port '1':</p>
+<p>따르는 중 is an 예제 of how to limit learning budget to <code>200</code> entries on port '1':</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -836,8 +836,8 @@ Flooding should be avoided as it can create congestion in switch and in network.
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:fdb-learning-limit"
- : the 200</code></pre>
+ mchp-velocitysp-bridge:fdb-learning-limit"
+ : 200</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -850,7 +850,7 @@ Flooding should be avoided as it can create congestion in switch and in network.
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- "/ietf-interfaces:interfaces/interface[name='1']/\
  ieee802-dot1q-bridge:bridge-port/\
- the mchp-velocitysp-bridge:fdb-learning-limit"</code></pre>
+ mchp-velocitysp-bridge:fdb-learning-limit"</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -860,7 +860,7 @@ Flooding should be avoided as it can create congestion in switch and in network.
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-interfaces:interfaces/interface/ieee802-dot1q-bridge:bridge-port/\
  mchp-velocitysp-bridge:fdb-learning-limit"
- : the 200</code></pre>
+ : 200</code></pre>
 </div>
 </div>
 </div>
@@ -873,13 +873,13 @@ Flooding should be avoided as it can create congestion in switch and in network.
 <p>se are functions that are common for both static and dynamic entries.</p>
 </div>
 <div class="sect2">
-<h3 id="_delete_an_entry_in_the_filtering_database"><a class="anchor" href="#_delete_an_entry_in_the_filtering_database"></a>4.1. Delete an entry in Filtering Database.</h3>
+<h3 id="_delete_an_entry_in_the_filtering_database"><a class="anchor" href="#_delete_an_entry_in_the_filtering_database"></a>4.1. 삭제 an entry in 필터ing 데이터베이스.</h3>
 <div class="paragraph">
 <p>Both static and dynamic entries can be deleted.
  entry is identified by VID and MAC address.</p>
 </div>
 <div class="paragraph">
-<p>Delete static multicast entry:</p>
+<p>삭제 static multicast entry:</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -888,15 +888,15 @@ Flooding should be avoided as it can create congestion in switch and in network.
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/\
- the filtering-entry[database-id='0'][vids='10'][address='01-00-00-00-00-01']"
+ filtering-entry[database-id='0'][vids='10'][address='01-00-00-00-00-01']"
  :</code></pre>
 </div>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_get_the_filtering_database"><a class="anchor" href="#_get_the_filtering_database"></a>4.2. Get Filtering Database.</h3>
+<h3 id="_get_the_filtering_database"><a class="anchor" href="#_get_the_filtering_database"></a>4.2. Get 필터ing 데이터베이스.</h3>
 <div class="paragraph">
-<p>Get all entries in Filtering Database - dynamic and static.</p>
+<p>Get all entries in 필터ing 데이터베이스 - dynamic and static.</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>
@@ -917,39 +917,39 @@ Flooding should be avoided as it can create congestion in switch and in network.
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  filtering-entry"
- : - the database-id: the 0
- the vids: '1'
- the address: the 00-00-00-00-01-01
- the entry-type: the dynamic
- the port-map:
- - the port-ref: the 1
- - the database-id: the 0
- the vids: '10'
- the address: the 00-00-00-00-00-01
- the entry-type: the static
- the port-map:
- - the port-ref: the 2</code></pre>
+ : - database-id: 0
+ vids: '1'
+ address: 00-00-00-00-01-01
+ entry-type: dynamic
+ port-map:
+ - port-ref: 1
+ - database-id: 0
+ vids: '10'
+ address: 00-00-00-00-00-01
+ entry-type: static
+ port-map:
+ - port-ref: 2</code></pre>
 </div>
 </div>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_advanced_operations"><a class="anchor" href="#_advanced_operations"></a>5. Advanced operations.</h2>
+<h2 id="_advanced_operations"><a class="anchor" href="#_advanced_operations"></a>5. 고급 operations.</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>This section is about more advanced operations.</p>
 </div>
 <div class="sect2">
-<h3 id="_shared_vlan_filtering_database"><a class="anchor" href="#_shared_vlan_filtering_database"></a>5.1. Shared VLAN Filtering Database.</h3>
+<h3 id="_shared_vlan_filtering_database"><a class="anchor" href="#_shared_vlan_filtering_database"></a>5.1. 공유d VLAN 필터ing 데이터베이스.</h3>
 <div class="paragraph">
-<p>For each VID, an FID can be configured. the If more VIDs have same FID, the then they share a filtering database,
+<p>For each VID, an FID can be configured. If more VIDs have same FID, then they share a filtering database,
 meaning there can only be one entry for a given MAC in all VIDs with same FID.<br>
 This is known as 'shared' learning mode and can be used to reduce size of entries in database,
 if it is known that same MAC only exists in one VLAN.</p>
 </div>
 <div class="paragraph">
-<p>Confirm that <code>vid-to-fid</code> list is empty:</p>
+<p>확인 that <code>vid-to-fid</code> list is empty:</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message:</p>
@@ -970,7 +970,7 @@ if it is known that same MAC only exists in one VLAN.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Add VID 100 and 200 to FID 10:</p>
+<p>추가 VID 100 and 200 to FID 10:</p>
 </div>
 <div class="paragraph">
 <p><code>IPATCH</code> request message:</p>
@@ -979,10 +979,10 @@ if it is known that same MAC only exists in one VLAN.</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  bridge-vlan/vid-to-fid"
- : - the vid: the 100
- the fid: the 10
- - the vid: the 200
- the fid: the 10</code></pre>
+ : - vid: 100
+ fid: 10
+ - vid: 200
+ fid: 10</code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -1003,14 +1003,14 @@ if it is known that same MAC only exists in one VLAN.</p>
 <div id="cg-fetch-res-vid-to-fid-1" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/bridge-vlan/vid-to-fid"
- : - vid: the 100
- the fid: the 10
- - the vid: the 200
- the fid: the 10</code></pre>
+ : - vid: 100
+ fid: 10
+ - vid: 200
+ fid: 10</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Now delete VID 200 entry:</p>
+<p>아니오w delete VID 200 entry:</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -1040,19 +1040,19 @@ if it is known that same MAC only exists in one VLAN.</p>
 <div id="cg-fetch-res-vid-to-fid-2" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/bridge-vlan/vid-to-fid"
- : - vid: the 100
- the fid: the 10</code></pre>
+ : - vid: 100
+ fid: 10</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p> deleted VID 200 is now in 'independent' the learning mode.</p>
+<p> deleted VID 200 is now in 'independent' learning mode.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_disable_flooding_of_unknown_mac"><a class="anchor" href="#_disable_flooding_of_unknown_mac"></a>5.2. Disable flooding of unknown MAC.</h3>
+<h3 id="_disable_flooding_of_unknown_mac"><a class="anchor" href="#_disable_flooding_of_unknown_mac"></a>5.2. 비활성화 flooding of unknown MAC.</h3>
 <div class="paragraph">
-<p>By default, frames with an unknown (not learned) the destination MAC are flooded on all
-ports being members of classified VLAN. the If this is not desired, the then it is
+<p>By default, frames with an unknown (not learned) destination MAC are flooded on all
+ports being members of classified VLAN. If this is not desired, then it is
 possible to further exclude selected ports from flooding masks.</p>
 </div>
 <div class="paragraph">
@@ -1085,63 +1085,63 @@ flood-mask-disable is used.</p>
 </div>
 <div class="paragraph">
 <p>If all flood masks are empty, then normal flooding as defined by 802.1Q will
-happen. the If all ports are included in all flood-disable-masks, the then no flooding
+happen. If all ports are included in all flood-disable-masks, then no flooding
 will happen.</p>
 </div>
 <div class="paragraph">
-<p>Following is an 예제 of how to use each of 4 flood-disable-masks.</p>
+<p>따르는 중 is an 예제 of how to use each of 4 flood-disable-masks.</p>
 </div>
 <div class="paragraph">
-<p>Unknown Uni-Cast Flooding is disabled to a set of ports (1,3,5):
+<p>Unknown Uni-Cast 범람 중 is disabled to a set of ports (1,3,5):
 <code>iPATCH</code> request message (Uni-Cast):</p>
 </div>
 <div id="cg-ipatch-req-floodmask-uc" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
- : the uc-disable:
+ : uc-disable:
  - '1'
  - '3'
  - '5'</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Unknown Multi-Cast Flooding is disabled to a set of ports (2,4,6):
+<p>Unknown Multi-Cast 범람 중 is disabled to a set of ports (2,4,6):
 <code>iPATCH</code> request message (Multi-Cast):</p>
 </div>
 <div id="cg-ipatch-req-floodmask-mc" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
- : the mc-disable:
+ : mc-disable:
  - '2'
  - '4'
  - '6'</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Unknown IPv4 Multi-Cast Flooding is disabled to a set of ports (1,2,3):
+<p>Unknown IPv4 Multi-Cast 범람 중 is disabled to a set of ports (1,2,3):
 <code>iPATCH</code> request message (IPv4-Multi-Cast):</p>
 </div>
 <div id="cg-ipatch-req-floodmask-ipv4mc" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
- : the ipv4-mc-disable:
+ : ipv4-mc-disable:
  - '1'
  - '2'
  - '3'</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Unknown IPv6 Multi-Cast Flooding is disabled to a set of ports (4,5,6):
+<p>Unknown IPv6 Multi-Cast 범람 중 is disabled to a set of ports (4,5,6):
 <code>iPATCH</code> request message (IPv6-Multi-Cast):</p>
 </div>
 <div id="cg-ipatch-req-floodmask-ipv6mc" class="listingblock">
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge[name='b0']/component[name='c0']/\
  filtering-database/mchp-velocitysp-bridge:unknown-mac-flooding"
- : the ipv6-mc-disable:
+ : ipv6-mc-disable:
  - '4'
  - '5'
  - '6'</code></pre>
@@ -1167,19 +1167,19 @@ were accepted:</p>
 <div class="content">
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ieee802-dot1q-bridge:bridges/bridge/component/filtering-database/\
  mchp-velocitysp-bridge:unknown-mac-flooding"
- : the uc-disable:
+ : uc-disable:
  - '1'
  - '3'
  - '5'
- the mc-disable:
+ mc-disable:
  - '2'
  - '4'
  - '6'
- the ipv4-mc-disable:
+ ipv4-mc-disable:
  - '1'
  - '2'
  - '3'
- the ipv6-mc-disable:
+ ipv6-mc-disable:
  - '4'
  - '5'
  - '6'</code></pre>
