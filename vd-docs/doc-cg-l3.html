@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Switch L3 Forwarding (routing) :: VelocityDRIVE-SP Documentation</title>
+    <title>스위치 L3 전달 (라우팅) :: VelocityDRIVE-SP Documentation</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -90,7 +90,7 @@
 </ul>
   </li>
   <li class="nav-item is-current-page" data-depth="2">
-    <a class="nav-link" href="doc-cg-l3.html">L3 Forwarding (routing)</a>
+    <a class="nav-link" href="doc-cg-l3.html">L3 전달 (라우팅)</a>
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
@@ -282,7 +282,7 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li><a href="doc-cg-l3.html">L3 Forwarding (routing)</a></li>
+    <li><a href="doc-cg-l3.html">L3 전달 (라우팅)</a></li>
   </ul>
 </nav>
 <div class="page-versions">
@@ -298,26 +298,26 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Switch L3 Forwarding (routing)</h1>
+<h1 class="page">스위치 L3 전달 (라우팅)</h1>
 <div class="sect1">
-<h2 id="_l3_introduction"><a class="anchor" href="#_l3_introduction"></a>1. L3 Introduction</h2>
+<h2 id="_l3_introduction"><a class="anchor" href="#_l3_introduction"></a>1. L3 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Routing can be used for connectivity between IP nodes in different subnets.</p>
+<p>라우팅은 서로 다른 서브넷에 있는 IP 노드 간의 연결성을 위해 사용할 수 있습니다.</p>
 </div>
 <div class="paragraph">
-<p>The VelocitySP routing solution is based on VLANs as shown in the example below.</p>
+<p>VelocitySP 라우팅 솔루션은 아래 예제에서 보여지는 바와 같이 VLAN을 기반으로 합니다.</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Host H1 is connected to VLAN 1.</p>
+<p>호스트 H1은 VLAN 1에 연결되어 있습니다.</p>
 </li>
 <li>
-<p>Router R1 is connected to VLAN 1 and VLAN 2.</p>
+<p>라우터 R1은 VLAN 1과 VLAN 2에 연결되어 있습니다.</p>
 </li>
 <li>
-<p>Router R2 is connected to VLAN 2 and has access to multiple remote networks.</p>
+<p>라우터 R2는 VLAN 2에 연결되어 있으며 여러 원격 네트워크에 접근할 수 있습니다.</p>
 </li>
 </ul>
 </div>
@@ -331,28 +331,28 @@
 </div>
 </div>
 <div class="paragraph">
-<p>Router R1 is described in the following examples.</p>
+<p>라우터 R1은 다음 예제들에서 설명됩니다.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_l3_interface_configuration"><a class="anchor" href="#_l3_interface_configuration"></a>2. L3 Interface Configuration</h2>
+<h2 id="_l3_interface_configuration"><a class="anchor" href="#_l3_interface_configuration"></a>2. L3 인터페이스 구성</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The L3 interfaces of R1 are configured as shown below:</p>
+<p>R1의 L3 인터페이스는 아래와 같이 구성됩니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>VLAN 1: IP address 1.0.0.1/8.</p>
+<p>VLAN 1: IP 주소 1.0.0.1/8.</p>
 </li>
 <li>
-<p>VLAN 2: IP address 2.0.0.1/8.</p>
+<p>VLAN 2: IP 주소 2.0.0.1/8.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>IPATCH request message:</p>
+<p>IPATCH 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-l3-intf" class="listingblock">
 <div class="content">
@@ -389,26 +389,26 @@
 </div>
 </div>
 <div class="sect1">
-<h2 id="_static_route_configuration"><a class="anchor" href="#_static_route_configuration"></a>3. Static Route Configuration</h2>
+<h2 id="_static_route_configuration"><a class="anchor" href="#_static_route_configuration"></a>3. 정적 라우트 구성</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The static routes of R1 are configured as shown below:</p>
+<p>R1의 정적 라우트는 아래와 같이 구성됩니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Network 4.4.0.0/16 via 2.0.0.2.</p>
+<p>네트워크 4.4.0.0/16은 2.0.0.2를 통해 접근.</p>
 </li>
 <li>
-<p>Network 3.3.0.0/16 via 2.0.0.2.</p>
+<p>네트워크 3.3.0.0/16은 2.0.0.2를 통해 접근.</p>
 </li>
 <li>
-<p>Network 0.0.0.0/0 via 2.0.0.2 (default route).</p>
+<p>네트워크 0.0.0.0/0은 2.0.0.2를 통해 접근 (기본 라우트).</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>IPATCH request message:</p>
+<p>IPATCH 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-l3-srt" class="listingblock">
 <div class="content">
@@ -439,35 +439,35 @@
 </div>
 </div>
 <div class="sect1">
-<h2 id="_routing_table"><a class="anchor" href="#_routing_table"></a>4. Routing Table</h2>
+<h2 id="_routing_table"><a class="anchor" href="#_routing_table"></a>4. 라우팅 테이블</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The routing table of R1 is retrieved as shown below.</p>
+<p>R1의 라우팅 테이블은 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>It includes local routes based on L3 interface configuration and remote routes based on static route configuration:</p>
+<p>L3 인터페이스 구성에 기반한 로컬 라우트와 정적 라우트 구성에 기반한 원격 라우트를 포함합니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Net 0.0.0.0/0, static/remote route via 2.0.0.2.</p>
+<p>네트워크 0.0.0.0/0, 2.0.0.2를 통한 정적/원격 라우트.</p>
 </li>
 <li>
-<p>Net 1.0.0.0/8, direct/local route via VLAN 1.</p>
+<p>네트워크 1.0.0.0/8, VLAN 1을 통한 직접/로컬 라우트.</p>
 </li>
 <li>
-<p>Net 2.0.0.0/8, direct/local route via VLAN 2.</p>
+<p>네트워크 2.0.0.0/8, VLAN 2를 통한 직접/로컬 라우트.</p>
 </li>
 <li>
-<p>Net 3.3.0.0/16, static/remote route via 2.0.0.2.</p>
+<p>네트워크 3.3.0.0/16, 2.0.0.2를 통한 정적/원격 라우트.</p>
 </li>
 <li>
-<p>Net 4.4.0.0/16, static/remote route via 2.0.0.2.</p>
+<p>네트워크 4.4.0.0/16, 2.0.0.2를 통한 정적/원격 라우트.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-l3-rt" class="listingblock">
 <div class="content">
@@ -475,7 +475,7 @@
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-l3-rt" class="listingblock">
 <div class="content">
@@ -520,23 +520,23 @@
 </div>
 </div>
 <div class="sect1">
-<h2 id="_arp_table"><a class="anchor" href="#_arp_table"></a>5. ARP Table</h2>
+<h2 id="_arp_table"><a class="anchor" href="#_arp_table"></a>5. ARP 테이블</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The ARP table of R1 is retrieved for each L3 interface as shown below:</p>
+<p>R1의 ARP 테이블은 아래와 같이 각 L3 인터페이스에 대해 검색됩니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>VLAN1: IP address 1.0.0.2 via MAC address 00-00-00-00-00-12.</p>
+<p>VLAN1: IP 주소 1.0.0.2는 MAC 주소 00-00-00-00-00-12를 통해 접근.</p>
 </li>
 <li>
-<p>VLAN2: IP address 2.0.0.2 via MAC address 00-00-00-00-00-22.</p>
+<p>VLAN2: IP 주소 2.0.0.2는 MAC 주소 00-00-00-00-00-22를 통해 접근.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-l3-arp" class="listingblock">
 <div class="content">
@@ -546,7 +546,7 @@
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-l3-arp" class="listingblock">
 <div class="content">
@@ -563,16 +563,16 @@
 </div>
 </div>
 <div class="sect1">
-<h2 id="_l3_interface_counters"><a class="anchor" href="#_l3_interface_counters"></a>6. L3 Interface Counters</h2>
+<h2 id="_l3_interface_counters"><a class="anchor" href="#_l3_interface_counters"></a>6. L3 인터페이스 카운터</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The L3 interface counters of R1 are retrieved as shown below.</p>
+<p>R1의 L3 인터페이스 카운터는 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>In this example, 10 frames have been routed from VLAN 1 to VLAN 2.</p>
+<p>이 예제에서 10개의 프레임이 VLAN 1에서 VLAN 2로 라우팅되었습니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-l3-cnt" class="listingblock">
 <div class="content">
@@ -584,7 +584,7 @@
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-l3-cnt" class="listingblock">
 <div class="content">

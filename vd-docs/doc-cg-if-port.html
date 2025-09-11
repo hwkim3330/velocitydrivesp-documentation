@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Switch Interface Port :: VelocityDRIVE-SP Documentation</title>
+    <title>스위치 인터페이스 포트 :: VelocityDRIVE-SP Documentation</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -52,19 +52,19 @@
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <span class="nav-text">Interface</span>
+    <span class="nav-text">인터페이스</span>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
+    <a class="nav-link" href="doc-cg-if-naming.html">네이밍</a>
   </li>
   <li class="nav-item is-current-page" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
+    <a class="nav-link" href="doc-cg-if-port.html">포트</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
+    <a class="nav-link" href="doc-cg-if-aggr.html">링크 집계</a>
   </li>
 </ul>
   </li>
@@ -282,8 +282,8 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li>Interface</li>
-    <li><a href="doc-cg-if-port.html">Port</a></li>
+    <li>인터페이스</li>
+    <li><a href="doc-cg-if-port.html">포트</a></li>
   </ul>
 </nav>
 <div class="page-versions">
@@ -299,29 +299,29 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Switch Interface Port</h1>
+<h1 class="page">스위치 인터페이스 포트</h1>
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>Port interfaces are the physical Ethernet ports of the switch.</p>
+<p>포트 인터페이스는 스위치의 물리적 이더넷 포트입니다.</p>
 </div>
 <div class="paragraph">
-<p>The following examples operate on the first port ('1') of the switch.</p>
+<p>다음 예제들은 스위치의 첫 번째 포트('1')에서 작동합니다.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_port_configuration"><a class="anchor" href="#_port_configuration"></a>1. Port Configuration</h2>
+<h2 id="_port_configuration"><a class="anchor" href="#_port_configuration"></a>1. 포트 구성</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_port_administrative_state"><a class="anchor" href="#_port_administrative_state"></a>1.1. Port Administrative State</h3>
+<h3 id="_port_administrative_state"><a class="anchor" href="#_port_administrative_state"></a>1.1. 포트 관리 상태</h3>
 <div class="paragraph">
-<p>The administrative state can be used to force a port down.
-By default, ports are enabled and become operational when connected to a compatible link partner.
-The administrative state is disabled as shown below.</p>
+<p>관리 상태는 포트를 강제로 비활성화하는 데 사용할 수 있습니다.
+기본적으로 포트는 활성화되어 있으며 호환 가능한 링크 파트너에 연결되면 작동상태가 됩니다.
+아래와 같이 관리 상태를 비활성화합니다.</p>
 </div>
 <div class="paragraph">
-<p>IPATCH request message:</p>
+<p>IPATCH 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-port-conf-disable" class="listingblock">
 <div class="content">
@@ -330,10 +330,10 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>The administrative state is retrieved as shown below.</p>
+<p>관리 상태는 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-conf-ena" class="listingblock">
 <div class="content">
@@ -341,7 +341,7 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-conf-ena" class="listingblock">
 <div class="content">
@@ -351,12 +351,12 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_port_speed"><a class="anchor" href="#_port_speed"></a>1.2. Port Speed</h3>
+<h3 id="_port_speed"><a class="anchor" href="#_port_speed"></a>1.2. 포트 속도</h3>
 <div class="paragraph">
-<p>The example below shows how to set the port speed to 100 Mbps and disable auto-negotiation.</p>
+<p>아래 예제는 포트 속도를 100 Mbps로 설정하고 자동 협상을 비활성화하는 방법을 보여줍니다.</p>
 </div>
 <div class="paragraph">
-<p>IPATCH request message:</p>
+<p>IPATCH 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-port-conf-speed" class="listingblock">
 <div class="content">
@@ -370,10 +370,10 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>The port speed and other parameters are retrieved as shown below.</p>
+<p>포트 속도 및 기타 매개변수들은 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-conf-mchp" class="listingblock">
 <div class="content">
@@ -382,7 +382,7 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-conf-mchp" class="listingblock">
 <div class="content">
@@ -396,12 +396,12 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_port_maximum_frame_size"><a class="anchor" href="#_port_maximum_frame_size"></a>1.3. Port Maximum Frame Size</h3>
+<h3 id="_port_maximum_frame_size"><a class="anchor" href="#_port_maximum_frame_size"></a>1.3. 포트 최대 프레임 크기</h3>
 <div class="paragraph">
-<p>The example below shows how to set the maximum frame size to the standard Ethernet length.</p>
+<p>아래 예제는 최대 프레임 크기를 표준 이더넷 길이로 설정하는 방법을 보여줍니다.</p>
 </div>
 <div class="paragraph">
-<p>IPATCH request message:</p>
+<p>IPATCH 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-port-conf-max-frame" class="listingblock">
 <div class="content">
@@ -414,15 +414,15 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_port_status"><a class="anchor" href="#_port_status"></a>2. Port Status</h2>
+<h2 id="_port_status"><a class="anchor" href="#_port_status"></a>2. 포트 상태</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_port_link_status"><a class="anchor" href="#_port_link_status"></a>2.1. Port Link Status</h3>
+<h3 id="_port_link_status"><a class="anchor" href="#_port_link_status"></a>2.1. 포트 링크 상태</h3>
 <div class="paragraph">
-<p>Link status for a port is retrieved as shown below.</p>
+<p>포트의 링크 상태는 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-status-link" class="listingblock">
 <div class="content">
@@ -430,7 +430,7 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-status-link" class="listingblock">
 <div class="content">
@@ -440,12 +440,12 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_port_detailed_status"><a class="anchor" href="#_port_detailed_status"></a>2.2. Port Detailed Status</h3>
+<h3 id="_port_detailed_status"><a class="anchor" href="#_port_detailed_status"></a>2.2. 포트 상세 상태</h3>
 <div class="paragraph">
-<p>Detailed status for a port is retrieved as shown below.</p>
+<p>포트의 상세 상태는 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-status-all" class="listingblock">
 <div class="content">
@@ -464,7 +464,7 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-status-all" class="listingblock">
 <div class="content">
@@ -496,60 +496,60 @@ The administrative state is disabled as shown below.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_port_counters"><a class="anchor" href="#_port_counters"></a>3. Port Counters</h2>
+<h2 id="_port_counters"><a class="anchor" href="#_port_counters"></a>3. 포트 카운터</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Statistics counters are provided per switch port:</p>
+<p>통계 카운터는 스위치 포트별로 제공됩니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>RMON counters (RFC 2819)</p>
+<p>RMON 카운터 (RFC 2819)</p>
 </li>
 <li>
-<p>Interfaces group counters (RFC 2863)</p>
+<p>인터페이스 그룹 카운터 (RFC 2863)</p>
 </li>
 <li>
-<p>Ethernet-like interface counters (RFC 3635)</p>
+<p>이더넷 유사 인터페이스 카운터 (RFC 3635)</p>
 </li>
 <li>
-<p>Bridge discard counter (RFC 4188)</p>
+<p>브리지 폐기 카운터 (RFC 4188)</p>
 </li>
 <li>
-<p>Frame Preemption counters (IEEE 802.3br)</p>
+<p>프레임 선점 카운터 (IEEE 802.3br)</p>
 </li>
 <li>
-<p>Traffic class counters (proprietary)</p>
+<p>트래픽 클래스 카운터 (독점)</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>It is possible to clear all counters for a given port.</p>
+<p>주어진 포트의 모든 카운터를 지울 수 있습니다.</p>
 </div>
 <div class="paragraph">
-<p>The examples below retrieve various counters from a switch port.
-These frames have been received by the port prior to the accesses shown:</p>
+<p>아래 예제들은 스위치 포트에서 다양한 카운터를 검색합니다.
+이 프레임들은 표시된 액세스 이전에 포트에서 수신되었습니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>One frame with unicast DMAC and length 64</p>
+<p>유니캐스트 DMAC와 길이 64의 프레임 하나</p>
 </li>
 <li>
-<p>One frame with multicast DMAC and length 128</p>
+<p>멀티캐스트 DMAC와 길이 128의 프레임 하나</p>
 </li>
 <li>
-<p>One frame with broadcast DMAC and length 256</p>
+<p>브로드캐스트 DMAC와 길이 256의 프레임 하나</p>
 </li>
 </ul>
 </div>
 <div class="sect2">
-<h3 id="_rmon_frame_preemption_and_traffic_class_counters"><a class="anchor" href="#_rmon_frame_preemption_and_traffic_class_counters"></a>3.1. RMON, Frame Preemption and traffic class counters</h3>
+<h3 id="_rmon_frame_preemption_and_traffic_class_counters"><a class="anchor" href="#_rmon_frame_preemption_and_traffic_class_counters"></a>3.1. RMON, 프레임 선점 및 트래픽 클래스 카운터</h3>
 <div class="paragraph">
-<p>RMON, Frame Preemption and traffic class counters are retrieved as shown below.</p>
+<p>RMON, 프레임 선점 및 트래픽 클래스 카운터는 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-cnt-rmon" class="listingblock">
 <div class="content">
@@ -558,7 +558,7 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-cnt-rmon" class="listingblock">
 <div class="content">
@@ -615,12 +615,12 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_interface_group_counters"><a class="anchor" href="#_interface_group_counters"></a>3.2. Interface group counters</h3>
+<h3 id="_interface_group_counters"><a class="anchor" href="#_interface_group_counters"></a>3.2. 인터페이스 그룹 카운터</h3>
 <div class="paragraph">
-<p>Interface group counters are retrieved as shown below.</p>
+<p>인터페이스 그룹 카운터는 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-cnt-intf" class="listingblock">
 <div class="content">
@@ -628,7 +628,7 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-cnt-intf" class="listingblock">
 <div class="content">
@@ -650,12 +650,12 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_ethernet_like_interface_counters"><a class="anchor" href="#_ethernet_like_interface_counters"></a>3.3. Ethernet-like interface counters</h3>
+<h3 id="_ethernet_like_interface_counters"><a class="anchor" href="#_ethernet_like_interface_counters"></a>3.3. 이더넷 유사 인터페이스 카운터</h3>
 <div class="paragraph">
-<p>Ethernet-like interface counters are retrieved as shown below.</p>
+<p>이더넷 유사 인터페이스 카운터는 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-cnt-eth" class="listingblock">
 <div class="content">
@@ -664,7 +664,7 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-cnt-eth" class="listingblock">
 <div class="content">
@@ -678,10 +678,10 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Pause frame counters are retrieved as shown below:</p>
+<p>일시정지 프레임 카운터는 아래와 같이 검색됩니다:</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-cnt-pause" class="listingblock">
 <div class="content">
@@ -690,7 +690,7 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-cnt-pause" class="listingblock">
 <div class="content">
@@ -702,12 +702,12 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_bridge_counter"><a class="anchor" href="#_bridge_counter"></a>3.4. Bridge counter</h3>
+<h3 id="_bridge_counter"><a class="anchor" href="#_bridge_counter"></a>3.4. 브리지 카운터</h3>
 <div class="paragraph">
-<p>The bridge discard counter is retrieved as shown below.</p>
+<p>브리지 폐기 카운터는 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-cnt-bridge" class="listingblock">
 <div class="content">
@@ -716,7 +716,7 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-cnt-bridge" class="listingblock">
 <div class="content">
@@ -727,12 +727,12 @@ These frames have been received by the port prior to the accesses shown:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_clear_counters"><a class="anchor" href="#_clear_counters"></a>3.5. Clear counters</h3>
+<h3 id="_clear_counters"><a class="anchor" href="#_clear_counters"></a>3.5. 카운터 지우기</h3>
 <div class="paragraph">
-<p>Counters for a port are cleared as shown below.</p>
+<p>포트의 카운터는 아래와 같이 지워집니다.</p>
 </div>
 <div class="paragraph">
-<p>POST request message:</p>
+<p>POST 요청 메시지:</p>
 </div>
 <div id="cg-post-req-port-cnt-clear" class="listingblock">
 <div class="content">

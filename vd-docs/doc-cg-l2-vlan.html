@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Virtual LAN Configuration Guide (VLAN) :: VelocityDRIVE-SP Documentation</title>
+    <title>VLAN 구성 가이드 :: VelocityDRIVE-SP Documentation</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -70,7 +70,7 @@
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
+    <a class="nav-link" href="doc-cg-l2.html">L2 전달</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
@@ -79,7 +79,7 @@
     <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+    <a class="nav-link" href="doc-cg-l2-mirror.html">미러링</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
@@ -282,7 +282,7 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li><a href="doc-cg-l2.html">L2 Forwarding</a></li>
+    <li><a href="doc-cg-l2.html">L2 전달</a></li>
     <li><a href="doc-cg-l2-vlan.html">VLAN</a></li>
   </ul>
 </nav>
@@ -299,55 +299,55 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Virtual LAN Configuration Guide (VLAN)</h1>
+<h1 class="page">VLAN 구성 가이드</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 개요</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document describes VLAN-related configuration and retrieval of status information.</p>
+<p>이 문서는 VLAN 관련 구성 및 상태 정보 업드 방법을 설명합니다.</p>
 </div>
 <div class="paragraph">
-<p>An Ethernet VLAN (Virtual Local Area Network) is a technology that allows segmentation of a physical network into
-multiple logical networks, improving network performance, enhancing security, and simplifying management.</p>
+<p>VLAN(Virtual Local Area Network)은 물리적 네트워크를 여러 논리적 네트워크로
+분할할 수 있는 기술로, 네트워크 성능을 향상시키고 보안을 강화하며 관리를 단순화합니다.</p>
 </div>
 <div class="sect2">
-<h3 id="_basic_concepts"><a class="anchor" href="#_basic_concepts"></a>1.1. Basic Concepts</h3>
+<h3 id="_basic_concepts"><a class="anchor" href="#_basic_concepts"></a>1.1. 기본 개념</h3>
 <div class="ulist">
 <ul>
 <li>
-<p>Segmentation: VLANs divide a single physical network into multiple logical networks.
-Each VLAN acts as a separate forwarding and learning domain, separating frames from devices in the
-different VLANs.</p>
+<p>세그먼테이션: VLAN은 단일 물리적 네트워크를 여러 논리적 네트워크로 분할합니다.
+각 VLAN은 별도의 전달 및 학습 도메인 역할을 하여 서로 다른 VLAN의
+디바이스로부터 프레임을 분리합니다.</p>
 </li>
 <li>
-<p>Tagging: VLANs use frame tagging (IEEE 802.1Q) to identify which VLAN a particular Ethernet frame belongs to.</p>
+<p>태깅: VLAN은 프레임 태깅(IEEE 802.1Q)을 사용하여 특정 이더넷 프레임이 어떤 VLAN에 속하는지 식별합니다.</p>
 </li>
 <li>
-<p>VLAN ID: Each VLAN is assigned a unique identifier called a VLAN ID, which ranges from 1 to 4094.</p>
+<p>VLAN ID: 각 VLAN은 VLAN ID라고 하는 고유 식별자가 할당되며, 범위는 1부터 4094까지입니다.</p>
 </li>
 </ul>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_how_vlans_work"><a class="anchor" href="#_how_vlans_work"></a>1.2. How VLANs Work</h3>
+<h3 id="_how_vlans_work"><a class="anchor" href="#_how_vlans_work"></a>1.2. VLAN 동작 원리</h3>
 <div class="paragraph">
-<p>VLANs are configured on network switches with a number of member ports.
-Frames in a VLAN can only be forwarded between member ports.</p>
+<p>VLAN은 여러 멤버 포트를 가진 네트워크 스위치에서 구성됩니다.
+VLAN의 프레임은 멤버 포트 간에만 전달될 수 있습니다.</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Access Ports: These ports are assigned to a single VLAN and are typically used to connect end devices
-like computers and printers.<br></p>
+<p>액세스 포트: 이러한 포트는 단일 VLAN에 할당되며 일반적으로 컴퓨터나 프린터와 같은
+단말 디바이스를 연결하는 데 사용됩니다.<br></p>
 </li>
 <li>
-<p>Trunk Ports: These ports can carry traffic from multiple VLANs and are used to connect switches to each
-other. Frame tagging is used to identify which VLAN the traffic belongs to.</p>
+<p>트럭크 포트: 이러한 포트는 여러 VLAN의 트래픽을 전달할 수 있으며 스위치를 서로
+연결하는 데 사용됩니다. 프레임 태깅은 트래픽이 어떤 VLAN에 속하는지 식별하는 데 사용됩니다.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>Tagging behavior depends on the type of port.</p>
+<p>태깅 동작은 포트 유형에 따라 달라집니다.</p>
 </div>
 <div class="ulist">
 <ul>
@@ -371,7 +371,7 @@ to ports that are part of that VLAN.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="vlan-custom-et"><a class="anchor" href="#vlan-custom-et"></a>2. Custom EtherType</h2>
+<h2 id="vlan-custom-et"><a class="anchor" href="#vlan-custom-et"></a>2. 커스텀 EtherType</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The switch can be configured with a Custom EtherType that can be the recognized Tag EtherType on a Custom-Tag aware port.<br>
@@ -384,7 +384,7 @@ The port type has to be configured as <code>provider-custom-network-port</code> 
 <p>Let&#8217;s see that the port type is <code>d-bridge-port</code> (TAG un-aware) by default:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-custom-port-type" class="listingblock">
 <div class="content">
@@ -393,7 +393,7 @@ The port type has to be configured as <code>provider-custom-network-port</code> 
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-custom-port-type" class="listingblock">
 <div class="content">
@@ -406,7 +406,7 @@ The port type has to be configured as <code>provider-custom-network-port</code> 
 <p>Let&#8217;s see that the switch Custom EtherType is 0x88A8 (S-TAG) by default:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-custom-etype" class="listingblock">
 <div class="content">
@@ -415,7 +415,7 @@ The port type has to be configured as <code>provider-custom-network-port</code> 
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-custom-etype" class="listingblock">
 <div class="content">
@@ -429,7 +429,7 @@ The port type has to be configured as <code>provider-custom-network-port</code> 
 port type as Custom-Tag aware on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-custom-etype" class="listingblock">
 <div class="content">
@@ -439,7 +439,7 @@ port type as Custom-Tag aware on port '1':</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-custom-port-type" class="listingblock">
 <div class="content">
@@ -488,7 +488,7 @@ By default, there is no discard on the inner tag enabled - the inner tag is cons
 <p>Let&#8217;s see that inner tag discard is not enabled by default:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-inner-tag" class="listingblock">
 <div class="content">
@@ -498,7 +498,7 @@ By default, there is no discard on the inner tag enabled - the inner tag is cons
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-inner-tag" class="listingblock">
 <div class="content">
@@ -511,7 +511,7 @@ By default, there is no discard on the inner tag enabled - the inner tag is cons
 <p>Discard any inner tag - only allow single tagged frames:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-inner-tag-any" class="listingblock">
 <div class="content">
@@ -525,7 +525,7 @@ By default, there is no discard on the inner tag enabled - the inner tag is cons
 <p>Discard inner C-Tag:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-inner-tag-c" class="listingblock">
 <div class="content">
@@ -539,7 +539,7 @@ By default, there is no discard on the inner tag enabled - the inner tag is cons
 <p>Let&#8217;s see that inner C-Tag discard is enabled:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-inner-tag-1" class="listingblock">
 <div class="content">
@@ -549,7 +549,7 @@ By default, there is no discard on the inner tag enabled - the inner tag is cons
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-inner-tag-1" class="listingblock">
 <div class="content">
@@ -684,7 +684,7 @@ Tagged VID10  |  |  Double-Tagged VID20 + VID30
 <p>Delete the default VLAN 1 to avoid any conflicts.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-uc-vlan-delete" class="listingblock">
 <div class="content">
@@ -709,7 +709,7 @@ If the <code>port-type</code> is <code>provider-custom-network-port</code>, the 
 The interface (port) name '3' must have <code>port-type</code> as <code>c-vlan-bridge-port</code> meaning C-TAG aware.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-uc-vlan-port-type" class="listingblock">
 <div class="content">
@@ -722,7 +722,7 @@ The interface (port) name '3' must have <code>port-type</code> as <code>c-vlan-b
 <p>Let&#8217;s confirm that the port type indeed has been changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-uc-vlan-port-type" class="listingblock">
 <div class="content">
@@ -731,7 +731,7 @@ The interface (port) name '3' must have <code>port-type</code> as <code>c-vlan-b
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-uc-vlan-port-type" class="listingblock">
 <div class="content">
@@ -753,7 +753,7 @@ If <code>acceptable-frame</code> type is set to <code>admit-only-untagged-and-pr
 The interface (port) name '3' must have <code>acceptable-frame</code> as <code>admit-only-VLAN-tagged-frames</code>.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-uc-vlan-accept-frame" class="listingblock">
 <div class="content">
@@ -766,7 +766,7 @@ The interface (port) name '3' must have <code>acceptable-frame</code> as <code>a
 <p>Let&#8217;s confirm that the port <code>acceptable-frame</code> indeed has been changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-uc-vlan-accept-frame" class="listingblock">
 <div class="content">
@@ -775,7 +775,7 @@ The interface (port) name '3' must have <code>acceptable-frame</code> as <code>a
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-uc-vlan-accept-frame" class="listingblock">
 <div class="content">
@@ -795,7 +795,7 @@ By default, Ingress Filtering is disabled.</p>
 <p>The interface (port) name '3' must have Ingress Filtering enabled.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ingr-filt" class="listingblock">
 <div class="content">
@@ -808,7 +808,7 @@ By default, Ingress Filtering is disabled.</p>
 <p>Let&#8217;s confirm that Ingress Filtering is indeed enabled:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-ingr-filt" class="listingblock">
 <div class="content">
@@ -817,7 +817,7 @@ By default, Ingress Filtering is disabled.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-ingr-filt" class="listingblock">
 <div class="content">
@@ -836,7 +836,7 @@ By default, Ingress Filtering is disabled.</p>
 <p>The interface (port) name '1' must have PVID 10 in order to classify untagged frames to VLAN10.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-uc-vlan-pvid1" class="listingblock">
 <div class="content">
@@ -849,7 +849,7 @@ By default, Ingress Filtering is disabled.</p>
 <p>The interface (port) name '2' must have PVID 20 in order to classify untagged frames to VLAN20.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-uc-vlan-pvid2" class="listingblock">
 <div class="content">
@@ -862,7 +862,7 @@ By default, Ingress Filtering is disabled.</p>
 <p>Let&#8217;s confirm that the PVID has indeed been changed on port 1:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-uc-vlan-pvid" class="listingblock">
 <div class="content">
@@ -871,7 +871,7 @@ By default, Ingress Filtering is disabled.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-uc-vlan-pvid" class="listingblock">
 <div class="content">
@@ -888,7 +888,7 @@ By default, Ingress Filtering is disabled.</p>
 Port1 must be an <code>untagged</code> port and Port3 must be a <code>tagged</code> port.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-uc-vlan10" class="listingblock">
 <div class="content">
@@ -911,7 +911,7 @@ Port1 must be an <code>untagged</code> port and Port3 must be a <code>tagged</co
 Port2 must be an <code>untagged</code> port and Port3 must be a <code>tagged</code> port.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-uc-vlan20" class="listingblock">
 <div class="content">
@@ -933,7 +933,7 @@ Port2 must be an <code>untagged</code> port and Port3 must be a <code>tagged</co
 <p>Let&#8217;s confirm that VLAN10 and VLAN20 have indeed been added:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-uc-vlan" class="listingblock">
 <div class="content">
@@ -942,7 +942,7 @@ Port2 must be an <code>untagged</code> port and Port3 must be a <code>tagged</co
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-uc-vlan" class="listingblock">
 <div class="content">

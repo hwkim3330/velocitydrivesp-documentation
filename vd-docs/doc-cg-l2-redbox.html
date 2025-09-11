@@ -70,7 +70,7 @@
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
+    <a class="nav-link" href="doc-cg-l2.html">L2 전달</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
@@ -79,7 +79,7 @@
     <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+    <a class="nav-link" href="doc-cg-l2-mirror.html">미러링</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
@@ -282,7 +282,7 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li><a href="doc-cg-l2.html">L2 Forwarding</a></li>
+    <li><a href="doc-cg-l2.html">L2 전달</a></li>
     <li><a href="doc-cg-l2-redbox.html">RedBox</a></li>
   </ul>
 </nav>
@@ -301,53 +301,53 @@
 <article class="doc">
 <h1 class="page">HSR/PRP RedBox</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 개요</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The High-availability Redundancy Protocol (HSR) and the Parallel Redundancy Protocol (PRP)
-can be used to provide redundancy in the network. The switch supports a number of
-Redundancy Box (RedBox) instances for this purpose.</p>
+<p>HSR(High-availability Redundancy Protocol)과 PRP(Parallel Redundancy Protocol)는
+네트워크에서 중복성을 제공하는 데 사용될 수 있습니다. 스위치는 이러한 목적을 위해
+여러 RedBox(중복성 박스) 인스턴스를 지원합니다.</p>
 </div>
 <div class="paragraph">
-<p>HSR and PRP are described in the IEC-62439-3 standard. The following terminology is used:</p>
+<p>HSR과 PRP는 IEC-62439-3 표준에 설명되어 있습니다. 다음 용어가 사용됩니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>SAN: Singly Attached Node.</p>
+<p>SAN: 단일 연결 노드(Singly Attached Node).</p>
 </li>
 <li>
-<p>DAN: Doubly Attached Node.</p>
+<p>DAN: 이중 연결 노드(Doubly Attached Node).</p>
 </li>
 <li>
-<p>DANH: DAN with HSR.</p>
+<p>DANH: HSR을 사용하는 DAN.</p>
 </li>
 <li>
-<p>DANP: DAN with PRP.</p>
+<p>DANP: PRP를 사용하는 DAN.</p>
 </li>
 <li>
-<p>VDANH: Virtual DANH (HSR node via RedBox).</p>
+<p>VDANH: 가상 DANH (RedBox를 통한 HSR 노드).</p>
 </li>
 <li>
-<p>VDANP: Virtual DANP (PRP node via RedBox).</p>
+<p>VDANP: 가상 DANP (RedBox를 통한 PRP 노드).</p>
 </li>
 <li>
-<p>HSR-SAN: RedBox mode used for connecting SANs to HSR network.</p>
+<p>HSR-SAN: SAN을 HSR 네트워크에 연결하는 데 사용되는 RedBox 모드.</p>
 </li>
 <li>
-<p>PRP-SAN: RedBox mode used for connecting SANs to PRP network.</p>
+<p>PRP-SAN: SAN을 PRP 네트워크에 연결하는 데 사용되는 RedBox 모드.</p>
 </li>
 <li>
-<p>HSR-PRP: RedBox mode used for connecting HSR and PRP networks.</p>
+<p>HSR-PRP: HSR과 PRP 네트워크를 연결하는 데 사용되는 RedBox 모드.</p>
 </li>
 <li>
-<p>HSR-HSR: RedBox mode used for connecting HSR networks.</p>
+<p>HSR-HSR: HSR 네트워크를 연결하는 데 사용되는 RedBox 모드.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>The diagram below shows PRP and HSR networks connected using RedBoxes.
-The network has the following parts seen from left to right:</p>
+<p>아래 다이어그램은 RedBox를 사용하여 연결된 PRP와 HSR 네트워크를 보여줍니다.
+네트워크는 왼쪽부터 오른쪽으로 다음 부분들로 구성되어 있습니다:</p>
 </div>
 <div class="ulist">
 <ul>

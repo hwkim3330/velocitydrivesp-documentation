@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Link aggregation :: VelocityDRIVE-SP Documentation</title>
+    <title>링크 집계 :: VelocityDRIVE-SP Documentation</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -52,19 +52,19 @@
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <span class="nav-text">Interface</span>
+    <span class="nav-text">인터페이스</span>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
+    <a class="nav-link" href="doc-cg-if-naming.html">네이밍</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
+    <a class="nav-link" href="doc-cg-if-port.html">포트</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
   </li>
   <li class="nav-item is-current-page" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
+    <a class="nav-link" href="doc-cg-if-aggr.html">링크 집계</a>
   </li>
 </ul>
   </li>
@@ -282,8 +282,8 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li>Interface</li>
-    <li><a href="doc-cg-if-aggr.html">Link aggregation</a></li>
+    <li>인터페이스</li>
+    <li><a href="doc-cg-if-aggr.html">링크 집계</a></li>
   </ul>
 </nav>
 <div class="page-versions">
@@ -299,27 +299,27 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Link aggregation</h1>
+<h1 class="page">링크 집계</h1>
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>Ports between two switches may be grouped, forming a link aggregation.
-An aggregation provides increased bandwidth and redundancy.
-This can be done with static aggregation or dynamic aggregation:</p>
+<p>두 스위치 간의 포트들을 그룹화하여 링크 집계를 형성할 수 있습니다.
+집계는 대역폭 증가와 중복성을 제공합니다.
+이는 정적 집계 또는 동적 집계로 수행할 수 있습니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Static aggregations are established when setup in both switches.</p>
+<p>정적 집계는 양쪽 스위치에서 설정될 때 설정됩니다.</p>
 </li>
 <li>
-<p>Dymamic aggregations must also be setup in both switches. The Link
-Aggregation Control Protocol (LACP) is used to control the aggregation.</p>
+<p>동적 집계도 양쪽 스위치에서 설정되어야 합니다. 링크
+집계 제어 프로토콜(LACP)이 집계를 제어하는 데 사용됩니다.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>The following link aggregation examples use group 1 for the first two ports of switch A.</p>
+<p>다음 링크 집계 예제들은 스위치 A의 처음 두 포트에 대해 그룹 1을 사용합니다.</p>
 </div>
 <div class="literalblock">
 <div class="content">
@@ -342,15 +342,15 @@ Aggregation Control Protocol (LACP) is used to control the aggregation.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_dynamic_aggregation"><a class="anchor" href="#_dynamic_aggregation"></a>1. Dynamic Aggregation</h2>
+<h2 id="_dynamic_aggregation"><a class="anchor" href="#_dynamic_aggregation"></a>1. 동적 집계</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_lacp_port_configuration"><a class="anchor" href="#_lacp_port_configuration"></a>1.1. LACP Port Configuration</h3>
+<h3 id="_lacp_port_configuration"><a class="anchor" href="#_lacp_port_configuration"></a>1.1. LACP 포트 구성</h3>
 <div class="paragraph">
-<p>The configuration of a dynamic aggregation is shown below.</p>
+<p>동적 집계의 구성이 아래에 나타나 있습니다.</p>
 </div>
 <div class="paragraph">
-<p>IPATCH request message:</p>
+<p>IPATCH 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-aggr-lacp-conf" class="listingblock">
 <div class="content">
@@ -367,10 +367,10 @@ Aggregation Control Protocol (LACP) is used to control the aggregation.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>The configuration of the first port is retrieved as shown below.</p>
+<p>첫 번째 포트의 구성이 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-aggr-lacp-conf" class="listingblock">
 <div class="content">
@@ -379,7 +379,7 @@ Aggregation Control Protocol (LACP) is used to control the aggregation.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-aggr-lacp-conf" class="listingblock">
 <div class="content">
@@ -393,10 +393,10 @@ Aggregation Control Protocol (LACP) is used to control the aggregation.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_lacp_group_configuration"><a class="anchor" href="#_lacp_group_configuration"></a>1.2. LACP Group Configuration</h3>
+<h3 id="_lacp_group_configuration"><a class="anchor" href="#_lacp_group_configuration"></a>1.2. LACP 그룹 구성</h3>
 <div class="paragraph">
-<p>An aggreation interface must be created before group parameters and statistics can be accessed.
-IPATCH request message:</p>
+<p>그룹 매개변수와 통계에 액세스하기 전에 집계 인터페이스를 생성해야 합니다.
+IPATCH 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-aggr-intf" class="listingblock">
 <div class="content">
@@ -406,10 +406,10 @@ IPATCH request message:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>The LACP group can be setup as a 1:1 Active/Standby link as shown below.</p>
+<p>LACP 그룹은 아래와 같이 1:1 활성/대기 링크로 설정할 수 있습니다.</p>
 </div>
 <div class="paragraph">
-<p>IPATCH request message:</p>
+<p>IPATCH 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-aggr-group" class="listingblock">
 <div class="content">
@@ -421,12 +421,12 @@ IPATCH request message:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_lacp_port_status"><a class="anchor" href="#_lacp_port_status"></a>1.3. LACP Port Status</h3>
+<h3 id="_lacp_port_status"><a class="anchor" href="#_lacp_port_status"></a>1.3. LACP 포트 상태</h3>
 <div class="paragraph">
-<p>The LACP status of the first port is retrieved as shown below.</p>
+<p>첫 번째 포트의 LACP 상태가 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-aggr-lacp-status" class="listingblock">
 <div class="content">
@@ -435,7 +435,7 @@ IPATCH request message:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-aggr-lacp-status" class="listingblock">
 <div class="content">
@@ -458,12 +458,12 @@ IPATCH request message:</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_lacp_port_counters"><a class="anchor" href="#_lacp_port_counters"></a>1.4. LACP Port Counters</h3>
+<h3 id="_lacp_port_counters"><a class="anchor" href="#_lacp_port_counters"></a>1.4. LACP 포트 카운터</h3>
 <div class="paragraph">
-<p>The LACP counters of the first port are retrieved as shown below.</p>
+<p>첫 번째 포트의 LACP 카운터가 아래와 같이 검색됩니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-aggr-lacp-counters" class="listingblock">
 <div class="content">
@@ -472,7 +472,7 @@ IPATCH request message:</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-aggr-lacp-counters" class="listingblock">
 <div class="content">
@@ -492,13 +492,13 @@ IPATCH request message:</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_static_aggregation"><a class="anchor" href="#_static_aggregation"></a>2. Static Aggregation</h2>
+<h2 id="_static_aggregation"><a class="anchor" href="#_static_aggregation"></a>2. 정적 집계</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The configuration of a static aggregation is shown below.</p>
 </div>
 <div class="paragraph">
-<p>IPATCH request message:</p>
+<p>IPATCH 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-aggr-static" class="listingblock">
 <div class="content">
@@ -517,14 +517,14 @@ IPATCH request message:</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_aggregation_counters"><a class="anchor" href="#_aggregation_counters"></a>3. Aggregation Counters</h2>
+<h2 id="_aggregation_counters"><a class="anchor" href="#_aggregation_counters"></a>3. 집계 카운터</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Interface counters of the ports and the aggregation group are retrieved as shown below.
 One broadcast frame has been received by each port prior to the accesses.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-aggr-counters" class="listingblock">
 <div class="content">
@@ -536,7 +536,7 @@ One broadcast frame has been received by each port prior to the accesses.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-aggr-counters" class="listingblock">
 <div class="content">

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Filtering Database (FDB) Configuration Guide :: VelocityDRIVE-SP Documentation</title>
+    <title>FDB (전달 데이터베이스) 구성 가이드 :: VelocityDRIVE-SP Documentation</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -70,7 +70,7 @@
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
+    <a class="nav-link" href="doc-cg-l2.html">L2 전달</a>
 <ul class="nav-list">
   <li class="nav-item is-current-page" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
@@ -79,7 +79,7 @@
     <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+    <a class="nav-link" href="doc-cg-l2-mirror.html">미러링</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
@@ -282,7 +282,7 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li><a href="doc-cg-l2.html">L2 Forwarding</a></li>
+    <li><a href="doc-cg-l2.html">L2 전달</a></li>
     <li><a href="doc-cg-l2-fdb.html">FDB</a></li>
   </ul>
 </nav>
@@ -299,73 +299,72 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Filtering Database (FDB) Configuration Guide</h1>
+<h1 class="page">FDB (전달 데이터베이스) 구성 가이드</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 개요</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document describes Filtering Database related configuration and retrieval of status
-information.<br></p>
+<p>이 문서는 FDB(전달 데이터베이스) 관련 구성 및 상태 정보 업드 방법을 설명합니다.<br></p>
 </div>
 <div class="paragraph">
-<p>The Filtering Database is also called the Forwarding Database or MAC Address Table.
-It helps direct network frames to their intended destination. The database has these basic functions:<br></p>
+<p>FDB(전달 데이터베이스)는 필터링 데이터베이스 또는 MAC 주소 테이블이라고도 불립니다.
+네트워크 프레임을 의도된 목적지로 안내하는 역할을 합니다. 데이터베이스는 다음과 같은 기본 기능을 가지고 있습니다:<br></p>
 </div>
 <div class="paragraph">
-<p>Dynamic entries:<br>
-When a frame ingresses on a port, the port, the classified VLAN, and the source MAC address
-are saved in the database - this is called a dynamic entry. Over time, the switch builds a table
-mapping MAC addresses to specific ports in specific VLANs.<br></p>
+<p>동적 엔트리:<br>
+프레임이 포트로 유입될 때, 포트, 분류된 VLAN, 소스 MAC 주소가
+데이터베이스에 저장됩니다 - 이것을 동적 엔트리라고 합니다. 시간이 지나면서 스위치는
+특정 VLAN의 특정 포트에 MAC 주소를 매핑하는 테이블을 구축합니다.<br></p>
 </div>
 <div class="paragraph">
-<p>Static entries:<br>
-In the database, entries can be saved by management, this is called a static entry.</p>
+<p>정적 엔트리:<br>
+데이터베이스에서 엔트리는 관리에 의해 저장될 수 있으며, 이를 정적 엔트리라고 합니다.</p>
 </div>
 <div class="paragraph">
-<p>Forwarding:<br>
-When a frame ingresses on a port in a classified VLAN, the switch looks in the database to find the
-destination MAC address in this VLAN. If found, the switch forwards the frame to the corresponding port.<br></p>
+<p>전달:<br>
+분류된 VLAN의 포트로 프레임이 유입될 때, 스위치는 데이터베이스에서 이 VLAN의
+목적지 MAC 주소를 찾습니다. 찾으면 스위치는 프레임을 해당 포트로 전달합니다.<br></p>
 </div>
 <div class="paragraph">
-<p>Flooding:<br>
-If the destination MAC address in the VLAN is not found in the table, the switch will send the frame to
-all ports except the one on which it was received.<br></p>
+<p>플러딩:<br>
+VLAN의 목적지 MAC 주소가 테이블에서 찾을 수 없으면, 스위치는 프레임을 수신한
+포트를 제외한 모든 포트로 전송합니다.<br></p>
 </div>
 <div class="paragraph">
-<p>Aging of dynamic entries:<br>
-If a dynamic entry source MAC address is not seen on the learned port for a certain period (age-time),
-then it is removed from the database.<br></p>
+<p>동적 엔트리의 에이징:<br>
+동적 엔트리의 소스 MAC 주소가 학습된 포트에서 일정 기간(age-time) 동안 보이지 않으면,
+데이터베이스에서 제거됩니다.<br></p>
 </div>
 <div class="paragraph">
-<p>Flush:
-The database can be flushed by management, meaning the dynamic entries are deleted and the learning
-process is restarted.<br></p>
+<p>플러시:
+데이터베이스는 관리에 의해 플러시될 수 있으며, 이는 동적 엔트리가 삭제되고 학습
+프로세스가 다시 시작됨을 의미합니다.<br></p>
 </div>
 <div class="paragraph">
-<p>Filtering:<br>
-The switch uses the MAC address table to filter traffic.
-Frames are only forwarded to the necessary ports.
-For example, if an ingress frame has a destination MAC address that is learned on the ingress port,
-it is not forwarded.<br></p>
+<p>필터링:<br>
+스위치는 MAC 주소 테이블을 사용하여 트래픽을 필터링합니다.
+프레임은 필요한 포트로만 전달됩니다.
+예를 들어, 유입 프레임의 목적지 MAC 주소가 유입 포트에서 학습된 경우,
+전달되지 않습니다.<br></p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_static_entries"><a class="anchor" href="#_static_entries"></a>2. Static entries.</h2>
+<h2 id="_static_entries"><a class="anchor" href="#_static_entries"></a>2. 정적 엔트리</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Static entries are added to the FDB by management and are never removed by aging.<br>
-Static entries can have multiple destination ports, meaning that the frame matching the entry is forwarded
-to all those ports.<br>
-Static entries can be deleted by management.</p>
+<p>정적 엔트리는 관리에 의해 FDB에 추가되며 에이징에 의해 제거되지 않습니다.<br>
+정적 엔트리는 여러 목적지 포트를 가질 수 있으며, 이는 엔트리와 일치하는 프레임이
+모든 해당 포트로 전달됨을 의미합니다.<br>
+정적 엔트리는 관리에 의해 삭제될 수 있습니다.</p>
 </div>
 <div class="sect2">
-<h3 id="_add_a_unicast_static_entry_with_one_destination_port"><a class="anchor" href="#_add_a_unicast_static_entry_with_one_destination_port"></a>2.1. Add a unicast static entry with one destination port.</h3>
+<h3 id="_add_a_unicast_static_entry_with_one_destination_port"><a class="anchor" href="#_add_a_unicast_static_entry_with_one_destination_port"></a>2.1. 하나의 목적지 포트를 가진 유니캐스트 정적 엔트리 추가</h3>
 <div class="paragraph">
-<p>The entry has only one destination port.</p>
+<p>엔트리는 하나의 목적지 포트만 가집니다.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-mac-table-add" class="listingblock">
 <div class="content">
@@ -381,12 +380,12 @@ Static entries can be deleted by management.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_a_multicast_static_entry_with_two_destination_ports"><a class="anchor" href="#_add_a_multicast_static_entry_with_two_destination_ports"></a>2.2. Add a multicast static entry with two destination ports:</h3>
+<h3 id="_add_a_multicast_static_entry_with_two_destination_ports"><a class="anchor" href="#_add_a_multicast_static_entry_with_two_destination_ports"></a>2.2. 두 개의 목적지 포트를 가진 멀티캐스트 정적 엔트리 추가:</h3>
 <div class="paragraph">
-<p>The entry has multiple destination ports.</p>
+<p>엔트리는 여러 목적지 포트를 가집니다.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-mac-table-add-multi" class="listingblock">
 <div class="content">
@@ -405,42 +404,42 @@ Static entries can be deleted by management.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_dynamic_entries"><a class="anchor" href="#_dynamic_entries"></a>3. Dynamic entries.</h2>
+<h2 id="_dynamic_entries"><a class="anchor" href="#_dynamic_entries"></a>3. 동적 엔트리</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Dynamic entries are added due to frames ingressing on a port and can be removed due to aging.<br>
-Dynamic entries have only one destination port, the port it was last seen at ingress.<br>
-Dynamic entries can be flushed or deleted by management.</p>
+<p>동적 엔트리는 포트로 유입되는 프레임으로 인해 추가되며 에이징으로 인해 제거될 수 있습니다.<br>
+동적 엔트리는 하나의 목적지 포트만 가지며, 이는 마지막으로 유입에서 본 포트입니다.<br>
+동적 엔트리는 관리에 의해 플러시되거나 삭제될 수 있습니다.</p>
 </div>
 <div class="sect2">
-<h3 id="_flush_the_filtering_database"><a class="anchor" href="#_flush_the_filtering_database"></a>3.1. Flush the Filtering Database.</h3>
+<h3 id="_flush_the_filtering_database"><a class="anchor" href="#_flush_the_filtering_database"></a>3.1. FDB 플러시</h3>
 <div class="paragraph">
-<p>To remove dynamic entries, the Filtering Database can be flushed in different ways:</p>
+<p>동적 엔트리를 제거하기 위해 FDB는 다양한 방법으로 플러시될 수 있습니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Flush the whole database.</p>
+<p>전체 데이터베이스 플러시</p>
 </li>
 <li>
-<p>Flush all entries on a port.</p>
+<p>포트의 모든 엔트리 플러시</p>
 </li>
 <li>
-<p>Flush all entries in a VLAN.</p>
+<p>VLAN의 모든 엔트리 플러시</p>
 </li>
 <li>
-<p>Flush all entries on a port in a VLAN.</p>
+<p>VLAN의 포트에 있는 모든 엔트리 플러시</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>It is controlled by the 'vid' and 'port' input leaves in the 'fdb-flush' action as described in the YANG.</p>
+<p>YANG에서 설명된 대로 'fdb-flush' 액션의 'vid' 및 'port' 입력 리프로 제어됩니다.</p>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s start by showing the content of the Filtering Database:</p>
+<p>FDB의 내용을 보여주는 것부터 시작하겠습니다:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-flush-mac_table-1" class="listingblock">
 <div class="content">
@@ -499,7 +498,7 @@ Dynamic entries can be flushed or deleted by management.</p>
 <p>Show that the dynamic entry is removed from the Filtering Database:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-flush-mac_table-2" class="listingblock">
 <div class="content">
@@ -539,7 +538,7 @@ Dynamic entries can be flushed or deleted by management.</p>
 <p>The aging time is set to 100 seconds.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-mac-age-time" class="listingblock">
 <div class="content">
@@ -552,7 +551,7 @@ Dynamic entries can be flushed or deleted by management.</p>
 <p>Let&#8217;s confirm that the aging time indeed has been changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-mac-age-time" class="listingblock">
 <div class="content">
@@ -581,7 +580,7 @@ deleted.<br></p>
 <p>This disables aging for all entries in the Filtering Database:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-mac-ageing" class="listingblock">
 <div class="content">
@@ -620,10 +619,10 @@ deleted.<br></p>
 to a static entry.</p>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s start by showing the content of the Filtering Database:</p>
+<p>FDB의 내용을 보여주는 것부터 시작하겠습니다:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-uc-mac-ageing" class="listingblock">
 <div class="content">
@@ -660,7 +659,7 @@ to a static entry.</p>
 <p>To disable aging on this entry, we will convert it into a static entry:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-uc-mac-ageing" class="listingblock">
 <div class="content">
@@ -678,7 +677,7 @@ to a static entry.</p>
 <p>Let&#8217;s dump the Filtering Database again to see that the entry is now static:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-uc-mac-ageing-1" class="listingblock">
 <div class="content">
@@ -711,7 +710,7 @@ to a static entry.</p>
 <p>Enable aging again on a MAC address by deleting the static entry:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-uc-mac-ageing-1" class="listingblock">
 <div class="content">
@@ -734,7 +733,7 @@ to a static entry.</p>
 <p>Disable learning on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-mac-learn-dis" class="listingblock">
 <div class="content">
@@ -748,7 +747,7 @@ to a static entry.</p>
 <p>Let&#8217;s confirm that the MAC address learning has been disabled on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-mac-learn-dis" class="listingblock">
 <div class="content">
@@ -782,7 +781,7 @@ In one-shot mode, aging is disabled, meaning entries can only be removed from th
 management delete or flush.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-mac-one-shot" class="listingblock">
 <div class="content">
@@ -830,7 +829,7 @@ Flooding should be avoided as it can create congestion in the switch and in the 
 <p>Following is an example of how to limit the learning budget to <code>200</code> entries on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-mac-learn-limit" class="listingblock">
 <div class="content">
@@ -844,7 +843,7 @@ Flooding should be avoided as it can create congestion in the switch and in the 
 <p>Let&#8217;s read back the MAC-learning budget on port '1':</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-mac-learn-limit" class="listingblock">
 <div class="content">
@@ -882,7 +881,7 @@ The entry is identified by VID and MAC address.</p>
 <p>Delete the static multicast entry:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-mac-table-del" class="listingblock">
 <div class="content">
@@ -899,7 +898,7 @@ The entry is identified by VID and MAC address.</p>
 <p>Get all entries in the Filtering Database - dynamic and static.</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-mac-table" class="listingblock">
 <div class="content">
@@ -952,7 +951,7 @@ if it is known that the same MAC only exists in one VLAN.</p>
 <p>Confirm that the <code>vid-to-fid</code> list is empty:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-vid-to-fid" class="listingblock">
 <div class="content">
@@ -989,7 +988,7 @@ if it is known that the same MAC only exists in one VLAN.</p>
 <p>Let&#8217;s confirm that the VIDs have been added to the <code>vid-to-fid</code> table:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-vid-to-fid-1" class="listingblock">
 <div class="content">
@@ -1013,7 +1012,7 @@ if it is known that the same MAC only exists in one VLAN.</p>
 <p>Now delete the VID 200 entry:</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-vid-to-fid-del" class="listingblock">
 <div class="content">
@@ -1026,7 +1025,7 @@ if it is known that the same MAC only exists in one VLAN.</p>
 <p>Let&#8217;s confirm that the VID 200 entry has been deleted from the <code>vid-to-fid</code> table:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-vid-to-fid-2" class="listingblock">
 <div class="content">
@@ -1152,7 +1151,7 @@ will happen.</p>
 were accepted:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-mac-floodmasks" class="listingblock">
 <div class="content">

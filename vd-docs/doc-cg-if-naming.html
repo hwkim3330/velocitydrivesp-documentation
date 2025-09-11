@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Switch Interface Naming :: VelocityDRIVE-SP Documentation</title>
+    <title>스위치 인터페이스 네이밍 :: VelocityDRIVE-SP Documentation</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -52,19 +52,19 @@
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <span class="nav-text">Interface</span>
+    <span class="nav-text">인터페이스</span>
 <ul class="nav-list">
   <li class="nav-item is-current-page" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
+    <a class="nav-link" href="doc-cg-if-naming.html">네이밍</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
+    <a class="nav-link" href="doc-cg-if-port.html">포트</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
+    <a class="nav-link" href="doc-cg-if-aggr.html">링크 집계</a>
   </li>
 </ul>
   </li>
@@ -282,8 +282,8 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li>Interface</li>
-    <li><a href="doc-cg-if-naming.html">Naming</a></li>
+    <li>인터페이스</li>
+    <li><a href="doc-cg-if-naming.html">네이밍</a></li>
   </ul>
 </nav>
 <div class="page-versions">
@@ -299,59 +299,59 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Switch Interface Naming</h1>
+<h1 class="page">스위치 인터페이스 네이밍</h1>
 <div class="paragraph">
-<p>The switch supports a number of interface types managed using the ietf-interfaces YANG model.</p>
+<p>스위치는 ietf-interfaces YANG 모델을 사용하여 관리되는 여러 인터페이스 유형을 지원합니다.</p>
 </div>
 <div class="paragraph">
-<p>Each interface is identified by a name depending on the interface type.</p>
+<p>각 인터페이스는 인터페이스 유형에 따라 이름으로 식별됩니다.</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Port Interfaces</p>
+<p>포트 인터페이스</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Physical Ethernet ports, always present (system-controlled).</p>
+<p>물리적 이더넷 포트, 항상 존재함 (시스템 제어).</p>
 </li>
 <li>
-<p>The name is derived from the port number.</p>
+<p>이름은 포트 번호에서 파생됩니다.</p>
 </li>
 <li>
-<p>The first port interface is named '1'.</p>
+<p>첫 번째 포트 인터페이스는 '1'로 명명됩니다.</p>
 </li>
 </ul>
 </div>
 </li>
 <li>
-<p>Aggregation Interfaces</p>
+<p>집계 인터페이스</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Aggregated port interfaces, configured by the user (user-controlled).</p>
+<p>사용자가 구성하는 집계된 포트 인터페이스 (사용자 제어).</p>
 </li>
 <li>
-<p>The name is derived from the group number.</p>
+<p>이름은 그룹 번호에서 파생됩니다.</p>
 </li>
 <li>
-<p>The first aggregation interface is named 'AGGR1'.</p>
+<p>첫 번째 집계 인터페이스는 'AGGR1'로 명명됩니다.</p>
 </li>
 </ul>
 </div>
 </li>
 <li>
-<p>L3 Interfaces (IP management or routing)</p>
+<p>L3 인터페이스 (IP 관리 또는 라우팅)</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Management interfaces, configured by the user (user-controlled).</p>
+<p>사용자가 구성하는 관리 인터페이스 (사용자 제어).</p>
 </li>
 <li>
-<p>The name is derived from the VLAN ID of the interface.</p>
+<p>이름은 인터페이스의 VLAN ID에서 파생됩니다.</p>
 </li>
 <li>
-<p>The L3 interface based on VLAN 123 is named 'L3V123'.</p>
+<p>VLAN 123을 기반으로 한 L3 인터페이스는 'L3V123'로 명명됩니다.</p>
 </li>
 </ul>
 </div>
@@ -359,11 +359,10 @@
 </ul>
 </div>
 <div class="paragraph">
-<p>The following messages show the interface types retrieved from a switch
-with 4 Ethernet ports, one aggregation group and an L3 interface setup on VLAN 1.</p>
+<p>다음 메시지는 4개의 이더넷 포트, 하나의 집계 그룹 및 VLAN 1에 설정된 L3 인터페이스가 있는 스위치에서 검색된 인터페이스 유형을 보여줍니다.</p>
 </div>
 <div class="paragraph">
-<p>FETCH request message:</p>
+<p>FETCH 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-intf-type" class="listingblock">
 <div class="content">
@@ -381,7 +380,7 @@ with 4 Ethernet ports, one aggregation group and an L3 interface setup on VLAN 1
 </div>
 </div>
 <div class="paragraph">
-<p>FETCH response message:</p>
+<p>FETCH 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-intf-type" class="listingblock">
 <div class="content">

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>VelocityDRIVE-SP-2025.06 Release Notes :: VelocityDRIVE-SP Documentation</title>
+    <title>VelocityDRIVE-SP-2025.06 릴리스 노트 :: VelocityDRIVE-SP 문서</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -12,10 +12,10 @@
 <header class="header">
   <nav class="navbar">
     <div class="navbar-brand">
-      <a class="navbar-item" href="..">VelocityDRIVE-SP Documentation</a>
+      <a class="navbar-item" href="..">VelocityDRIVE-SP 문서</a>
       <div class="navbar-item search hide-for-print">
         <div id="search-field" class="field">
-          <input id="search-input" type="text" placeholder="Search the docs">
+          <input id="search-input" type="text" placeholder="문서 검색">
         </div>
       </div>
       <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
@@ -33,7 +33,7 @@
 <div class="nav-panel-menu is-active" data-panel="menu">
   <nav class="nav-menu">
     <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
-    <h3 class="title"><a href="doc-intro.html">Documentation</a></h3>
+    <h3 class="title"><a href="doc-intro.html">문서</a></h3>
 <ul class="nav-list">
   <li class="nav-item" data-depth="0">
 <ul class="nav-list">
@@ -280,8 +280,8 @@
   <a href="doc-intro.html" class="home-link"></a>
 <nav class="breadcrumbs" aria-label="breadcrumbs">
   <ul>
-    <li><a href="doc-intro.html">Documentation</a></li>
-    <li><a href="doc-cg-relnote.html">Release note</a></li>
+    <li><a href="doc-intro.html">문서</a></li>
+    <li><a href="doc-cg-relnote.html">릴리스 노트</a></li>
   </ul>
 </nav>
 <div class="page-versions">
@@ -297,7 +297,7 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">VelocityDRIVE-SP-2025.06 Release Notes</h1>
+<h1 class="page">VelocityDRIVE-SP-2025.06 릴리스 노트</h1>
 <div class="sect1">
 <h2 id="_2025_06"><a class="anchor" href="#_2025_06"></a>1. 2025.06</h2>
 <div class="sectionbody">
@@ -311,16 +311,14 @@ YANG Catalog SHA:   5151bae07677b1501f9cf52637f2a38f</pre>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_new_management_features"><a class="anchor" href="#_new_management_features"></a>1.1. New Management Features</h3>
+<h3 id="_new_management_features"><a class="anchor" href="#_new_management_features"></a>1.1. 새로운 관리 기능</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>HSR/PRP (IEC-62439-3): A new <a href="_attachments/yang-catalog.html#mchp-velocitysp-redbox" class="xref attachment">YANG</a> and application module to add RedBox
-support has been added (<a href="doc-cg-l2-redbox.html" class="xref page">details here</a>).</p>
+<p>HSR/PRP (IEC-62439-3): RedBox 지원을 추가하는 새로운 <a href="_attachments/yang-catalog.html#mchp-velocitysp-redbox" class="xref attachment">YANG</a>과 응용 모듈이 추가되었습니다 (<a href="doc-cg-l2-redbox.html" class="xref page">자세한 내용은 여기</a>).</p>
 </li>
 <li>
-<p>802.1AS: Implement more YANG leaves to comply with AVNU and/or Automotive test
-suites.</p>
+<p>802.1AS: AVNU 및/또는 자동차 테스트 스위트를 준수하기 위해 더 많은 YANG 리프를 구현하였습니다.</p>
 <div class="olist loweralpha">
 <ol class="loweralpha" type="a">
 <li>
@@ -341,22 +339,17 @@ peer-delay and sync interval at stable state.</p>
 </div>
 </li>
 <li>
-<p>DTLS settings in the CoAP server are now configured for MUP1 and IP
-individually (<a href="doc-cg-mgmt-coap.html" class="xref page">details here</a>).</p>
+<p>CoAP 서버의 DTLS 설정이 이제 MUP1과 IP에 대해 개별적으로 구성됩니다 (<a href="doc-cg-mgmt-coap.html" class="xref page">자세한 내용은 여기</a>).</p>
 </li>
 </ol>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_board_configuration_features"><a class="anchor" href="#_board_configuration_features"></a>1.2. Board Configuration Features</h3>
+<h3 id="_board_configuration_features"><a class="anchor" href="#_board_configuration_features"></a>1.2. 보드 구성 기능</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>The EXTMOD sub-system has been extended to allow implementation of an external PHY
-driver. The basic driver model is described in
-<a href="doc-tailor.html#extmod-phy" class="xref page">this section</a>. To activate the EXTMOD driver
-for a given port, use the <code>extmod</code> bool in the <code>bridge</code> section as described
-in <a href="doc-tailor-boardconf.html#bridge" class="xref page">bridge</a> section.</p>
+<p>EXTMOD 서브시스템이 외부 PHY 드라이버 구현을 허용하도록 확장되었습니다. 기본 드라이버 모델은 <a href="doc-tailor.html#extmod-phy" class="xref page">이 섹션</a>에 설명되어 있습니다. 주어진 포트에 대해 EXTMOD 드라이버를 활성화하려면 <a href="doc-tailor-boardconf.html#bridge" class="xref page">브리지</a> 섹션에서 설명된 대로 <code>bridge</code> 섹션에서 <code>extmod</code> bool을 사용하세요.</p>
 </li>
 <li>
 <p>The board-config YANG has been extended with an <code>extmod</code> driver which can be
@@ -392,12 +385,9 @@ instructions on how to do this calibration.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_new_images"><a class="anchor" href="#_new_images"></a>1.3. New images</h3>
+<h3 id="_new_images"><a class="anchor" href="#_new_images"></a>1.3. 새로운 이미지</h3>
 <div class="paragraph">
-<p>This release introduces a new image variant where DTLS is enabled by default
-(also on MUP1). All images are offered in a variant with and without DTLS
-enabled by default. See <a href="doc-evb-lan969x-fw-files.html" class="xref page">LAN969x Firmware File Types</a> and
-<a href="doc-evb-lan966x-fw-files.html" class="xref page">LAN966x Firmware File Types</a> for more details.</p>
+<p>이 릴리스는 DTLS가 기본적으로 활성화된 (MUP1에서도) 새로운 이미지 변형을 도입합니다. 모든 이미지는 DTLS가 기본적으로 활성화된 변형과 그렇지 않은 변형으로 제공됩니다. 자세한 내용은 <a href="doc-evb-lan969x-fw-files.html" class="xref page">LAN969x 펌웨어 파일 유형</a>과 <a href="doc-evb-lan966x-fw-files.html" class="xref page">LAN966x 펌웨어 파일 유형</a>을 참조하세요.</p>
 </div>
 </div>
 </div>

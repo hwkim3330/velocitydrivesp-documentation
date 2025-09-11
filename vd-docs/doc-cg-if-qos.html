@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Quality Of Service :: VelocityDRIVE-SP Documentation</title>
+    <title>QoS (서비스 품질) :: VelocityDRIVE-SP Documentation</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -52,19 +52,19 @@
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <span class="nav-text">Interface</span>
+    <span class="nav-text">인터페이스</span>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
+    <a class="nav-link" href="doc-cg-if-naming.html">네이밍</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
+    <a class="nav-link" href="doc-cg-if-port.html">포트</a>
   </li>
   <li class="nav-item is-current-page" data-depth="3">
     <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
+    <a class="nav-link" href="doc-cg-if-aggr.html">링크 집계</a>
   </li>
 </ul>
   </li>
@@ -282,7 +282,7 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li>Interface</li>
+    <li>인터페이스</li>
     <li><a href="doc-cg-if-qos.html">QoS</a></li>
   </ul>
 </nav>
@@ -299,24 +299,24 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Quality Of Service</h1>
+<h1 class="page">QoS (서비스 품질)</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document describes QoS-related configuration and retrieval of status information.</p>
+<p>이 문서는 QoS 관련 구성 및 상태 정보 검색에 대해 설명합니다.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_set_the_default_priority_on_a_port"><a class="anchor" href="#_set_the_default_priority_on_a_port"></a>2. Set the default priority on a port.</h2>
+<h2 id="_set_the_default_priority_on_a_port"><a class="anchor" href="#_set_the_default_priority_on_a_port"></a>2. 포트에서 기본 우선순위 설정</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The interface (port) name is '1'<br>
-The default priority is set to 3.</p>
+<p>인터페이스(포트) 이름은 '1'입니다<br>
+기본 우선순위는 3으로 설정됩니다.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-default-prio" class="listingblock">
 <div class="content">
@@ -326,10 +326,10 @@ The default priority is set to 3.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s confirm that the default priority indeed has been changed:</p>
+<p>기본 우선순위가 실제로 변경되었는지 확인해보겠습니다:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-default-prio" class="listingblock">
 <div class="content">
@@ -338,7 +338,7 @@ The default priority is set to 3.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-default-prio" class="listingblock">
 <div class="content">
@@ -350,22 +350,21 @@ The default priority is set to 3.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_set_the_pcp_decoding_map_on_a_port"><a class="anchor" href="#_set_the_pcp_decoding_map_on_a_port"></a>3. Set the PCP decoding map on a port.</h2>
+<h2 id="_set_the_pcp_decoding_map_on_a_port"><a class="anchor" href="#_set_the_pcp_decoding_map_on_a_port"></a>3. 포트에서 PCP 디코딩 맵 설정</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>It is the 'pcp-decoding-map/priority-map' that does the mapping of
-TAG PCP value to priority (queue) and drop eligibility.<br>
-By default, there is no 'priority-map' meaning mapping is not enabled, meaning the frame
-is assigned the port default priority.</p>
+<p>'pcp-decoding-map/priority-map'이 TAG PCP 값을 우선순위(큐) 및 드롭 자격에 매핑하는 역할을 합니다.<br>
+기본적으로 'priority-map'이 없어 매핑이 활성화되지 않으며, 이는 프레임이
+포트 기본 우선순위를 할당받는다는 의미입니다.</p>
 </div>
 <div class="paragraph">
 <p>The interface (port) name is '1'<br></p>
 </div>
 <div class="paragraph">
-<p>Let&#8217;s start by showing that the 'pcp-decoding-map' is empty:</p>
+<p>'pcp-decoding-map'이 비어있음을 보여주는 것부터 시작합시다:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-decoding-map-1" class="listingblock">
 <div class="content">
@@ -374,7 +373,7 @@ is assigned the port default priority.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-decoding-map-1" class="listingblock">
 <div class="content">
@@ -384,7 +383,7 @@ is assigned the port default priority.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Create an empty 'priority-map' meaning mapping is enabled and do default mapping as defined in 802.1.</p>
+<p>빈 'priority-map'을 생성하여 매핑을 활성화하고 802.1에서 정의된 기본 매핑을 수행합니다.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -399,7 +398,7 @@ PCP 7 -&gt; (Prio 7 - dei false)</pre>
 </div>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-decoding-map" class="listingblock">
 <div class="content">
@@ -413,7 +412,7 @@ PCP 7 -&gt; (Prio 7 - dei false)</pre>
 Show that the 'priority-map' is empty:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-decoding-map-2" class="listingblock">
 <div class="content">
@@ -422,7 +421,7 @@ Show that the 'priority-map' is empty:</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-decoding-map-2" class="listingblock">
 <div class="content">
@@ -437,7 +436,7 @@ Show that the 'priority-map' is empty:</p>
 PCP 2 &#8594; (Prio 7 - dei false)</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-decoding-priority-map" class="listingblock">
 <div class="content">
@@ -453,7 +452,7 @@ PCP 2 &#8594; (Prio 7 - dei false)</p>
 <p>Let&#8217;s confirm that an element in 'priority-map' is as expected (NOT default):</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-decoding-map-3" class="listingblock">
 <div class="content">
@@ -462,7 +461,7 @@ PCP 2 &#8594; (Prio 7 - dei false)</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-decoding-map-3" class="listingblock">
 <div class="content">
@@ -478,7 +477,7 @@ PCP 2 &#8594; (Prio 7 - dei false)</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_set_the_pcp_encoding_map_on_a_port"><a class="anchor" href="#_set_the_pcp_encoding_map_on_a_port"></a>4. Set the PCP encoding map on a port.</h2>
+<h2 id="_set_the_pcp_encoding_map_on_a_port"><a class="anchor" href="#_set_the_pcp_encoding_map_on_a_port"></a>4. 포트에서 PCP 인코딩 맵 설정</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>It is the 'pcp-encoding-map/priority-map' that does the mapping of
@@ -493,7 +492,7 @@ is assigned to the ingress TAG PCP (classified PCP).</p>
 <p>Let&#8217;s start by showing that the 'pcp-encoding-map' is empty:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-encoding-map-1" class="listingblock">
 <div class="content">
@@ -502,7 +501,7 @@ is assigned to the ingress TAG PCP (classified PCP).</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-encoding-map-1" class="listingblock">
 <div class="content">
@@ -512,7 +511,7 @@ is assigned to the ingress TAG PCP (classified PCP).</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Create an empty 'priority-map' meaning mapping is enabled and do default mapping as defined in 802.1.</p>
+<p>빈 'priority-map'을 생성하여 매핑을 활성화하고 802.1에서 정의된 기본 매핑을 수행합니다.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -527,7 +526,7 @@ is assigned to the ingress TAG PCP (classified PCP).</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-encoding-map" class="listingblock">
 <div class="content">
@@ -541,7 +540,7 @@ is assigned to the ingress TAG PCP (classified PCP).</p>
 Show that the 'priority-map' is empty:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-encoding-map-2" class="listingblock">
 <div class="content">
@@ -550,7 +549,7 @@ Show that the 'priority-map' is empty:</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-encoding-map-2" class="listingblock">
 <div class="content">
@@ -565,7 +564,7 @@ Show that the 'priority-map' is empty:</p>
 (Prio 7 - dei false) &#8594; PCP 2</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-encoding-priority-map" class="listingblock">
 <div class="content">
@@ -581,7 +580,7 @@ Show that the 'priority-map' is empty:</p>
 <p>Let&#8217;s confirm that an element in 'priority-map' is as expected (NOT default):</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-encoding-map-3" class="listingblock">
 <div class="content">
@@ -590,7 +589,7 @@ Show that the 'priority-map' is empty:</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-encoding-map-3" class="listingblock">
 <div class="content">
@@ -606,7 +605,7 @@ Show that the 'priority-map' is empty:</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_configure_traffic_class_shaping_on_a_port"><a class="anchor" href="#_configure_traffic_class_shaping_on_a_port"></a>5. Configure traffic-class Shaping on a port.</h2>
+<h2 id="_configure_traffic_class_shaping_on_a_port"><a class="anchor" href="#_configure_traffic_class_shaping_on_a_port"></a>5. 포트에서 트래픽 클래스 셰이핑 구성</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The interface (port) name is '1'<br>
@@ -617,7 +616,7 @@ The shaper can be either Credit Based or Single Leaky.</p>
 <p>Let&#8217;s show that no shaper is enabled.</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-shapers-1" class="listingblock">
 <div class="content">
@@ -626,7 +625,7 @@ The shaper can be either Credit Based or Single Leaky.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-shapers-1" class="listingblock">
 <div class="content">
@@ -639,7 +638,7 @@ The shaper can be either Credit Based or Single Leaky.</p>
 <p>Enable Credit Based shaping on traffic class 3 with idle-slope 100 MB.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-cbs" class="listingblock">
 <div class="content">
@@ -654,7 +653,7 @@ The shaper can be either Credit Based or Single Leaky.</p>
 <p>Let&#8217;s confirm that the shaper for traffic class indeed has been changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-shapers-2" class="listingblock">
 <div class="content">
@@ -663,7 +662,7 @@ The shaper can be either Credit Based or Single Leaky.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-shapers-2" class="listingblock">
 <div class="content">
@@ -678,7 +677,7 @@ The shaper can be either Credit Based or Single Leaky.</p>
 <p>Enable Single Leaky Bucket shaping on traffic class 7 with CBS 2000 Bytes and CIR 50 MB.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-slb" class="listingblock">
 <div class="content">
@@ -694,7 +693,7 @@ The shaper can be either Credit Based or Single Leaky.</p>
 <p>Let&#8217;s confirm that the shaper for traffic class indeed has been changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-shapers-3" class="listingblock">
 <div class="content">
@@ -703,7 +702,7 @@ The shaper can be either Credit Based or Single Leaky.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-shapers-3" class="listingblock">
 <div class="content">
@@ -721,7 +720,7 @@ The shaper can be either Credit Based or Single Leaky.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="qos-sched-dwwr"><a class="anchor" href="#qos-sched-dwwr"></a>6. Configure Weighted Round Robin scheduling on a port.</h2>
+<h2 id="qos-sched-dwwr"><a class="anchor" href="#qos-sched-dwwr"></a>6. 포트에서 가중 라운드 로밈 스케줄링 구성</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>In WRR, each traffic-class is given a percentage of the available bandwidth.<br>
@@ -737,7 +736,7 @@ The traffic-classes not in the list use strict scheduling.</p>
 <p>The interface (port) name is '1'<br></p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-schedule-1" class="listingblock">
 <div class="content">
@@ -746,7 +745,7 @@ The traffic-classes not in the list use strict scheduling.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-schedule-1" class="listingblock">
 <div class="content">
@@ -764,7 +763,7 @@ The traffic-classes 3 - 4 - 5 - 6 - 7 are running strict scheduling.</p>
 <p>The interface (port) name is '1'<br></p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-schedule" class="listingblock">
 <div class="content">
@@ -780,7 +779,7 @@ The traffic-classes 3 - 4 - 5 - 6 - 7 are running strict scheduling.</p>
 <p>Let&#8217;s confirm that the WRR configuration is applied:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-schedule-2" class="listingblock">
 <div class="content">
@@ -789,7 +788,7 @@ The traffic-classes 3 - 4 - 5 - 6 - 7 are running strict scheduling.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-schedule-2" class="listingblock">
 <div class="content">
@@ -803,7 +802,7 @@ The traffic-classes 3 - 4 - 5 - 6 - 7 are running strict scheduling.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="qos-police"><a class="anchor" href="#qos-police"></a>7. Configure Port Policing on a port.</h2>
+<h2 id="qos-police"><a class="anchor" href="#qos-police"></a>7. 포트에서 포트 폴리싱 구성</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>On each port, a number of policers can be enabled. The maximum number of policers is hardware dependent.
@@ -824,7 +823,7 @@ The rate can burst at a higher rate until a configured number of bytes (<code>bu
 <p>The interface (port) name is '1'<br></p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-policers-1" class="listingblock">
 <div class="content">
@@ -833,7 +832,7 @@ The rate can burst at a higher rate until a configured number of bytes (<code>bu
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-policers-1" class="listingblock">
 <div class="content">
@@ -850,7 +849,7 @@ The rate is 1000 frames per second.<br>
 The burst capacity is 2000 bytes.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-police-unknown-unicast" class="listingblock">
 <div class="content">
@@ -867,7 +866,7 @@ The burst capacity is 2000 bytes.</p>
 <p>Let&#8217;s confirm that the Port Policer indeed has been enabled:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-policers-2" class="listingblock">
 <div class="content">
@@ -876,7 +875,7 @@ The burst capacity is 2000 bytes.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-policers-2" class="listingblock">
 <div class="content">
@@ -921,7 +920,7 @@ The rate is 1000000 bits per second.<br>
 The burst capacity is 3000 bytes.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-police-known-multicast" class="listingblock">
 <div class="content">
@@ -938,7 +937,7 @@ The burst capacity is 3000 bytes.</p>
 <p>Let&#8217;s confirm that two port policers have been enabled:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-policers-3" class="listingblock">
 <div class="content">
@@ -947,7 +946,7 @@ The burst capacity is 3000 bytes.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-policers-3" class="listingblock">
 <div class="content">
@@ -972,7 +971,7 @@ The burst capacity is 3000 bytes.</p>
 <p>The unknown-unicast Port Policer with index 1 is deleted.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-police-delete" class="listingblock">
 <div class="content">
@@ -985,7 +984,7 @@ The burst capacity is 3000 bytes.</p>
 <p>Let&#8217;s confirm that now only the known-multicast Port Policer is enabled:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-policers-4" class="listingblock">
 <div class="content">
@@ -994,7 +993,7 @@ The burst capacity is 3000 bytes.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-policers-4" class="listingblock">
 <div class="content">
@@ -1011,7 +1010,7 @@ The burst capacity is 3000 bytes.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_use_case_how_to_utilize_the_pcp_decoding_and_encoding"><a class="anchor" href="#_use_case_how_to_utilize_the_pcp_decoding_and_encoding"></a>8. Use case - how to utilize the PCP decoding and encoding</h2>
+<h2 id="_use_case_how_to_utilize_the_pcp_decoding_and_encoding"><a class="anchor" href="#_use_case_how_to_utilize_the_pcp_decoding_and_encoding"></a>8. 사용 사례 - PCP 디코딩 및 인코딩 활용 방법</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The PCP decoding and encoding can be used to control priority (queue) classification of ingress frames based
@@ -1031,7 +1030,7 @@ Port2: TAG aware. Frames are transmitted with classified VID as TAG VID value.</
 <p>The interface (port) names '1' and '2' must have 'port-type' as 'c-vlan-bridge-port' meaning C-TAG aware.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-uc-decoding-port-type" class="listingblock">
 <div class="content">
@@ -1041,7 +1040,7 @@ Port2: TAG aware. Frames are transmitted with classified VID as TAG VID value.</
 </div>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-uc-decoding-port-type-1" class="listingblock">
 <div class="content">
@@ -1058,7 +1057,7 @@ Port2: TAG aware. Frames are transmitted with classified VID as TAG VID value.</
 frames to VLAN10.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-uc-decoding-pvid" class="listingblock">
 <div class="content">
@@ -1075,7 +1074,7 @@ frames to VLAN10.</p>
 frames to priority (queue) 4.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-uc-decoding-default-prio" class="listingblock">
 <div class="content">
@@ -1091,7 +1090,7 @@ frames to priority (queue) 4.</p>
 <p>VLAN10 must have interface (port) names '1' and '2' as members.<br></p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-uc-decoding-vlan1" class="listingblock">
 <div class="content">
@@ -1116,7 +1115,7 @@ frames to priority (queue) 4.</p>
 <p>Create an empty 'priority-map' on ingress Port1.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-uc-decoding-map" class="listingblock">
 <div class="content">
@@ -1137,7 +1136,7 @@ PCP 6 &#8594; (Prio 3 - dei false)<br>
 PCP 7 &#8594; (Prio 4 - dei false)</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-uc-decoding-map-1" class="listingblock">
 <div class="content">
@@ -1177,7 +1176,7 @@ PCP 7 &#8594; (Prio 4 - dei false)</p>
 <p>Create an empty 'priority-map' on egress Port2.</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-uc-encoding-map" class="listingblock">
 <div class="content">
@@ -1198,7 +1197,7 @@ PCP 7 &#8594; (Prio 4 - dei false)</p>
 (Prio 7 - dei false) &#8594; PCP 2</p>
 </div>
 <div class="paragraph">
-<p><code>IPATCH</code> request message.</p>
+<p><code>IPATCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-ipatch-req-uc-encoding-map-1" class="listingblock">
 <div class="content">
@@ -1250,7 +1249,7 @@ C-TAGGED with VID 10 and PCP7 frame into port1 observing the frame egressing por
 <p>There are RX/TX counters per port per priority that can be used to verify what priority a frame was classified to.</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message.</p>
+<p><code>FETCH</code> 요청 메시지.</p>
 </div>
 <div id="cg-fetch-req-uc-decoding-stati" class="listingblock">
 <div class="content">
@@ -1259,7 +1258,7 @@ C-TAGGED with VID 10 and PCP7 frame into port1 observing the frame egressing por
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message.</p>
+<p><code>FETCH</code> 응답 메시지.</p>
 </div>
 <div id="cg-fetch-res-uc-decoding-stati" class="listingblock">
 <div class="content">

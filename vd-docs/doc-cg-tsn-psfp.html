@@ -299,30 +299,29 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Per Stream Filtering and Policing</h1>
+<h1 class="page">스트림별 필터링 및 폴리싱</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Per Stream Filtering and Policing (PSFP) can be used for filtering and policing
-of ingress frames classified to specific streams.</p>
+<p>스트림별 필터링 및 폴리싱(PSFP)은 특정 스트림으로 분류된 입력 프레임의 필터링과 폴리싱에 사용할 수 있습니다.</p>
 </div>
 <div class="paragraph">
-<p>Ingress frames are processed as shown in the diagram including these elements:</p>
+<p>입력 프레임은 다음 요소들을 포함하는 다이어그램에 나타난 바와 같이 처리됩니다:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Stream Identification (based on ingress port and frame fields).</p>
+<p>스트림 식별 (입력 포트와 프레임 필드 기반).</p>
 </li>
 <li>
-<p>Stream Filters (MaxSDU filter, gate mapping, meter mapping, counters).</p>
+<p>스트림 필터 (MaxSDU 필터, 게이트 매핑, 미터 매핑, 카운터).</p>
 </li>
 <li>
-<p>Stream Gates (gate control list).</p>
+<p>스트림 게이트 (게이트 제어 목록).</p>
 </li>
 <li>
-<p>Flow Meters (dual leaky bucket policers).</p>
+<p>플로우 미터 (이중 누수 버킷 폴리서).</p>
 </li>
 </ul>
 </div>

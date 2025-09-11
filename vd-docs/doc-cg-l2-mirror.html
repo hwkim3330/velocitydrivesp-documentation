@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Mirroring :: VelocityDRIVE-SP Documentation</title>
+    <title>미러링 :: VelocityDRIVE-SP Documentation</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -70,7 +70,7 @@
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
+    <a class="nav-link" href="doc-cg-l2.html">L2 전달</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
@@ -79,7 +79,7 @@
     <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
   </li>
   <li class="nav-item is-current-page" data-depth="3">
-    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+    <a class="nav-link" href="doc-cg-l2-mirror.html">미러링</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
@@ -282,7 +282,7 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li><a href="doc-cg-l2.html">L2 Forwarding</a></li>
+    <li><a href="doc-cg-l2.html">L2 전달</a></li>
     <li><a href="doc-cg-l2-mirror.html">Mirroring</a></li>
   </ul>
 </nav>
@@ -299,34 +299,34 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Mirroring</h1>
+<h1 class="page">미러링</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 개요</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Mirroring is a feature where ingress/egress frames on ports can be copied (mirrored) to one specific designated port.</p>
+<p>미러링은 포트의 유입/유출 프레임을 특정 지정된 포트로 복사(미러링)할 수 있는 기능입니다.</p>
 </div>
 <div class="paragraph">
-<p>A port can be configured to have the role 'Mirrored' or 'Monitor' in the Mirroring feature.<br>
-In a switch, there can only be one 'Monitor' port.<br>
-It is configurable if Ingress and/or Egress frames on the 'Mirrored' port are copied to the 'Monitor' port.</p>
+<p>포트는 미러링 기능에서 'Mirrored' 또는 'Monitor' 역할을 가지도록 구성될 수 있습니다.<br>
+스위치에는 하나의 'Monitor' 포트만 존재할 수 있습니다.<br>
+'Mirrored' 포트의 유입 및/또는 유출 프레임을 'Monitor' 포트로 복사할지 여부를 구성할 수 있습니다.</p>
 </div>
 <div class="paragraph">
-<p>By default, the port has no Mirroring role.</p>
+<p>기본적으로 포트는 미러링 역할을 가지지 않습니다.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_mirrored_role"><a class="anchor" href="#_mirrored_role"></a>2. Mirrored role.</h2>
+<h2 id="_mirrored_role"><a class="anchor" href="#_mirrored_role"></a>2. Mirrored 역할</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>First, let&#8217;s see that the port has no Mirroring role. It is determined as 'eth-mirror/config' is empty.</p>
+<p>먼저 포트가 미러링 역할을 가지지 않는지 확인해보겠습니다. 'eth-mirror/config'가 비어있는 것으로 판단됩니다.</p>
 </div>
 <div class="paragraph">
-<p>The interface (port) name is '1'<br></p>
+<p>인터페이스(포트) 이름은 '1'입니다<br></p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-mirror" class="listingblock">
 <div class="content">
@@ -335,7 +335,7 @@ It is configurable if Ingress and/or Egress frames on the 'Mirrored' port are co
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-mirror" class="listingblock">
 <div class="content">
@@ -345,16 +345,16 @@ It is configurable if Ingress and/or Egress frames on the 'Mirrored' port are co
 </div>
 </div>
 <div class="paragraph">
-<p>The port can copy frames to the <code>Monitor</code> port based on ingress or egress direction.</p>
+<p>포트는 유입 또는 유출 방향에 따라 <code>Monitor</code> 포트로 프레임을 복사할 수 있습니다.</p>
 </div>
 <div class="paragraph">
-<p>Configure a <code>Mirrored</code> port with these attributes:<br>
-Ingress Mirroring is enabled.<br>
-Egress Mirroring is disabled.<br>
-The interface (port) name is '1'.</p>
+<p>다음 속성으로 <code>Mirrored</code> 포트를 구성합니다:<br>
+유입 미러링이 활성화됨.<br>
+유출 미러링이 비활성화됨.<br>
+인터페이스(포트) 이름은 '1'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-mirrored" class="listingblock">
 <div class="content">
@@ -368,7 +368,7 @@ The interface (port) name is '1'.</p>
 <p>Let&#8217;s confirm the Mirroring configuration of the port:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-mirror-1" class="listingblock">
 <div class="content">
@@ -377,7 +377,7 @@ The interface (port) name is '1'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-mirror-1" class="listingblock">
 <div class="content">
@@ -391,7 +391,7 @@ The interface (port) name is '1'.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_monitor_role"><a class="anchor" href="#_monitor_role"></a>3. Monitor role.</h2>
+<h2 id="_monitor_role"><a class="anchor" href="#_monitor_role"></a>3. Monitor 역할</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>The <code>Monitor</code> port is transmitting mirrored frames. A trunk tag can be pushed to the frames,
@@ -404,7 +404,7 @@ Push of trunk TAG is enabled with VID 100.<br>
 The interface (port) name is '2'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-monitor" class="listingblock">
 <div class="content">
@@ -418,7 +418,7 @@ The interface (port) name is '2'.</p>
 <p>Let&#8217;s confirm the Mirroring configuration of the port:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-mirror-2" class="listingblock">
 <div class="content">
@@ -427,7 +427,7 @@ The interface (port) name is '2'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-mirror-2" class="listingblock">
 <div class="content">

@@ -301,11 +301,11 @@
 <article class="doc">
 <h1 class="page">PTP/IEEE1588</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 소개</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document describes PTP related configuration and get of status information.
-This covers multiple PTP profiles:</p>
+<p>이 문서는 PTP 관련 구성 및 상태 정보 얻기를 설명합니다.
+여러 PTP 프로파일을 다룹니다:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -320,12 +320,10 @@ This covers multiple PTP profiles:</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_generate_1pps_output"><a class="anchor" href="#_generate_1pps_output"></a>2. Generate 1PPS output</h2>
+<h2 id="_generate_1pps_output"><a class="anchor" href="#_generate_1pps_output"></a>2. 1PPS 출력 생성</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Configure the HW to generate a 1PPS on one of the PTP pins. This feature can be
-used for example to check that two different HWs are synchronized by checking
-the 1PPS and make sure that is aligned.</p>
+<p>PTP 핀 중 하나에서 1PPS를 생성하도록 하드웨어를 구성합니다. 이 기능은 예를 들어 두 개의 서로 다른 하드웨어가 동기화되어 있는지 1PPS를 확인하고 정렬되어 있는지 확인하는 데 사용할 수 있습니다.</p>
 </div>
 <div class="paragraph">
 <p>The 1PPS will be generated whenever the second part will increment. This will be
@@ -359,10 +357,10 @@ to the schematic of the board.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_disable_1pps_output"><a class="anchor" href="#_disable_1pps_output"></a>3. Disable 1PPS output</h2>
+<h2 id="_disable_1pps_output"><a class="anchor" href="#_disable_1pps_output"></a>3. 1PPS 출력 비활성화</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This will show how to stop generating 1PPS on that PTP port.</p>
+<p>해당 PTP 포트에서 1PPS 생성을 중단하는 방법을 보여줍니다.</p>
 </div>
 <div class="paragraph">
 <p><code>iPATCH</code> request message:</p>
@@ -376,7 +374,7 @@ to the schematic of the board.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_add_ptp_instance_with_1_port_and_a_servo"><a class="anchor" href="#_add_ptp_instance_with_1_port_and_a_servo"></a>4. Add PTP instance with 1 port and a servo</h2>
+<h2 id="_add_ptp_instance_with_1_port_and_a_servo"><a class="anchor" href="#_add_ptp_instance_with_1_port_and_a_servo"></a>4. 1개 포트와 서보가 있는 PTP 인스턴스 추가</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Configure the HW to behave like a ordinary clock. In case the HW will become a

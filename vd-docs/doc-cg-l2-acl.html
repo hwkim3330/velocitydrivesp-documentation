@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Switch ACL :: VelocityDRIVE-SP Documentation</title>
+    <title>스위치 ACL :: VelocityDRIVE-SP Documentation</title>
     <meta name="generator" content="Antora 3.1.9">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
@@ -70,7 +70,7 @@
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
+    <a class="nav-link" href="doc-cg-l2.html">L2 전달</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
@@ -79,7 +79,7 @@
     <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+    <a class="nav-link" href="doc-cg-l2-mirror.html">미러링</a>
   </li>
   <li class="nav-item is-current-page" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
@@ -282,7 +282,7 @@
   <ul>
     <li><a href="doc-intro.html">Documentation</a></li>
     <li><a href="doc-cg.html">Configuration Guides</a></li>
-    <li><a href="doc-cg-l2.html">L2 Forwarding</a></li>
+    <li><a href="doc-cg-l2.html">L2 전달</a></li>
     <li><a href="doc-cg-l2-acl.html">ACL</a></li>
   </ul>
 </nav>
@@ -299,30 +299,30 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Switch ACL</h1>
+<h1 class="page">스위치 ACL</h1>
 <div class="sect1">
-<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. Introduction</h2>
+<h2 id="_introduction"><a class="anchor" href="#_introduction"></a>1. 개요</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This document describes frame filtering configuration and retrieval of status information.</p>
+<p>이 문서는 프레임 필터링 구성 및 상태 정보 업드 방법을 설명합니다.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_acl_rule_filtering"><a class="anchor" href="#_acl_rule_filtering"></a>2. ACL rule filtering</h2>
+<h2 id="_acl_rule_filtering"><a class="anchor" href="#_acl_rule_filtering"></a>2. ACL 규칙 필터링</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Access Control List</p>
+<p>액세스 제어 목록</p>
 </div>
 <div class="paragraph">
-<p>Advanced frame processing can be set up using the Access Control List (ACL) of the switch.
-Each rule in the list is called an Access Control Entry (ACE). For each frame received on an ingress port,
-the ACL is searched until an ACE matching the ingress port and frame properties is found.
-The action of the first matching ACE determines the forwarding of the frame. If no matching ACE is found,
-the default action (section 'Port ACL default actions') of the ingress port is used.</p>
+<p>스위치의 ACL(액세스 제어 목록)을 사용하여 고급 프레임 처리를 설정할 수 있습니다.
+목록의 각 규칙을 ACE(액세스 제어 엔트리)라고 합니다. 유입 포트에서 수신된 각 프레임에 대해,
+유입 포트 및 프레임 속성과 일치하는 ACE가 발견될 때까지 ACL을 검색합니다.
+처음 일치하는 ACE의 액션이 프레임의 전달을 결정합니다. 일치하는 ACE가 발견되지 않으면,
+유입 포트의 기본 액션('Port ACL default actions' 섹션)이 사용됩니다.</p>
 </div>
 <div class="paragraph">
-<p>By default, the ACL is empty and the default port actions allow forwarding of frames.</p>
+<p>기본적으로 ACL은 비어있고 기본 포트 액션은 프레임 전달을 허용합니다.</p>
 </div>
 <div class="paragraph">
 <p>An ACE is divided into two parts - the matching key and the action.<br>
@@ -333,12 +333,12 @@ a 'don&#8217;t-care', meaning both '0' and '1' in this position generate a match
 All parameters for an ACE can be found described in the mchp-velocitysp-acl.yang file.</p>
 </div>
 <div class="sect2">
-<h3 id="_check_initial_acl_rule_list_is_empty"><a class="anchor" href="#_check_initial_acl_rule_list_is_empty"></a>2.1. Check initial ACL rule list is empty</h3>
+<h3 id="_check_initial_acl_rule_list_is_empty"><a class="anchor" href="#_check_initial_acl_rule_list_is_empty"></a>2.1. 초기 ACL 규칙 목록이 비어있는지 확인</h3>
 <div class="paragraph">
-<p>First, let&#8217;s see that the ACL rule list is empty:</p>
+<p>먼저 ACL 규칙 목록이 비어있는지 확인해보겠습니다:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list" class="listingblock">
 <div class="content">
@@ -346,7 +346,7 @@ All parameters for an ACE can be found described in the mchp-velocitysp-acl.yang
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list" class="listingblock">
 <div class="content">
@@ -356,17 +356,17 @@ All parameters for an ACE can be found described in the mchp-velocitysp-acl.yang
 </div>
 </div>
 <div class="sect2">
-<h3 id="_add_an_ace_matching_any_frame"><a class="anchor" href="#_add_an_ace_matching_any_frame"></a>2.2. Add an ACE matching any frame</h3>
+<h3 id="_add_an_ace_matching_any_frame"><a class="anchor" href="#_add_an_ace_matching_any_frame"></a>2.2. 모든 프레임과 일치하는 ACE 추가</h3>
 <div class="paragraph">
-<p>Let&#8217;s make a simple ACE that matches any frame received on a set of ports.
-The frame will have one egress port as a possible forwarding port.</p>
+<p>포트 집합에서 수신된 모든 프레임과 일치하는 간단한 ACE를 만들어보겠습니다.
+프레임은 가능한 전달 포트로 하나의 유출 포트를 가질 것입니다.</p>
 </div>
 <div class="paragraph">
-<p>The ingress ports are '1' and '2'.<br>
-The possible egress port is '3'.</p>
+<p>유입 포트는 '1'과 '2'입니다.<br>
+가능한 유출 포트는 '3'입니다.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-any" class="listingblock">
 <div class="content">
@@ -387,7 +387,7 @@ The possible egress port is '3'.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-0" class="listingblock">
 <div class="content">
@@ -395,7 +395,7 @@ The possible egress port is '3'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-0" class="listingblock">
 <div class="content">
@@ -438,7 +438,7 @@ The SMAC is 00-00-00-00-00-01. It is an exact match as the <code>smac-mask</code
 The possible egress ports are '2' and '3'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-any-smac" class="listingblock">
 <div class="content">
@@ -461,7 +461,7 @@ The possible egress ports are '2' and '3'.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-1" class="listingblock">
 <div class="content">
@@ -469,7 +469,7 @@ The possible egress ports are '2' and '3'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-1" class="listingblock">
 <div class="content">
@@ -509,7 +509,7 @@ The frame type is C-Tagged - '8100'.<br>
 The possible egress ports are '1' and '3'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-etype-smac" class="listingblock">
 <div class="content">
@@ -532,7 +532,7 @@ The possible egress ports are '1' and '3'.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-2" class="listingblock">
 <div class="content">
@@ -540,7 +540,7 @@ The possible egress ports are '1' and '3'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-2" class="listingblock">
 <div class="content">
@@ -581,7 +581,7 @@ The IPv4 SIP is 1.2.3.4/16.<br>
 The possible egress ports are '1' and '2'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-ipv4-sip" class="listingblock">
 <div class="content">
@@ -601,7 +601,7 @@ The possible egress ports are '1' and '2'.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-3" class="listingblock">
 <div class="content">
@@ -609,7 +609,7 @@ The possible egress ports are '1' and '2'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-3" class="listingblock">
 <div class="content">
@@ -668,7 +668,7 @@ The UDP SPORT range is 10-20.<br>
 The possible egress ports are '2' and '3'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-ipv4-udp" class="listingblock">
 <div class="content">
@@ -692,7 +692,7 @@ The possible egress ports are '2' and '3'.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-4" class="listingblock">
 <div class="content">
@@ -700,7 +700,7 @@ The possible egress ports are '2' and '3'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-4" class="listingblock">
 <div class="content">
@@ -758,7 +758,7 @@ The IPv4 SIP is 1.2.3.4/16.<br>
 The possible egress ports are '1' and '3'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-ipv4-tcp" class="listingblock">
 <div class="content">
@@ -780,7 +780,7 @@ The possible egress ports are '1' and '3'.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-5" class="listingblock">
 <div class="content">
@@ -788,7 +788,7 @@ The possible egress ports are '1' and '3'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-5" class="listingblock">
 <div class="content">
@@ -847,7 +847,7 @@ The TAG PCP is 4.<br>
 The possible egress ports are '1' and '2'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-vid" class="listingblock">
 <div class="content">
@@ -873,7 +873,7 @@ The possible egress ports are '1' and '2'.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-6" class="listingblock">
 <div class="content">
@@ -881,7 +881,7 @@ The possible egress ports are '1' and '2'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-6" class="listingblock">
 <div class="content">
@@ -919,7 +919,7 @@ The possible egress ports are '1' and '2'.</p>
 The possible egress ports are '1' and '2'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-untagged" class="listingblock">
 <div class="content">
@@ -941,7 +941,7 @@ The possible egress ports are '1' and '2'.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-7" class="listingblock">
 <div class="content">
@@ -949,7 +949,7 @@ The possible egress ports are '1' and '2'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-7" class="listingblock">
 <div class="content">
@@ -991,7 +991,7 @@ The SMAC is 00-00-00-00-00-01.<br>
 The possible egress ports are none.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-any-drop" class="listingblock">
 <div class="content">
@@ -1012,7 +1012,7 @@ The possible egress ports are none.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-8" class="listingblock">
 <div class="content">
@@ -1020,7 +1020,7 @@ The possible egress ports are none.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-8" class="listingblock">
 <div class="content">
@@ -1059,7 +1059,7 @@ The possible egress ports are none.</p>
 The Frame Rate is 1000 frames/s.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-acl-policer" class="listingblock">
 <div class="content">
@@ -1072,7 +1072,7 @@ The Frame Rate is 1000 frames/s.</p>
 <p>Let&#8217;s see that the ACL policer is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-policer" class="listingblock">
 <div class="content">
@@ -1080,7 +1080,7 @@ The Frame Rate is 1000 frames/s.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-policer" class="listingblock">
 <div class="content">
@@ -1099,7 +1099,7 @@ No forwarding filtering.<br>
 The ACL police index is '0'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-policer" class="listingblock">
 <div class="content">
@@ -1121,7 +1121,7 @@ The ACL police index is '0'.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-9" class="listingblock">
 <div class="content">
@@ -1129,7 +1129,7 @@ The ACL police index is '0'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-9" class="listingblock">
 <div class="content">
@@ -1175,7 +1175,7 @@ so the least significant bit must be '1' and all other bits are don&#8217;t-care
 does not match.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-ace-dmac-range" class="listingblock">
 <div class="content">
@@ -1198,7 +1198,7 @@ does not match.</p>
 <p>Let&#8217;s see that the ACL rule list is created:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-10" class="listingblock">
 <div class="content">
@@ -1206,7 +1206,7 @@ does not match.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-10" class="listingblock">
 <div class="content">
@@ -1246,7 +1246,7 @@ does not match.</p>
 <p>Let&#8217;s read the RX counter of ACE id 1:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-acl-rule-list-cnt" class="listingblock">
 <div class="content">
@@ -1254,7 +1254,7 @@ does not match.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-acl-rule-list-cnt" class="listingblock">
 <div class="content">
@@ -1311,7 +1311,7 @@ When <code>forwarding</code> is <code>none</code>, it means "No frame forwarding
 <p>The interface (port) name is '1'.</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-acl" class="listingblock">
 <div class="content">
@@ -1320,7 +1320,7 @@ When <code>forwarding</code> is <code>none</code>, it means "No frame forwarding
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-acl" class="listingblock">
 <div class="content">
@@ -1343,7 +1343,7 @@ When <code>forwarding</code> is <code>none</code>, it means "No frame forwarding
 The possible egress ports are '2' and '3'.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-port-acl-port" class="listingblock">
 <div class="content">
@@ -1359,7 +1359,7 @@ The possible egress ports are '2' and '3'.</p>
 <p>Let&#8217;s see that the Port ACL is changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-acl-0" class="listingblock">
 <div class="content">
@@ -1368,7 +1368,7 @@ The possible egress ports are '2' and '3'.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-acl-0" class="listingblock">
 <div class="content">
@@ -1393,7 +1393,7 @@ The possible egress ports are '2' and '3'.</p>
 The possible egress ports list is empty.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-port-acl-forwarding" class="listingblock">
 <div class="content">
@@ -1407,7 +1407,7 @@ The possible egress ports list is empty.</p>
 <p>Let&#8217;s see that the Port ACL is changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-acl-1" class="listingblock">
 <div class="content">
@@ -1416,7 +1416,7 @@ The possible egress ports list is empty.</p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-acl-1" class="listingblock">
 <div class="content">
@@ -1440,7 +1440,7 @@ The policer index is 1.<br>
 The Frame Rate is 1000 frames/s.</p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-port-acl-policer" class="listingblock">
 <div class="content">
@@ -1458,7 +1458,7 @@ The possible egress ports are '2' and '3'.<br>
 The policer index is 1.<br></p>
 </div>
 <div class="paragraph">
-<p><code>iPATCH</code> request message:</p>
+<p><code>iPATCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-ipatch-req-port-acl-police" class="listingblock">
 <div class="content">
@@ -1476,7 +1476,7 @@ The policer index is 1.<br></p>
 <p>Let&#8217;s see that the Port ACL is changed:</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-acl-2" class="listingblock">
 <div class="content">
@@ -1485,7 +1485,7 @@ The policer index is 1.<br></p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-acl-2" class="listingblock">
 <div class="content">
@@ -1506,7 +1506,7 @@ The policer index is 1.<br></p>
 <p>When the default action is used, the related RX counter is incremented.</p>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> request message:</p>
+<p><code>FETCH</code> 요청 메시지:</p>
 </div>
 <div id="cg-fetch-req-port-acl-cnt" class="listingblock">
 <div class="content">
@@ -1515,7 +1515,7 @@ The policer index is 1.<br></p>
 </div>
 </div>
 <div class="paragraph">
-<p><code>FETCH</code> response message:</p>
+<p><code>FETCH</code> 응답 메시지:</p>
 </div>
 <div id="cg-fetch-res-port-acl-cnt" class="listingblock">
 <div class="content">
