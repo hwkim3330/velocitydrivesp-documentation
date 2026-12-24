@@ -11,13 +11,45 @@ module board {
      uses to initilize the needed drivers to get the board up and running.
      The purpose is similar to 'device tree' for linux";
 
+  revision 2026-09-30 {
+    description "1) Added IGMP snooping capability counters
+                 2) Added a status_leds container holding a status_led list
+                    with the gpio_state_at_init and
+                    gpio_state_at_boot_complete leaves, deprecating the
+                    single-instance status_led container
+                 3) Added media_interface for PHYs
+                 4) Added flash_static container (SPI-NOR speed and read
+                    protocol, stated by the board)
+                 5) Added the lldp_custom_tlv_count and lldp_custom_tlv_size
+                    capability leaves
+                 6) Added phy_driver_id leaf
+                 7) Added phy_readback list";
+  }
+
+  revision 2026-06-30 {
+    description "1) Added rgmii_rxid and rgmii_rx phy_modes
+                 2) Added i2cs and uarts container
+                 3) Added i2c_mux_pca954x container
+                 4) Added gpio_mcp230xx container
+                 5) Added MLD snooping capability counters
+                 6) Added max_speed leaf to eth_port/phy container
+                 7) Added platform_id capability (firmware image compatibility)";
+  }
+
+  revision 2026-03-31 {
+    description "Added serdes container with tx_eq and polarity";
+  }
+
+  revision 2025-12-31 {
+    description "Added init_id leaf.";
+  }
+
   revision 2025-06-30 {
     description "1) Added fs (file system) container
                  2) Added extmod leaf
                  3) Added ts_calibration
                  4) Added timestamp container";
   }
-
 
   revision 2025-03-31 {
     description "1) Added dummy phy leaf
@@ -38,9 +70,26 @@ module board {
       enum sgmii;
       enum qsgmii;
       enum 10gbase-r;
-      enum serdes;
+      enum 1000base-x;
+      enum 2500base-x;
+      enum rmii;
+      enum rgmii_rxid;
+      enum rgmii_id;
+      enum serdes {
+        status obsolete;
+        description "Replaced by 1000base-x and 2500base-x";
+      }
     }
     description "Phy-mode enumeration for port";
+  }
+
+  typedef media_interface {
+      type enumeration {
+          enum cu;
+          enum 1000base-x;
+          enum sgmii;
+      }
+      description "Media interface for the PHY";
   }
 
   typedef pin_function {
@@ -65,6 +114,37 @@ module board {
     description "Active state enumeration for GPIO pins";
   }
 
+  typedef status_led_state_init {
+    type enumeration {
+      enum tri_state;
+      enum active;
+      enum inactive;
+    }
+    description
+      "Drive state of a status LED GPIO while the system is booting.
+
+       'tri_state' releases the pin, leaving it high impedance so that an
+       external pull resistor determines the level. 'active' and 'inactive'
+       drive the pin, to the level given by the 'active_state' leaf and to
+       its opposite respectively.";
+  }
+
+  typedef status_led_state {
+    type enumeration {
+      enum tri_state;
+      enum active;
+      enum inactive;
+      enum blink;
+    }
+    description
+      "Drive state of a status LED GPIO once boot has completed.
+
+       'tri_state', 'active' and 'inactive' have the same meaning as in
+       'status_led_state_init'. 'blink' alternates between the active and
+       the inactive level once per second, forming the heart-beat that
+       indicates the system is running.";
+  }
+
   typedef phy_role {
     type enumeration {
       enum auto;
@@ -72,6 +152,22 @@ module board {
       enum slave;
     }
     description "Master/slave mode of the phy";
+  }
+
+  typedef tunable {
+    type enumeration {
+      enum tx_ampl;
+    }
+    description "The tunable, these must be in sync with the mesa_tunable_t";
+  }
+
+  typedef link_id {
+    type enumeration {
+      enum switch;
+      enum phy_host;
+      enum phy_line;
+    }
+    description "The link id, these must be in sync with mesa_link_id_t";
   }
 
   typedef phy_led_id {
@@ -196,6 +292,12 @@ module board {
       enum DEV_MUX_7;
       enum DEV_MUX_8;
       enum DEV_MUX_9;
+      enum DEV_MUX_10;
+      enum DEV_MUX_11;
+      enum DEV_MUX_12;
+      enum DEV_MUX_13;
+      enum DEV_MUX_14;
+      enum DEV_MUX_15;
     }
   }
 
@@ -281,6 +383,10 @@ module board {
         value 38556; // 0x969C
         description "Laguna-100-RED: +80G TSN Ethernet switch with PRP/HSR";
       }
+      enum p64h {
+        value 25856; // 0x6500
+        description "Laika-240 TSN Ethernet switch";
+      }
     }
   }
 
@@ -302,7 +408,7 @@ module board {
     }
   }
 
-  typedef ts_type {
+  typedef speed_type {
     type enumeration {
       enum SPEED_10MBIT {
         description "Speed 10 both full and half duplex";
@@ -384,6 +490,7 @@ module board {
 
       leaf active_state {
         type active;
+        default "high";
         description "Active state of the GPIO pin";
       }
     }
@@ -462,6 +569,46 @@ module board {
       }
     }
 
+    container uarts {
+      description "UARTs";
+
+      list uart {
+        max-elements 5;
+        key "hw_instance";
+        description "UART instances";
+
+        leaf hw_instance {
+          type uint32;
+          description "Physical instance number of the UART";
+        }
+
+        leaf logical_id {
+          type dev_uart;
+          description "Logical instance of the UART";
+        }
+      }
+    }
+
+    container i2cs {
+      description "I2Cs";
+
+      list i2c {
+        max-elements 5;
+        key "hw_instance";
+        description "I2C master instances";
+
+        leaf hw_instance {
+          type uint32;
+          description "Physical instance number of the I2C";
+        }
+
+        leaf logical_id {
+          type dev_i2c;
+          description "Logical instance of the I2C";
+        }
+      }
+    }
+
     // gpio_pin_grp = lmd_gpio_pin_group_create(pool, 3U, 10U);
     // gpio_pin_grp->gpios[0] = GPIO_instance_1
     // gpio_pin_grp->gpios[1] = GPIO_instance_2
@@ -524,6 +671,75 @@ module board {
           type uint32;
           mandatory true;
           description "MUX GPIO Mask (0U)";
+        }
+      }
+    }
+
+    container i2c_mux_pca954x {
+      list i2c_mux {
+        key "i2c_mux";
+        description "One channel of a PCA954x device";
+
+        leaf i2c_mux {
+          type dev_i2c_mux;
+          mandatory true;
+          description "Handle of this I2C mux channel";
+        }
+
+        leaf ref_parent {
+          type dev_i2c;
+          mandatory true;
+          description "Parent I2C device";
+        }
+
+        leaf i2c_address {
+          type uint8;
+          mandatory true;
+          description "I2C address of the PCA954x device of this mux channel";
+        }
+
+        leaf i2c_val {
+          type uint8;
+          mandatory true;
+          description "I2C value written to i2c_address to enable this channel of this PCA954x device";
+        }
+      }
+    }
+
+    container gpio_mcp230xx {
+      list mcp230xx {
+        key "handle";
+        description "One instance of an MCP230xx I2C GPIO expander";
+
+        leaf handle {
+          type dev_sgpio_bank;
+          mandatory true;
+          description "Handle for this I2C GPIO expander";
+        }
+
+        choice i2c_parent {
+          mandatory true;
+          description "I2C bus of this GPIO expander";
+          leaf i2c_bus {
+            type dev_i2c;
+          }
+          leaf i2c_mux {
+            type dev_i2c_mux;
+          }
+        }
+
+        leaf i2c_address {
+          type uint8;
+          mandatory true;
+          description "I2C address of this GPIO expander";
+        }
+
+        leaf gpio_count {
+          type uint32 {
+            range 8|16;
+          }
+          mandatory true;
+          description "Number of gpio in this GPIO expander";
         }
       }
     }
@@ -615,7 +831,7 @@ module board {
 
         leaf max_size {
           type uint32;
-          description "Max size of file";
+          description "Max size of the file, including its header";
         }
       }
     }
@@ -639,7 +855,7 @@ module board {
           description "Calibration setup";
 
           leaf type {
-            type ts_type;
+            type speed_type;
             description "Calibration type";
           }
 
@@ -664,6 +880,51 @@ module board {
       }
     }
 
+    container flash_static {
+      description
+        "SPI-NOR (QSPI) flash configuration. 'static' means every value is
+         stated by the board, rather than discovered from the flash part
+         itself.";
+
+      leaf mode {
+        type enumeration {
+          enum single_1_1_1;
+          enum quad_1_4_4;
+        }
+        default single_1_1_1;
+        description
+          "Read protocol, named for the command-address-data bus widths.
+           'single_1_1_1' uses the low-frequency read opcode on one line
+           throughout; most flash parts rate it only to around 50 MHz.
+           'quad_1_4_4' is quad I/O: the command goes out on one line, then address
+           and data on four, and the driver has to set the quad-enable bit in
+           the flash part before it can be used.";
+      }
+
+      leaf speed {
+        type uint32 {
+          range "1..1000";
+        }
+        units "MHz";
+        default 25;
+        description
+          "Upper bound for the SPI clock, not an exact frequency. The driver
+           selects the highest achievable clock that does not exceed this value.
+           Achievable clocks are the SoC clock divided by an integer, so the
+           effective value is usually lower than the bound.
+
+           The divider is at most 256. A bound below the SoC clock divided by
+           256 therefore cannot be reached, and the driver runs at that slowest
+           achievable clock instead - faster than asked for. The boot console
+           reports the clock actually programmed.
+
+           What a given board and flash part can actually sustain varies; consult
+           the datasheet for the platform and the part fitted. The range here is
+           deliberately wide and is not a statement about what any particular
+           platform supports.";
+      }
+    }
+
     container gpio_restart {
       description "GPIO configuration for restart";
       uses gpio_tmpl;
@@ -675,8 +936,53 @@ module board {
     }
 
     container status_led {
-      description "GPIO configuration for status LED";
+      status deprecated;
+      description
+        "Superseded by status_leds, which supports several instances and
+         configurable drive states. Still honoured: it configures a single
+         status LED that is driven inactive while booting and blinks once boot
+         has completed. The two are mutually exclusive.";
       uses gpio_tmpl;
+    }
+
+    container status_leds {
+      description "GPIO configuration for status LEDs";
+
+      must "not(../status_led)" {
+        error-message
+          "status_leds and the deprecated status_led are mutually exclusive";
+      }
+
+      list status_led {
+        key "instance_id";
+        description
+          "Status LED instance.
+
+           Each instance is a GPIO whose drive state is defined both while the
+           system is booting and once boot has completed. An instance that is
+           released while booting and driven afterwards lets an external host
+           detect that the system has restarted.";
+
+        leaf instance_id {
+          type uint8;
+          description "Map to a status LED";
+          mandatory true;
+        }
+
+        uses gpio_tmpl;
+
+        leaf gpio_state_at_init {
+          type status_led_state_init;
+          default "tri_state";
+          description "Drive state applied while the system is booting";
+        }
+
+        leaf gpio_state_at_boot_complete {
+          type status_led_state;
+          default "blink";
+          description "Drive state applied once boot has completed";
+        }
+      }
     }
 
     container phy_reset {
@@ -739,6 +1045,11 @@ module board {
         type target_chip_type;
         mandatory true;
         description "SoC installed on the board";
+      }
+
+      leaf init_id {
+        type uint32;
+        description "Identication of procedure executed between switch and PHY initialization.";
       }
 
       container eth_ports {
@@ -823,6 +1134,59 @@ module board {
               description "When enabled then external C phy library is expected";
             }
 
+            leaf max_speed {
+              type uint32;
+              description "Max aneg speed for this phy (Mbps). When set, autoneg
+                           will not advertise speeds above this value. 0 or absent
+                           means uncapped.";
+            }
+
+            leaf media_interface {
+              type media_interface;
+              description
+                "Which interface to be used towards the line side. If not set
+                then the driver will decided and if the driver doesn't
+                implemented it would be Cu.";
+            }
+
+            leaf phy_driver_id {
+              type uint32;
+              description "Configure which PHY driver to load for this PHY. It
+                           would ignore the values in registers 2 and 3 of the
+                           PHY device";
+            }
+
+            list phy_readback {
+                key "addr";
+                max-elements 4;
+                description "This contains a list of PHY addresses, values and
+                             masks. In this way it is possible for the user to
+                             validate/check if the PHY it is talking to is the
+                             expected PHY. Because the SW will read those
+                             addresses of the PHY and will compare with the
+                             values.";
+
+                leaf addr {
+                    type uint32;
+                    description "Address is encoded as a single u32, where
+                                 the most significant 16 bits is the page,
+                                 and the least significant 16
+                                 bits is the address.";
+                }
+
+                leaf value {
+                    type uint16;
+                    description "Expected value to be read";
+                }
+
+                leaf mask {
+                    type uint16;
+                    description "The mask will be anded both with the expected
+                                 value and with the value read from the
+                                 register.";
+                }
+            }
+
             container fixed_link {
               leaf speed {
                 type uint32;
@@ -847,6 +1211,76 @@ module board {
                 type phy_led_mode;
                 mandatory true;
                 description "PHY LED mode";
+              }
+            }
+
+            list tunables {
+              key "link_id";
+              description "Tunables setup";
+
+              leaf link_id {
+                type link_id;
+                description "Link id";
+              }
+
+              list tunable {
+                key "type";
+                description "Tunable setup";
+
+                leaf type {
+                  type tunable;
+                  description "Tunable type";
+                }
+
+                leaf value {
+                  type uint32;
+                  description "Value";
+                }
+              }
+            }
+          }
+
+          container serdes {
+            description "SerDes configuration for the port";
+
+            list tx_eq {
+              key "type";
+              description "TX equalizer configuration for a specific speed";
+
+              leaf type {
+                type speed_type;
+                description "Speed for this TX EQ configuration";
+              }
+
+              leaf pre {
+                type uint8;
+                description "Pre-cursor tap coefficient";
+              }
+
+              leaf main {
+                type uint8;
+                description "Main cursor tap coefficient (amplitude)";
+              }
+
+              leaf post {
+                type uint8;
+                description "Post-cursor tap coefficient";
+              }
+            }
+
+            container polarity {
+              description "SerDes polarity configuration";
+
+              leaf rx_inv {
+                type boolean;
+                description "Invert RX lane polarity";
+                default "false";
+              }
+
+              leaf tx_inv {
+                type boolean;
+                description "Invert TX lane polarity";
+                default "false";
               }
             }
           }
@@ -890,6 +1324,19 @@ module board {
       description "Model name";
     }
 
+    leaf platform_id {
+      type uint16;
+      description
+        "Firmware image compatibility identifier for this board, see
+         SW-REQ-FWUP-PLATFORM-ID. A firmware image is stamped with this value
+         and the firmware-update service rejects an image whose identifier is
+         not compatible with the running board. Boards that share a value are
+         mutually compatible (e.g. the automotive and non-automotive builds of
+         one SoC). Bit 15 is reserved to distinguish bootloader images from
+         application images, so assignable values are 0x0001..0x7ffe. The value
+         0 (default when omitted) disables the check.";
+    }
+
     leaf l3_count {
       type uint32;
       description "Number of L3 interfaces";
@@ -928,6 +1375,59 @@ module board {
     leaf ipv4_route_count {
       type uint32;
       description "Number of static IPv4 routes";
+    }
+
+    leaf mld_instance_count {
+      type uint32;
+      description "Number of MLD snooping instances";
+    }
+
+    leaf mld_group_count {
+      type uint32;
+      description "Number of MLD multicast groups (across all instances)";
+    }
+
+    leaf mld_source_count {
+      type uint32;
+      description "Number of MLD source entries (across all groups)";
+    }
+
+    leaf igmp_instance_count {
+      type uint32;
+      description "Number of IGMP snooping instances";
+    }
+
+    leaf igmp_group_count {
+      type uint32;
+      description "Number of IGMP multicast groups (across all instances)";
+    }
+
+    leaf igmp_source_count {
+      type uint32;
+      description "Number of IGMP source entries (across all groups)";
+    }
+
+    leaf lldp_custom_tlv_count {
+      type uint8 {
+        range "0..64";
+      }
+      default "1";
+      description "Number of LLDP custom TLVs that can be configured per port.
+                   Each entry is transmitted as one Organizationally Specific
+                   TLV in every LLDPDU sent on the port. The value 0 disables
+                   the feature, and no per-port storage is allocated for it";
+    }
+
+    leaf lldp_custom_tlv_size {
+      type uint16 {
+        range "0..507";
+      }
+      default "8";
+      description "Maximum size in bytes of the information field of an LLDP
+                   custom TLV. The upper bound is the 511 byte maximum of an
+                   LLDP TLV value, less the 4 bytes taken by the OUI and the
+                   subtype. The per-port storage allocated for custom TLVs is
+                   lldp_custom_tlv_count times this value";
     }
   }
 

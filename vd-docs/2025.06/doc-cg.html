@@ -1,342 +1,370 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
- <meta charset="utf-8">
- <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>Switch 구성 가이드 :: VelocityDRIVE-SP 문서</title>
- <meta name="generator" content="Antora 3.1.10">
- <link rel="stylesheet" href="../../_/css/site.css">
- <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
- </head>
- <body class="article">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Switch Configuration Guides :: VelocityDRIVE™ Software Package Documentation</title>
+    <meta name="generator" content="Antora 3.1.15">
+    <link rel="stylesheet" href="../../_/css/site.css">
+    <link rel="icon" href="../../_/img/favicon.ico" type="image/x-icon">
+  </head>
+  <body class="article">
 <header class="header">
- <nav class="navbar">
- <div class="navbar-brand">
- <a class="navbar-item" href="../..">VelocityDRIVE-SP 문서</a>
- <div class="navbar-item search hide-for-print">
- <div id="search-field" class="field">
- <input id="search-input" type="text" placeholder="문서 검색">
- </div>
- </div>
- <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="네비게이션 토글">
- <span></span>
- <span></span>
- <span></span>
- </button>
- </div>
- </nav>
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="../..">VelocityDRIVE™ Software Package Documentation</a>
+      <div class="navbar-item search hide-for-print">
+        <div id="search-field" class="field">
+          <input id="search-input" type="text" placeholder="Search the docs">
+        </div>
+      </div>
+      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
 </header>
 <div class="body">
 <div class="nav-container" data-component="vd-docs" data-version="2025.06">
- <aside class="nav">
- <div class="panels">
+  <aside class="nav">
+    <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
- <nav class="nav-menu">
- <button class="nav-menu-toggle" aria-label="확장/축소 토글" style="display: none"></button>
- <h3 class="title"><a href="doc-intro.html">문서</a></h3>
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="doc-intro.html">Documentation</a></h3>
 <ul class="nav-list">
- <li class="nav-item" data-depth="0">
+  <li class="nav-item" data-depth="0">
 <ul class="nav-list">
- <li class="nav-item" data-depth="1">
- <a class="nav-link" href="doc-intro.html">소개</a>
- </li>
- <li class="nav-item" data-depth="1">
- <a class="nav-link" href="doc-getting-started.html">시작 가이드</a>
- </li>
- <li class="nav-item" data-depth="1">
- <a class="nav-link" href="doc-cg-relnote.html">릴리스 노트</a>
- </li>
- <li class="nav-item is-current-page" data-depth="1">
- <button class="nav-item-toggle"></button>
- <a class="nav-link" href="doc-cg.html">구성 가이드</a>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-intro.html">Introduction</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="doc-cg-relnote.html">Release note</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg.html">Configuration Guides</a>
 <ul class="nav-list">
- <li class="nav-item" data-depth="2">
- <button class="nav-item-toggle"></button>
- <span class="nav-text">인터페이스</span>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Interface</span>
 <ul class="nav-list">
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-if-naming.html">네이밍</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-if-port.html">포트</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-if-aggr.html">링크 집계</a>
- </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="2">
- <button class="nav-item-toggle"></button>
- <a class="nav-link" href="doc-cg-l2.html">L2 전달</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
 <ul class="nav-list">
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-l2-mirror.html">미러링</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
- </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-cg-l3.html">L3 전달 (라우팅)</a>
- </li>
- <li class="nav-item" data-depth="2">
- <button class="nav-item-toggle"></button>
- <span class="nav-text">TSN</span>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-cg-l3.html">L3 Forwarding (routing)</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">TSN</span>
 <ul class="nav-list">
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-tsn-tas.html">TAS</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-tsn-psfp.html">PSFP</a>
- </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-1588.html">PTP/IEEE1588</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-tas.html">TAS</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-tsn-psfp.html">PSFP</a>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="2">
- <button class="nav-item-toggle"></button>
- <span class="nav-text">관리</span>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Management</span>
 <ul class="nav-list">
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-mgmt-system.html">시스템</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-mgmt-ip.html">IP 기반 관리</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-mgmt-coap.html">CoAP 보안</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-mgmt-lldp.html">LLDP</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF YANG</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-mgmt-fwup.html">펌웨어 업데이트</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-cg-mgmt-hw.html">하드웨어</a>
- </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-system.html">System</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-ip.html">IP Based Management</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-coap.html">Securing CoAP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-lldp.html">LLDP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF Yang</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-fwup.html">Firmware update</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-hw.html">Hardware</a>
+  </li>
 </ul>
- </li>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="1">
- <a class="nav-link" href="_attachments/yang-catalog.html">YANG 카탈로그</a>
- </li>
- <li class="nav-item" data-depth="1">
- <button class="nav-item-toggle"></button>
- <a class="nav-link" href="doc-sw-packets.html">SW 패킷</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="_attachments/yang-catalog.html">Yang Catalog</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-sw-packets.html">SW Packets</a>
 <ul class="nav-list">
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-sw-sbom.html">SBOM</a>
- </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sw-sbom.html">SBOM</a>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="1">
- <button class="nav-item-toggle"></button>
- <a class="nav-link" href="doc-evb.html">평가 보드</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb.html">EVBs</a>
 <ul class="nav-list">
- <li class="nav-item" data-depth="2">
- <button class="nav-item-toggle"></button>
- <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan966x.html">LAN966x EVB</a>
 <ul class="nav-list">
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-끝아니오de</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan966x-strapping.html">스트래핑 모드</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan966x-debrick.html">플래싱 및 디브릭</a>
- </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan966x-debrick.html">Flashing and Debrick</a>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="2">
- <button class="nav-item-toggle"></button>
- <a class="nav-link" href="doc-evb-lan969x.html">LAN969x 평가보드</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-evb-lan969x.html">LAN969x EVBs</a>
 <ul class="nav-list">
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan969x-fw-files.html">펌웨어 파일 유형</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan969x-strapping.html">스트래핑 모드</a>
- </li>
- <li class="nav-item" data-depth="3">
- <a class="nav-link" href="doc-evb-lan969x-debrick.html">플래싱 및 디브릭</a>
- </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-fw-files.html">FW File Types</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-strapping.html">Strapping Modes</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-debrick.html">Flashing and Debrick</a>
+  </li>
 </ul>
- </li>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="1">
- <button class="nav-item-toggle"></button>
- <a class="nav-link" href="doc-tailor.html">SW 사용자 정의</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="doc-tailor.html">SW Tailoring</a>
 <ul class="nav-list">
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-tailor-getting-started.html">시작 가이드</a>
- </li>
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-tailor-sw-variants.html">SW 변형</a>
- </li>
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-tailor-boardconf.html">보드 구성</a>
- </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-getting-started.html">Getting Started</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-sw-variants.html">SW Variants</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tailor-boardconf.html">Board Configuration</a>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="1">
- <button class="nav-item-toggle"></button>
- <span class="nav-text">SW 디버깅</span>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">SW Debugging</span>
 <ul class="nav-list">
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-dbg-trace.html">추적</a>
- </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-trace.html">Trace</a>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="1">
- <button class="nav-item-toggle"></button>
- <span class="nav-text">지원 도구</span>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Support tools</span>
 <ul class="nav-list">
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-sup-ct.html">VelocityDRIVE-CT</a>
- </li>
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-sup-gh.html">지원 스크립트</a>
- </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-ct.html">VelocityDRIVE-CT</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-sup-gh.html">Support Scripts</a>
+  </li>
 </ul>
- </li>
- <li class="nav-item" data-depth="1">
- <button class="nav-item-toggle"></button>
- <span class="nav-text">기술</span>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <span class="nav-text">Technology</span>
 <ul class="nav-list">
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-tech-mup1.html"><code>MUP1</code></a>
- </li>
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-tech-yang.html">YANG</a>
- </li>
- <li class="nav-item" data-depth="2">
- <a class="nav-link" href="doc-tech-cc.html">CORECONF</a>
- </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-mup1.html"><code>MUP1</code></a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-yang.html">YANG</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-tech-cc.html">CORECONF</a>
+  </li>
 </ul>
- </li>
+  </li>
 </ul>
- </li>
+  </li>
 </ul>
- </nav>
+  </nav>
 </div>
 <div class="nav-panel-explore" data-panel="explore">
- <div class="context">
- <span class="title">문서</span>
- <span class="version">2025.06</span>
- </div>
- <ul class="components">
- <li class="component is-current">
- <div class="title"><a href="doc-intro.html">문서</a></div>
- <ul class="versions">
- <li class="version is-current is-latest">
- <a href="doc-intro.html">2025.06</a>
- </li>
- <li class="version">
- <a href="../2025.03/doc-intro.html">2025.03</a>
- </li>
- </ul>
- </li>
- </ul>
+  <div class="context">
+    <span class="title">Documentation</span>
+    <span class="version">2025.06</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="../doc-intro.html">Documentation</a></div>
+      <ul class="versions">
+        <li class="version is-latest">
+          <a href="../doc-intro.html">latest</a>
+        </li>
+        <li class="version">
+          <a href="../2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
+          <a href="../2026.09/doc-intro.html">2026.09</a>
+        </li>
+        <li class="version">
+          <a href="../2026.06/doc-intro.html">2026.06</a>
+        </li>
+        <li class="version">
+          <a href="../2026.03/doc-intro.html">2026.03</a>
+        </li>
+        <li class="version">
+          <a href="../2025.12/doc-intro.html">2025.12</a>
+        </li>
+        <li class="version">
+          <a href="../2025.09/doc-intro.html">2025.09</a>
+        </li>
+        <li class="version is-current">
+          <a href="doc-intro.html">2025.06</a>
+        </li>
+        <li class="version">
+          <a href="../2025.03/doc-intro.html">2025.03</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
 </div>
- </div>
- </aside>
+    </div>
+  </aside>
 </div>
 <main class="article">
 <div class="toolbar" role="navigation">
 <button class="nav-toggle"></button>
- <a href="doc-intro.html" class="home-link"></a>
+  <a href="../doc-intro.html" class="home-link"></a>
 <nav class="breadcrumbs" aria-label="breadcrumbs">
- <ul>
- <li><a href="doc-intro.html">문서</a></li>
- <li><a href="doc-cg.html">구성 가이드</a></li>
- </ul>
+  <ul>
+    <li><a href="doc-intro.html">Documentation</a></li>
+    <li><a href="doc-cg.html">Configuration Guides</a></li>
+  </ul>
 </nav>
 <div class="page-versions">
- <button class="version-menu-toggle" title="페이지의 다른 버전 보기">2025.06</button>
- <div class="version-menu">
- <a class="version is-current" href="doc-cg.html">2025.06</a>
- <a class="version" href="../2025.03/doc-cg.html">2025.03</a>
- </div>
+  <button class="version-menu-toggle" title="Show other versions of page">2025.06</button>
+  <div class="version-menu">
+    <a class="version" href="../doc-cg.html">latest</a>
+    <a class="version" href="../2026.12/doc-cg.html">2026.12</a>
+    <a class="version" href="../2026.09/doc-cg.html">2026.09</a>
+    <a class="version" href="../2026.06/doc-cg.html">2026.06</a>
+    <a class="version" href="../2026.03/doc-cg.html">2026.03</a>
+    <a class="version" href="../2025.12/doc-cg.html">2025.12</a>
+    <a class="version" href="../2025.09/doc-cg.html">2025.09</a>
+    <a class="version is-current" href="doc-cg.html">2025.06</a>
+    <a class="version" href="../2025.03/doc-cg.html">2025.03</a>
+  </div>
 </div>
 </div>
- <div class="content">
-<aside class="toc sidebar" data-title="내용s" data-levels="3">
- <div class="toc-menu"></div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="3">
+  <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">Switch 구성 가이드</h1>
+<h1 class="page">Switch Configuration Guides</h1>
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p> set of switch 구성 documents will focus on how to manage switch
-사용하여 CORECONF/YANG interface. se guides are intended for 사용자s to get
-started with a given feature. Typically, individual guide will provide some
+<p>The set of switch configuration documents will focus on how to manage the switch
+using the CORECONF/YANG interface. These guides are intended for users to get
+started with a given feature. Typically, the individual guide will provide some
 background and/or introduction to a given feature, and then follow up with
 hands-on examples on how to configure and/or inspect status.</p>
 </div>
 <div class="paragraph">
-<p>모두 예제 in this material will be showing requests and responses in
+<p>All the examples in this material will be showing requests and responses in
 <a href="https://datatracker.ietf.org/doc/html/rfc7951">RFC7951</a> inspired format. See
-<a href="doc-tech-yang.html#tech-yang-rfc7951" class="xref page">this</a> section for details on 
+<a href="doc-tech-yang.html#tech-yang-rfc7951" class="xref page">this</a> section for details on the
 request/response format. This format has been chosen as it allows us to explain
- features and provide 예제 in a client-agnostic way. This means that
-readers who want to try out 예제 will need to adapt shown request
-into a format accepted by desired client.</p>
+the features and provide examples in a client-agnostic way. This means that
+readers who want to try out the examples will need to adapt the shown request
+into a format accepted by the desired client.</p>
 </div>
 <div class="paragraph">
-<p> intention with these guides is to introduce topic and offer some ready
-to use requests and responses which reader can try out while reading.</p>
+<p>The intention with these guides is to introduce the topic and offer some ready
+to use requests and responses which the reader can try out while reading.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_대상 독자"><a class="anchor" href="#_audience"></a>1. Audience</h2>
+<h2 id="_audience"><a class="anchor" href="#_audience"></a>1. Audience</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This material is intended for all 사용자s of a Microchip evaluation board running
-VelocityDRIVE-SP who have an interest in managing switch 사용하여 CORECONF
+<p>This material is intended for all users of a Microchip evaluation board running
+VelocityDRIVE-SP who have an interest in managing the switch using the CORECONF
 interface, regardless of what client will be used.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
-<h2 id="_clients_and_connectivity"><a class="anchor" href="#_clients_and_connectivity"></a>2. 클라이언트s and 연결ivity</h2>
+<h2 id="_clients_and_connectivity"><a class="anchor" href="#_clients_and_connectivity"></a>2. Clients and Connectivity</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>까지 actually try requests shown in 구성 가이드, following is
+<p>To actually try the requests shown in the configuration guides, the following is
 needed:</p>
 </div>
 <div class="ulist">
@@ -345,64 +373,64 @@ needed:</p>
 <p>A supported board with VelocityDRIVE-SP firmware</p>
 </li>
 <li>
-<p>A CORECONF client and a PC to 다음을 실행 client code</p>
+<p>A CORECONF client and a PC to run the client code</p>
 </li>
 <li>
-<p>연결ivity between client and board.</p>
+<p>Connectivity between the client and the board.</p>
 </li>
 </ul>
 </div>
 <div class="sect2">
-<h3 id="_clients"><a class="anchor" href="#_clients"></a>2.1. 클라이언트s</h3>
+<h3 id="_clients"><a class="anchor" href="#_clients"></a>2.1. Clients</h3>
 <div class="paragraph">
-<p>따르는 중 is a list of suitable clients:</p>
+<p>Following is a list of suitable clients:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
 <p><strong>mup1cc:</strong> This client uses RFC7951 natively, meaning that requests are given
-in this format, and responses are printed in this format. 
-<a href="doc-getting-started.html" class="xref page">getting started guide</a> contains all details
-on how to get, install, and use tool. This is most straightforward
-client to use along with 구성 가이드. 아니오tice that options
+in this format, and responses are printed in this format. The
+<a href="doc-getting-started.html" class="xref page">getting started guide</a> contains all the details
+on how to get, install, and use the tool. This is the most straightforward
+client to use along with the configuration guides. Notice that the options
 '-m fetch -q d=a' must be used to get all defaults in a container or list.
-This has been used for examples shown in 구성 가이드.</p>
+This has been used for the examples shown in the configuration guides.</p>
 </li>
 <li>
 <p><a href="doc-sup-ct.html" class="xref page"><strong>VelocityDRIVE-CT:</strong></a> This is a GUI PC-based client
-intended for interactive use. 사용자s of this client will typically be 사용하여 
-mouse to navigate YANG tree, and then enter values in relevant
-leaves. But it is worth noting that naming of all containers, lists, leaves,
-etc. are same in RFC7951 format as names used in this client. Both
-RFC7951 and VelocityDRIVE-CT are generated from same YANG models.</p>
+intended for interactive use. Users of this client will typically be using the
+mouse to navigate the YANG tree, and then enter the values in the relevant
+leaves. But it is worth noting that the naming of all containers, lists, leaves,
+etc. are the same in the RFC7951 format as the names used in this client. Both
+RFC7951 and VelocityDRIVE-CT are generated from the same YANG models.</p>
 </li>
 <li>
-<p><em>사용자 지정er developed client:</em> If integrating VelocityDRIVE-SP in systems where
- switch needs to be controlled or monitored by other devices, it is
-typically best to do a custom client. here 구성 가이드 can still
-be used to help understand feature, and get some pointers to what YANG
+<p><em>Customer developed client:</em> If integrating VelocityDRIVE-SP in systems where
+the switch needs to be controlled or monitored by other devices, it is
+typically best to do a custom client. Here the configuration guides can still
+be used to help understand the feature, and get some pointers to what YANG
 modules, containers, lists, and/or leaves shall be used.</p>
 </li>
 </ul>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_connectivity"><a class="anchor" href="#_connectivity"></a>2.2. 연결ivity</h3>
+<h3 id="_connectivity"><a class="anchor" href="#_connectivity"></a>2.2. Connectivity</h3>
 <div class="paragraph">
-<p> client needs to have connectivity to management interface of switch
-in order to function. If 사용하여 <code>mup1cc</code>, then connectivity is a
-point-to-point UART connection and requires no 구성 of switch.</p>
+<p>The client needs to have connectivity to the management interface of the switch
+in order to function. If using <code>mup1cc</code>, then the connectivity is a
+point-to-point UART connection and requires no configuration of the switch.</p>
 </div>
 <div class="paragraph">
-<p> UART 구성 is: <code>115200 1N8</code>.</p>
+<p>The UART configuration is: <code>115200 1N8</code>.</p>
 </div>
 <div class="paragraph">
 <p>VelocityDRIVE-CT supports both MUP1 (UART connection) and IP-based connection.
-If 사용하여 MUP1/UART then no 구성 is needed, but if 사용하여 IP connection
-is desired, then an IP management address needs to be configured on switch.
-This initial 구성 needs to be configured 사용하여 P2P MUP/UART
-connection. <a href="doc-getting-started.html#ip-conf" class="xref page">IP address
-구성</a> simple instructions, or read <a href="doc-cg-mgmt-ip.html" class="xref page">관리 IP</a> page
+If using MUP1/UART then no configuration is needed, but if using IP connection
+is desired, then an IP management address needs to be configured on the switch.
+This initial configuration needs to be configured using the P2P MUP/UART
+connection. The <a href="doc-getting-started.html#ip-conf" class="xref page">IP address
+configuration</a> for simple instructions, or read <a href="doc-cg-mgmt-ip.html" class="xref page">Management IP</a> page
 for more details.</p>
 </div>
 </div>
@@ -412,35 +440,35 @@ for more details.</p>
 <h2 id="_yang_catalog"><a class="anchor" href="#_yang_catalog"></a>3. YANG Catalog</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p> 구성 가이드 are intended to help 사용자s get started with a given
-feature, but are not intended to be a complete reference of all supported
+<p>The configuration guides are intended to help users get started with a given
+feature, but are not intended to be a complete reference of all the supported
 YANG elements.</p>
 </div>
 <div class="paragraph">
-<p> full reference of what is supported shall be found in YANG catalog.
-클라이언트 tools typically download YANG catalog in background and use
-this to construct UI and/or to format messages (see
-<a href="doc-tech-cc.html#yang-catalog" class="xref page">this</a> more details).</p>
+<p>The full reference of what is supported shall be found in the YANG catalog.
+Client tools typically download the YANG catalog in the background and use
+this to construct the UI and/or to format the messages (see
+<a href="doc-tech-cc.html#yang-catalog" class="xref page">this</a> for more details).</p>
 </div>
 <div class="paragraph">
-<p>But when working with 구성 가이드 alone, and/or if 사용하여 mup1cc
-tool, it is useful to inspect YANG catalog to see full interface
-specification. An HTML version of YANG catalog is compiled in its own page,
+<p>But when working with the configuration guides alone, and/or if using the mup1cc
+tool, it is useful to inspect the YANG catalog to see the full interface
+specification. An HTML version of the YANG catalog is compiled in its own page,
 and can be seen <a href="_attachments/yang-catalog.html" class="xref attachment">here</a>.</p>
 </div>
 </div>
 </div>
 </article>
- </div>
+  </div>
 </main>
 </div>
 <footer class="footer">
- 이 페이지는 다음을 사용하여 제작되었습니다 <a href="https://antora.org">Antora</a>
+  This page was built using <a href="https://antora.org">Antora</a>
 </footer>
 <script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
 <script async src="../../_/js/vendor/highlight.js"></script>
 <script src="../../_/js/vendor/lunr.js"></script>
 <script src="../../_/js/search-ui.js" id="search-ui-script" data-site-root-path="../.." data-snippet-length="100" data-stylesheet="../../_/css/search.css"></script>
 <script async src="../../search-index.js"></script>
- </body>
+  </body>
 </html>

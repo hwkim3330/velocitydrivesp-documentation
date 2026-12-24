@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>CoAP 보안 :: VelocityDRIVE-SP 문서</title>
-    <meta name="generator" content="Antora 3.1.9">
+    <title>Securing CoAP :: VelocityDRIVE™ Software Package Documentation</title>
+    <meta name="generator" content="Antora 3.1.15">
     <link rel="stylesheet" href="../_/css/site.css">
     <link rel="icon" href="../_/img/favicon.ico" type="image/x-icon">
   </head>
@@ -12,13 +12,13 @@
 <header class="header">
   <nav class="navbar">
     <div class="navbar-brand">
-      <a class="navbar-item" href="..">VelocityDRIVE-SP 문서</a>
+      <a class="navbar-item" href="..">VelocityDRIVE™ Software Package Documentation</a>
       <div class="navbar-item search hide-for-print">
         <div id="search-field" class="field">
-          <input id="search-input" type="text" placeholder="문서 검색">
+          <input id="search-input" type="text" placeholder="Search the docs">
         </div>
       </div>
-      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="메인 메뉴 토글">
+      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
         <span></span>
         <span></span>
         <span></span>
@@ -27,50 +27,50 @@
   </nav>
 </header>
 <div class="body">
-<div class="nav-container" data-component="vd-docs" data-version="">
+<div class="nav-container" data-component="vd-docs" data-version="latest">
   <aside class="nav">
     <div class="panels">
 <div class="nav-panel-menu is-active" data-panel="menu">
   <nav class="nav-menu">
-    <button class="nav-menu-toggle" aria-label="모두 펼치기/접기 토글" style="display: none"></button>
-    <h3 class="title"><a href="doc-intro.html">문서</a></h3>
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="doc-intro.html">Documentation</a></h3>
 <ul class="nav-list">
   <li class="nav-item" data-depth="0">
 <ul class="nav-list">
   <li class="nav-item" data-depth="1">
-    <a class="nav-link" href="doc-intro.html">소개</a>
+    <a class="nav-link" href="doc-intro.html">Introduction</a>
   </li>
   <li class="nav-item" data-depth="1">
-    <a class="nav-link" href="doc-getting-started.html">시작 가이드</a>
+    <a class="nav-link" href="doc-getting-started.html">Getting Started</a>
   </li>
   <li class="nav-item" data-depth="1">
-    <a class="nav-link" href="doc-cg-relnote.html">릴리스 노트</a>
+    <a class="nav-link" href="doc-cg-relnote.html">Release note</a>
   </li>
   <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-cg.html">구성 가이드</a>
+    <a class="nav-link" href="doc-cg.html">Configuration Guides</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <span class="nav-text">인터페이스</span>
+    <span class="nav-text">Interface</span>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-naming.html">네이밍</a>
+    <a class="nav-link" href="doc-cg-if-naming.html">Naming</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-port.html">포트</a>
+    <a class="nav-link" href="doc-cg-if-port.html">Port</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-if-qos.html">QoS</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-if-aggr.html">링크 집계</a>
+    <a class="nav-link" href="doc-cg-if-aggr.html">Link aggregation</a>
   </li>
 </ul>
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-cg-l2.html">L2 전달</a>
+    <a class="nav-link" href="doc-cg-l2.html">L2 Forwarding</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-fdb.html">FDB</a>
@@ -79,10 +79,22 @@
     <a class="nav-link" href="doc-cg-l2-vlan.html">VLAN</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-l2-mirror.html">미러링</a>
+    <a class="nav-link" href="doc-cg-l2-mirror.html">Mirroring</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-tcam.html">Control lists overview</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-acl.html">ACL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-icl.html">ICL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-ecl.html">ECL</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-l2-eacl.html">EACL</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-l2-redbox.html">RedBox</a>
@@ -90,7 +102,7 @@
 </ul>
   </li>
   <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="doc-cg-l3.html">L3 전달 (라우팅)</a>
+    <a class="nav-link" href="doc-cg-l3.html">L3 Forwarding (routing)</a>
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
@@ -109,28 +121,37 @@
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <span class="nav-text">관리</span>
+    <span class="nav-text">Management</span>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-mgmt-system.html">시스템</a>
+    <a class="nav-link" href="doc-cg-mgmt-system.html">System</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-mgmt-ip.html">IP 기반 관리</a>
+    <a class="nav-link" href="doc-cg-mgmt-ip.html">IP Based Management</a>
   </li>
   <li class="nav-item is-current-page" data-depth="3">
-    <a class="nav-link" href="doc-cg-mgmt-coap.html">CoAP 보안</a>
+    <a class="nav-link" href="doc-cg-mgmt-coap.html">Securing CoAP</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mup1.html">MUP1</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-mgmt-lldp.html">LLDP</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF YANG</a>
+    <a class="nav-link" href="doc-cg-mld.html">MLD Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-igmp.html">IGMP Snooping</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-mgmt-cy.html">CORECONF Yang</a>
   </li>
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-cg-mgmt-fwup.html">Firmware update</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-cg-mgmt-hw.html">하드웨어</a>
+    <a class="nav-link" href="doc-cg-mgmt-hw.html">Hardware</a>
   </li>
 </ul>
   </li>
@@ -141,7 +162,7 @@
   </li>
   <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-sw-packets.html">SW 패킷</a>
+    <a class="nav-link" href="doc-sw-packets.html">SW Packets</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="doc-sw-sbom.html">SBOM</a>
@@ -150,7 +171,7 @@
   </li>
   <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-evb.html">평가 보드</a>
+    <a class="nav-link" href="doc-evb.html">EVBs</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
@@ -160,19 +181,19 @@
     <a class="nav-link" href="doc-evb-lan9662-ev09d37a.html">EVB-LAN9662-EndNode</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-evb-lan966x-fw-files.html">펌웨어 파일 유형</a>
+    <a class="nav-link" href="doc-evb-lan966x-fw-files.html">FW File Types</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-evb-lan966x-strapping.html">스트래핑 모드</a>
+    <a class="nav-link" href="doc-evb-lan966x-strapping.html">Strapping Modes</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-evb-lan966x-debrick.html">플래싱 및 디브릭</a>
+    <a class="nav-link" href="doc-evb-lan966x-debrick.html">Flashing and Debrick</a>
   </li>
 </ul>
   </li>
   <li class="nav-item" data-depth="2">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-evb-lan969x.html">LAN969x 평가보드</a>
+    <a class="nav-link" href="doc-evb-lan969x.html">LAN969x EVBs</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-evb-lan969x-ev23x71a.html">EVB-LAN9696-24port</a>
@@ -181,16 +202,22 @@
     <a class="nav-link" href="doc-evb-lan969x-ev09p11a.html">EVB-LAN9692-Auto (EV09P11A)</a>
   </li>
   <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-evb-lan969x-ev22n59a.html">EVB-LAN9692-Hallberg-POC (EV22N59A)</a>
+  </li>
+  <li class="nav-item" data-depth="3">
     <a class="nav-link" href="doc-evb-lan969x-ev89p81a.html">EVB-LAN9698-10port (EV89P81A)</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-evb-lan969x-fw-files.html">펌웨어 파일 유형</a>
+    <a class="nav-link" href="doc-evb-lan969x-fw-files.html">FW File Types</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-evb-lan969x-strapping.html">스트래핑 모드</a>
+    <a class="nav-link" href="doc-evb-lan969x-strapping.html">Strapping Modes</a>
   </li>
   <li class="nav-item" data-depth="3">
-    <a class="nav-link" href="doc-evb-lan969x-debrick.html">플래싱 및 디브릭</a>
+    <a class="nav-link" href="doc-evb-lan969x-debrick.html">Flashing and Debrick</a>
+  </li>
+  <li class="nav-item" data-depth="3">
+    <a class="nav-link" href="doc-cg-otp-provisioning.html">LAN969x OTP Provisioning</a>
   </li>
 </ul>
   </li>
@@ -198,43 +225,49 @@
   </li>
   <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
-    <a class="nav-link" href="doc-tailor.html">SW 맞춤 설정</a>
+    <a class="nav-link" href="doc-tailor.html">SW Tailoring</a>
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="doc-tailor-getting-started.html">시작 가이드</a>
+    <a class="nav-link" href="doc-tailor-getting-started.html">Getting Started</a>
   </li>
   <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="doc-tailor-sw-variants.html">SW 변형</a>
+    <a class="nav-link" href="doc-tailor-sw-variants.html">SW Variants</a>
   </li>
   <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="doc-tailor-boardconf.html">보드 구성</a>
+    <a class="nav-link" href="doc-tailor-boardconf.html">Board Configuration</a>
   </li>
 </ul>
   </li>
   <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
-    <span class="nav-text">SW 디버깅</span>
+    <span class="nav-text">SW Debugging</span>
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="doc-dbg-trace.html">추적</a>
+    <a class="nav-link" href="doc-dbg-trace.html">Trace</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-regaccess.html">Register Access</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="doc-dbg-serdes.html">SerDes tuning</a>
   </li>
 </ul>
   </li>
   <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
-    <span class="nav-text">지원 도구</span>
+    <span class="nav-text">Support tools</span>
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="doc-sup-ct.html">VelocityDRIVE-CT</a>
   </li>
   <li class="nav-item" data-depth="2">
-    <a class="nav-link" href="doc-sup-gh.html">지원 스크립트</a>
+    <a class="nav-link" href="doc-sup-gh.html">Support Scripts</a>
   </li>
 </ul>
   </li>
   <li class="nav-item" data-depth="1">
     <button class="nav-item-toggle"></button>
-    <span class="nav-text">기술</span>
+    <span class="nav-text">Technology</span>
 <ul class="nav-list">
   <li class="nav-item" data-depth="2">
     <a class="nav-link" href="doc-tech-mup1.html"><code>MUP1</code></a>
@@ -254,15 +287,36 @@
 </div>
 <div class="nav-panel-explore" data-panel="explore">
   <div class="context">
-    <span class="title">문서</span>
-    <span class="version"></span>
+    <span class="title">Documentation</span>
+    <span class="version">latest</span>
   </div>
   <ul class="components">
     <li class="component is-current">
-      <div class="title"><a href="doc-intro.html">문서</a></div>
+      <div class="title"><a href="doc-intro.html">Documentation</a></div>
       <ul class="versions">
         <li class="version is-current is-latest">
-          <a href="doc-intro.html">기본값</a>
+          <a href="doc-intro.html">latest</a>
+        </li>
+        <li class="version">
+          <a href="2026.12/doc-intro.html">2026.12</a>
+        </li>
+        <li class="version">
+          <a href="2026.09/doc-intro.html">2026.09</a>
+        </li>
+        <li class="version">
+          <a href="2026.06/doc-intro.html">2026.06</a>
+        </li>
+        <li class="version">
+          <a href="2026.03/doc-intro.html">2026.03</a>
+        </li>
+        <li class="version">
+          <a href="2025.12/doc-intro.html">2025.12</a>
+        </li>
+        <li class="version">
+          <a href="2025.09/doc-intro.html">2025.09</a>
+        </li>
+        <li class="version">
+          <a href="2025.06/doc-intro.html">2025.06</a>
         </li>
         <li class="version">
           <a href="2025.03/doc-intro.html">2025.03</a>
@@ -280,16 +334,23 @@
   <a href="doc-intro.html" class="home-link"></a>
 <nav class="breadcrumbs" aria-label="breadcrumbs">
   <ul>
-    <li><a href="doc-intro.html">문서</a></li>
-    <li><a href="doc-cg.html">구성 가이드</a></li>
+    <li><a href="doc-intro.html">Documentation</a></li>
+    <li><a href="doc-cg.html">Configuration Guides</a></li>
     <li>Management</li>
-    <li><a href="doc-cg-mgmt-coap.html">CoAP 보안</a></li>
+    <li><a href="doc-cg-mgmt-coap.html">Securing CoAP</a></li>
   </ul>
 </nav>
 <div class="page-versions">
-  <button class="version-menu-toggle" title="Show other versions of page">기본값</button>
+  <button class="version-menu-toggle" title="Show other versions of page">latest</button>
   <div class="version-menu">
-    <a class="version is-current" href="doc-cg-mgmt-coap.html">기본값</a>
+    <a class="version is-current" href="doc-cg-mgmt-coap.html">latest</a>
+    <a class="version" href="2026.12/doc-cg-mgmt-coap.html">2026.12</a>
+    <a class="version" href="2026.09/doc-cg-mgmt-coap.html">2026.09</a>
+    <a class="version" href="2026.06/doc-cg-mgmt-coap.html">2026.06</a>
+    <a class="version" href="2026.03/doc-cg-mgmt-coap.html">2026.03</a>
+    <a class="version" href="2025.12/doc-cg-mgmt-coap.html">2025.12</a>
+    <a class="version" href="2025.09/doc-cg-mgmt-coap.html">2025.09</a>
+    <a class="version" href="2025.06/doc-cg-mgmt-coap.html">2025.06</a>
     <a class="version" href="2025.03/doc-cg-mgmt-coap.html">2025.03</a>
   </div>
 </div>
@@ -299,19 +360,19 @@
   <div class="toc-menu"></div>
 </aside>
 <article class="doc">
-<h1 class="page">CoAP 보안</h1>
+<h1 class="page">Securing CoAP</h1>
 <div class="sect1">
 <h2 id="_overview"><a class="anchor" href="#_overview"></a>1. Overview</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This section gives 예제s of how to get and set various security options that are available to CoAP servers.</p>
+<p>This section gives examples of how to get and set various security options that are available to CoAP servers.</p>
 </div>
 <div class="paragraph">
 <p>Section 9 of RFC7252 explains various methods of securing or not securing CoAP.
-VelocitySP 지원s modes "NoSec" and "RawPublicKey" with "RawPublicKey" being set by 기본값.</p>
+VelocitySP supports modes "NoSec" and "RawPublicKey" with "RawPublicKey" being set by default.</p>
 </div>
 <div class="paragraph">
-<p>There are three security options and 기본값 values are set as follows.</p>
+<p>There are three security options and default values are set as follows.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -399,7 +460,91 @@ access to CoAP over UDP/IP.</p>
 </table>
 <div class="paragraph">
 <p>Anytime you change any of these security modes, before they take effect you must save your
-runtime config, and reboot the device.</p>
+runtime config.</p>
+</div>
+<div class="sect2">
+<h3 id="_coap_uris"><a class="anchor" href="#_coap_uris"></a>1.1. CoAP URIs</h3>
+<div class="paragraph">
+<p>The CoAP server implements multiple URI end-points. The URL property is used to
+select which end-point the request is intended for.</p>
+</div>
+<div class="paragraph">
+<p>Following is a table with all CoAP end-points:</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 20%;">
+<col style="width: 20%;">
+<col style="width: 60%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">URL</th>
+<th class="tableblock halign-left valign-top">Name</th>
+<th class="tableblock halign-left valign-top">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>/c</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">CORECONF Running config</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">CORECONF Server. Requests and responses are CBOR encoded and defined by the implemented YANG catalog.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>/startup-config</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Startup-config</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">CORECONF Start up config. CBOR file applied at boot.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>/fw/bootloader</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Firmware update</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The bootloader can be updated by performing a CoAP PUT operation.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>/fw/image</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Firmware update</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The firmware image can be updated by performing a CoAP PUT operation.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>/dbg/prof</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Profiling</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Profiling data can be queried with a CoAP GET operation</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>/dbg/reg</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Register access</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Registers data can be queried with a CoAP GET operation</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code>/.well-known/core</code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Datastore resources</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Datastore resources can be queried with a CoAP GET operation</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect2">
+<h3 id="coap-user-access-control"><a class="anchor" href="#coap-user-access-control"></a>1.2. User access control</h3>
+<div class="paragraph">
+<p>When DTLS and user authentication is enabled, all CoAP requests will be check
+against the users access control list. This is enforced at CoAP layer, using the
+defined CoAP URLs implemented by the server. Each CoAP URL can be configured
+with the <code>read-write</code>, <code>read-only</code> or <code>no-access</code>.</p>
+</div>
+<div class="admonitionblock important">
+<table>
+<tr>
+<td class="icon">
+<i class="fa icon-important" title="Important"></i>
+</td>
+<td class="content">
+Users with write access to CORECONF (<code>/c</code> represented by
+<code>cc-rights</code>), can implicitly change the startup-config but issueing a
+<a href="_attachments/yang-catalog.html#/save-config" class="xref attachment">save config action</a>.
+</td>
+</tr>
+</table>
+</div>
 </div>
 </div>
 </div>
@@ -407,11 +552,11 @@ runtime config, and reboot the device.</p>
 <h2 id="_authentication"><a class="anchor" href="#_authentication"></a>2. Authentication</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>By 기본값 DTLS is 활성화됨 on both MUP1 and UDP/IP, and the device is in the non-provisioned state.
+<p>By default DTLS is enabled on both MUP1 and UDP/IP, and the device is in the non-provisioned state.
 This applies to newly manufactured devices, devices which have been reset to factory defaults,
 or devices where the entire NOR flash has been re-programmed.</p>
 </div>
-<div class="admonitionblock 중요">
+<div class="admonitionblock important">
 <table>
 <tr>
 <td class="icon">
@@ -468,7 +613,7 @@ device who the administrator is, and then future connections will authenticate a
 <div class="paragraph">
 <p>If successful, the response code will be 2.05 and payload will contain "PROVISIONED"</p>
 </div>
-<div class="admonitionblock 참고">
+<div class="admonitionblock note">
 <table>
 <tr>
 <td class="icon">
@@ -477,7 +622,7 @@ device who the administrator is, and then future connections will authenticate a
 <td class="content">
 If something goes wrong, then it is always possible to press-and-hold
 the reset bottom on the EVB to reset the board to
-<a href="doc-tailor-boardconf.html#_factory_기본값s" class="xref page">Factory Defaults</a>.
+<a href="doc-tailor-boardconf.html#_factory_defaults" class="xref page">Factory Defaults</a>.
 </td>
 </tr>
 </table>
@@ -522,15 +667,15 @@ specify your admin_keys.pem file.</p>
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-system:system/authentication"
   : user:
     - name: admin
+      mchp-velocitysp-system:access-control:
+        cc-rights: read-write
+        startup-config-rights: read-write
+        fw-rights: read-write
+        dbg-rights: read-write
+        well-known-rights: read-write
       mchp-velocitysp-system:coap-authorized-key:
       - name: admin
-        key-data: "/iR5KXnZESIONhXpRaUhaK2dC5+f3XAlwYpGymd+ySsFd4yncth6mGAhQ7UlZg1jgaG0VaNHVC5Ctgw0rhzwCA=="
-        access-control:
-          cc-rights: read-write
-          startup-config-rights: read-write
-          fw-rights: read-write
-          dbg-rights: read-write
-          well-known-rights: read-write</code></pre>
+        key-data: "/iR5KXnZESIONhXpRaUhaK2dC5+f3XAlwYpGymd+ySsFd4yncth6mGAhQ7UlZg1jgaG0VaNHVC5Ctgw0rhzwCA=="</code></pre>
 </div>
 </div>
 </div>
@@ -540,7 +685,8 @@ specify your admin_keys.pem file.</p>
 <p>VelocitySP maintains a short list of authorized users and keys. Currently it is limited to 2 users, with 2 keys per user.</p>
 </div>
 <div class="paragraph">
-<p>If you would like to add a new user and key that has limited access rights you can issue the following iPatch request.</p>
+<p>If you would like to add a new user and key you can issue the following iPatch request. By default, if not issued, user
+access rights are set to <code>no-access</code>.</p>
 </div>
 <div class="paragraph">
 <p><code>IPATCH</code> request message</p>
@@ -551,13 +697,11 @@ specify your admin_keys.pem file.</p>
   : name: ccreader
     mchp-velocitysp-system:coap-authorized-key:
     - name: ccreader
-      key-data: XYa1F+fUzIM1xVfqHzeWFxE/NVYiTAFA1GdZ4LYfgzo6mzedPGaRsFADNs7cvdRp7EsxBZxlHS1LkAK8k22TTA==
-      access-control:
-        cc-rights: read-only</code></pre>
+      key-data: XYa1F+fUzIM1xVfqHzeWFxE/NVYiTAFA1GdZ4LYfgzo6mzedPGaRsFADNs7cvdRp7EsxBZxlHS1LkAK8k22TTA==</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>참고 that key-data is the base64 encoding of the public x key concatinated with the public y key.
+<p>Note that key-data is the base64 encoding of the public x key concatinated with the public y key.
 And make sure this base64 encoded data does not include any new line "\n" characters, as some
 base64 encoders will add new lines to long strings.</p>
 </div>
@@ -580,32 +724,30 @@ base64 encoders will add new lines to long strings.</p>
 <pre class="highlightjs highlight"><code class="language-yaml hljs" data-lang="yaml">- ? "/ietf-system:system/authentication"
   : user:
     - name: admin
+      mchp-velocitysp-system:access-control:
+        cc-rights: read-write
+        startup-config-rights: read-write
+        fw-rights: read-write
+        dbg-rights: read-write
+        well-known-rights: read-write
       mchp-velocitysp-system:coap-authorized-key:
       - name: admin
         key-data: "/iR5KXnZESIONhXpRaUhaK2dC5+f3XAlwYpGymd+ySsFd4yncth6mGAhQ7UlZg1jgaG0VaNHVC5Ctgw0rhzwCA=="
-        access-control:
-          cc-rights: read-write
-          startup-config-rights: read-write
-          fw-rights: read-write
-          dbg-rights: read-write
-          well-known-rights: read-write
     - name: ccreader
+      mchp-velocitysp-system:access-control:
+        cc-rights: no-access
+        startup-config-rights: no-access
+        fw-rights: no-access
+        dbg-rights: no-access
+        well-known-rights: no-access
       mchp-velocitysp-system:coap-authorized-key:
       - name: ccreader
-        key-data: XYa1F+fUzIM1xVfqHzeWFxE/NVYiTAFA1GdZ4LYfgzo6mzedPGaRsFADNs7cvdRp7EsxBZxlHS1LkAK8k22TTA==
-        access-control:
-          cc-rights: read-only
-          startup-config-rights: no-access
-          fw-rights: no-access
-          dbg-rights: no-access
-          well-known-rights: no-access</code></pre>
+        key-data: XYa1F+fUzIM1xVfqHzeWFxE/NVYiTAFA1GdZ4LYfgzo6mzedPGaRsFADNs7cvdRp7EsxBZxlHS1LkAK8k22TTA==</code></pre>
 </div>
 </div>
 <div class="paragraph">
 <p>As you can see there are now two users, each with one key. The admin user was created by provisioning,
-and has read-write access to all servers. The ccreader was created with read-only access to the cc (CORECONF) server.
-Notice in the IPATCH request above, we did not specify the access rights of other servers, and therefor they have 기본값ed
-to no-access.</p>
+and has read-write access to all servers. The ccreader was created with no-access to all servers.</p>
 </div>
 </div>
 </div>
@@ -614,7 +756,7 @@ to no-access.</p>
 <h2 id="_security_modes"><a class="anchor" href="#_security_modes"></a>3. Security Modes</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>By 기본값 VelocitySP is configured for "raw-public-key" mode, and both MUP1 and UDP/IP pathways are 활성화됨 for DTLS.</p>
+<p>By default VelocitySP is configured for "raw-public-key" mode, and both MUP1 and UDP/IP pathways are enabled for DTLS.</p>
 </div>
 <div class="paragraph">
 <p>To verify this perform the following request.</p>
@@ -681,7 +823,7 @@ to no-access.</p>
 </div>
 <div class="paragraph">
 <p>Before this mode takes effect you need to save the runtime config
-to the startup config, and reboot the device.</p>
+to the startup config.</p>
 </div>
 <div class="paragraph">
 <p>Save to startup config with</p>
@@ -696,10 +838,10 @@ to the startup config, and reboot the device.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Now reboot the device and it will start in "no-sec" mode.</p>
+<p>Now it will start in "no-sec" mode.</p>
 </div>
 <div class="paragraph">
-<p>After restarting the device verify "no-sec" mode by getting security mode again.</p>
+<p>Verify "no-sec" mode by getting security mode again.</p>
 </div>
 <div class="paragraph">
 <p><code>FETCH</code> request message</p>
@@ -721,7 +863,7 @@ to the startup config, and reboot the device.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>At this point the security layer (DTLS) has been 비활성화됨,
+<p>At this point the security layer (DTLS) has been disabled,
 and all coap servers are accessible on UDP port 5683, or MUP1 type 'c'.
 Any attempt to access the server through DTLS on UDP port 5684 or MUP1 type 'd'
 is now blocked.</p>
@@ -730,7 +872,7 @@ is now blocked.</p>
 <div class="sect2">
 <h3 id="_set_security_mode_to_raw_public_key"><a class="anchor" href="#_set_security_mode_to_raw_public_key"></a>3.3. Set Security Mode to 'raw-public-key'</h3>
 <div class="paragraph">
-<p>If the security layer is 비활성화됨, you can re-enable it by following these steps</p>
+<p>If the security layer is disabled, you can re-enable it by following these steps</p>
 </div>
 <div class="paragraph">
 <p><code>IPATCH</code> request message</p>
@@ -767,7 +909,7 @@ is now blocked.</p>
 </div>
 <div class="paragraph">
 <p>Before this mode takes effect you need to save the runtime config
-to the startup config, and reboot the device.</p>
+to the startup config.</p>
 </div>
 <div class="paragraph">
 <p>Save to startup config with</p>
@@ -782,12 +924,12 @@ to the startup config, and reboot the device.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Now reboot the device and it will start in "raw-public-key" mode.</p>
+<p>Now it will start in "raw-public-key" mode.</p>
 </div>
 <div class="paragraph">
-<p>After restarting the device verify "raw-public-key" mode by getting security mode again.</p>
+<p>Verify "raw-public-key" mode by getting security mode again.</p>
 </div>
-<div class="admonitionblock 참고">
+<div class="admonitionblock note">
 <table>
 <tr>
 <td class="icon">
@@ -820,7 +962,7 @@ access using appropriate key over one of the DTLS pathways.
 </div>
 </div>
 <div class="paragraph">
-<p>At this point the security layer (DTLS) has been 활성화됨,
+<p>At this point the security layer (DTLS) has been enabled,
 and all coap servers are accessible after authorization through DTLS
 on UDP port 5684, or MUP1 type 'd'.
 Direct to CoAP access on UDP port 5683 of MUP1 type 'c' is now blocked.</p>
